@@ -39,7 +39,7 @@ const config = {
   createBackup: false,  // If true, create backup copies before optimizing
   tempDir: path.join(os.tmpdir(), 'pz-image-optimization'),
   supportedFormats: ['.jpg', '.jpeg', '.png', '.webp'],
-  partnerZonePrefix: 'images/partner-zones/',
+  partnerZonePrefix: 'partner-zones/',
   batchSize: 5,         // Process images in batches to avoid memory issues on Heroku
   maxConcurrent: 2,     // Max concurrent image processing (Heroku memory limit)
   timeoutMinutes: 25    // Heroku has 30min timeout for one-off dynos

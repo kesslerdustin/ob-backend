@@ -74,7 +74,7 @@ node optimize-partner-zone-images.js --backup --max-size=1200 --quality=80
 
 ## What the Script Does
 
-1. **Scans Firebase Storage** for all partner zone images in the `images/partner-zones/` folder
+1. **Scans Firebase Storage** for all partner zone images in the `partner-zones/` folder
 2. **Groups images by partner zone** for organized processing
 3. **Analyzes each image** to determine if optimization is needed:
    - Images larger than 1500px (width or height) will be resized
@@ -152,7 +152,7 @@ The script provides detailed progress information:
 
 **Images not found**
 - Verify the `partnerZonePrefix` in the script matches your storage structure
-- Default is `images/partner-zones/`
+- Default is `partner-zones/`
 
 ## Heroku Best Practices
 
