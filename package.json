@@ -7,7 +7,12 @@
     "start": "node server.js",
     "test:ai": "node tests/testAI.js",
     "test:ai:vision": "node tests/testAI.js vision",
-    "test:ai:search": "node tests/testAI.js search"
+    "test:ai:search": "node tests/testAI.js search",
+    "optimize-images": "node --expose-gc optimize-partner-zone-images.js",
+    "optimize-images:dry-run": "node --expose-gc optimize-partner-zone-images.js --dry-run",
+    "optimize-images:backup": "node --expose-gc optimize-partner-zone-images.js --backup",
+    "optimize-images:small": "node --expose-gc optimize-partner-zone-images.js --max-size=1200 --quality=80",
+    "optimize-images:high-quality": "node --expose-gc optimize-partner-zone-images.js --quality=95"
   },
   "keywords": [],
   "author": "",
@@ -24,7 +29,8 @@
     "form-data": "^4.0.0",
     "mime-types": "^3.0.1",
     "multer": "^1.4.5-lts.1",
-    "ngeohash": "^0.6.3"
+    "ngeohash": "^0.6.3",
+    "sharp": "^0.33.5"
   },
   "engines": {
     "node": ">=18.0.0"
