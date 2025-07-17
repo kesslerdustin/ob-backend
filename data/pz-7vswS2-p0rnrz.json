@@ -119,14 +119,14 @@
       "secondaryUnit": ""
     },
     "viewership": {
-      "icon": "",
+      "icon": "eye-outline",
       "value": " 11–12",
       "unit": "million",
       "secondaryValue": "",
       "secondaryUnit": ""
     },
     "points": {
-      "icon": "",
+      "icon": "trophy-outline",
       "value": "40 ",
       "unit": "",
       "secondaryValue": "",
