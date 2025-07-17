@@ -12,7 +12,10 @@
     "optimize-images:dry-run": "node --expose-gc optimize-partner-zone-images.js --dry-run",
     "optimize-images:backup": "node --expose-gc optimize-partner-zone-images.js --backup",
     "optimize-images:small": "node --expose-gc optimize-partner-zone-images.js --max-size=1200 --quality=80",
-    "optimize-images:high-quality": "node --expose-gc optimize-partner-zone-images.js --quality=95"
+    "optimize-images:high-quality": "node --expose-gc optimize-partner-zone-images.js --quality=95",
+    "cleanup-backups": "node cleanup-image-backups.js",
+    "cleanup-backups:dry-run": "node cleanup-image-backups.js --dry-run",
+    "cleanup-backups:confirm": "node cleanup-image-backups.js --confirm"
   },
   "keywords": [],
   "author": "",

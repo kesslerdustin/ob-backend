@@ -36,10 +36,26 @@ heroku run npm run optimize-images:small
 heroku run npm run optimize-images:high-quality
 ```
 
+### Cleaning Up Backup Files
+
+After successful optimization, you can clean up the backup files to free storage space:
+
+```bash
+# Preview what backup files would be deleted
+heroku run npm run cleanup-backups:dry-run
+
+# Interactive cleanup with confirmation
+heroku run npm run cleanup-backups
+
+# Delete all backups without confirmation (use with caution!)
+heroku run npm run cleanup-backups:confirm
+```
+
 ### Local Development
 
 ```bash
 node optimize-partner-zone-images.js
+node cleanup-image-backups.js --dry-run
 ```
 
 ### Command Line Options
@@ -95,6 +111,16 @@ node optimize-partner-zone-images.js --backup --max-size=1200 --quality=80
 - **Progressive Cleanup**: Immediately removes temporary files to free memory
 - **Resumable**: Can be run multiple times - skips already optimized images
 
+## Backup Management
+
+The package includes a companion script to manage backup files:
+
+- **Find Backups**: Automatically locates all `.backup.*` files in partner zones
+- **Safe Deletion**: Interactive confirmation before deleting
+- **Dry Run Mode**: Preview what would be deleted
+- **Organized Reports**: Groups backups by partner zone
+- **Storage Recovery**: Shows how much space will be freed
+
 ## Safety Features
 
 - **Dry run mode** lets you preview changes before applying them
@@ -110,6 +136,13 @@ Typical savings you can expect:
 - **Medium photos (500KB-2MB)**: 30-50% size reduction
 - **Small photos (<500KB)**: Usually skipped (already optimized)
 - **Oversized images (>1500px)**: Significant size reduction through resizing
+
+### Backup Storage Usage
+
+When using `--backup` option:
+- **Backup files**: Same size as original files (before optimization)
+- **Storage doubling**: Temporarily doubles storage usage during optimization
+- **Cleanup benefit**: Backup cleanup can free significant space (20-30MB+ typical)
 
 ## Output
 
@@ -154,10 +187,16 @@ The script provides detailed progress information:
 - Verify the `partnerZonePrefix` in the script matches your storage structure
 - Default is `partner-zones/`
 
+**Backup cleanup issues**
+- Use `--dry-run` first to see what backups exist
+- Backup files have `.backup.` in their filename (e.g., `image.backup.jpg`)
+- If no backups found, you may have run optimization without `--backup` flag
+
 ## Heroku Best Practices
 
 1. **Always run as one-off dyno**: Use `heroku run` to avoid affecting web processes
 2. **Start with dry run**: Use `--dry-run` to understand the scope before processing
 3. **Use backups for first run**: Use `--backup` option for safety
-4. **Monitor costs**: One-off dyno usage can add up - check your Heroku billing
-5. **Run during low traffic**: Schedule during off-peak hours to avoid resource competition 
+4. **Clean up backups after success**: Run `cleanup-backups` to free storage space
+5. **Monitor costs**: One-off dyno usage can add up - check your Heroku billing
+6. **Run during low traffic**: Schedule during off-peak hours to avoid resource competition 
