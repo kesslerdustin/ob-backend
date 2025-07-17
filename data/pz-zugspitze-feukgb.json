@@ -1,6 +1,6 @@
 {
   "likes": [],
-  "id": "pz-zugspitze-feukgb",
+  "id": "pz-zugspitze-feukgb2",
   "author": "Wildscope",
   "priority": 1,
   "official": true,
@@ -265,7 +265,7 @@
       "difficulty": "Very difficult",
       "distance": "10 miles",
       "waypoints": {
-        "garmischpartenkirchen-station": {
+        "01-garmischpartenkirchen-station": {
           "coords": [
             47.49154,
             11.09702
@@ -283,7 +283,7 @@
           "type": "historic",
           "images": []
         },
-        "reintalangerhtte": {
+        "03-reintalangerhtte": {
           "coords": [
             47.40528,
             11.03556
@@ -292,7 +292,7 @@
           "type": "rest_area",
           "images": []
         },
-        "knorrhtte": {
+        "04-knorrhtte": {
           "coords": [
             47.40997,
             11.01253
@@ -301,7 +301,7 @@
           "type": "rest_area",
           "images": []
         },
-        "zugspitzplatt": {
+        "05-zugspitzplatt": {
           "coords": [
             47.41359,
             10.98013
@@ -310,7 +310,7 @@
           "type": "viewpoint",
           "images": []
         },
-        "zugspitze": {
+        "06-zugspitze": {
           "coords": [
             47.421215,
             10.986297
@@ -319,7 +319,7 @@
           "type": "viewpoint",
           "images": []
         },
-        "descent": {
+        "07-descent": {
           "coords": [
             47.421215,
             10.986297
@@ -465,7 +465,7 @@
           "name": "Reintal Long Route to Zugspitze",
           "description": "A classic one‑day (very strenuous) ascent from Garmisch‑Partenkirchen to the Zugspitze summit via the Reintal valley—approximately 22 km (13.7 mi) one‑way with 2,200 m (7,218 ft) of elevation gain.",
           "waypoints": {
-            "garmischpartenkirchen-station": {
+            "01-garmischpartenkirchen-station": {
               "title": "Garmisch‑Partenkirchen Station",
               "info": "Start (06:00 AM) at Garmisch‑Partenkirchen station: follow the signposted trail into the Reintal valley."
             },
@@ -473,23 +473,23 @@
               "title": "Partnach Gorge",
               "info": "07:00 AM – Partnach Gorge (1.5 km/0.9 mi; +50 m/+164 ft): traverse boardwalks through the dramatic canyon."
             },
-            "reintalangerhtte": {
+            "03-reintalangerhtte": {
               "title": "Reintalangerhütte ",
               "info": "10:30 AM – Reintalangerhütte (11 km/6.8 mi; +1,300 m/+4,265 ft): quick rest and snack."
             },
-            "knorrhtte": {
+            "04-knorrhtte": {
               "title": "Knorrhütte ",
               "info": "01:30 PM – Pass Knorrhütte (15 km/9.3 mi; +1,950 m/+6,398 ft): last refuge before summit push."
             },
-            "zugspitzplatt": {
+            "05-zugspitzplatt": {
               "title": "Zugspitzplatt ",
               "info": "03:30 PM – Arrive at Zugspitzplatt plateau; optional glacier cable car ride or continue on foot."
             },
-            "zugspitze": {
+            "06-zugspitze": {
               "title": "Zugspitze ",
               "info": "04:30 PM – Summit Zugspitze (2,962 m/9,718 ft): enjoy the viewing platform and café."
             },
-            "descent": {
+            "07-descent": {
               "title": "Descent",
               "info": "05:30 PM – Descend by cable car back to Eibsee or Garmisch (highly recommended; walking down all the way adds several hours)."
             }
@@ -674,7 +674,7 @@
           "name": "Lungo percorso Reintal per lo Zugspitze",
           "description": "Una classica salita di un giorno (molto faticosa) da Garmisch-Partenkirchen alla vetta dello Zugspitze attraverso la valle Reintal, circa 22 km (13,7 mi) solo andata con 2.200 m (7.218 piedi) di dislivello.",
           "waypoints": {
-            "garmischpartenkirchen-station": {
+            "01-garmischpartenkirchen-station": {
               "title": "Stazione di Garmisch-Partenkirchen",
               "info": "Partenza (06:00) dalla stazione di Garmisch-Partenkirchen: seguire il sentiero segnalato nella valle Reintal."
             },
@@ -682,23 +682,23 @@
               "title": "Gola del Partnach",
               "info": "07:00 – Gola del Partnach (1,5 km/0,9 mi; +50 m/+164 piedi): attraversare le passerelle attraverso il suggestivo canyon."
             },
-            "reintalangerhtte": {
+            "03-reintalangerhtte": {
               "title": "Reintalangerhütte",
               "info": "10:30 – Reintalangerhütte (11 km/6,8 mi; +1.300 m/+4.265 piedi): breve riposo e spuntino."
             },
-            "knorrhtte": {
+            "04-knorrhtte": {
               "title": "Knorrhütte",
               "info": "13:30 – Passaggio per la Knorrhütte (15 km/9,3 mi; +1.950 m/+6.398 piedi): ultimo rifugio prima della spinta finale verso la vetta."
             },
-            "zugspitzplatt": {
+            "05-zugspitzplatt": {
               "title": "Zugspitzplatt",
               "info": "15:30 – Arrivo all'altopiano dello Zugspitzplatt; giro facoltativo in funivia del ghiacciaio o proseguire a piedi."
             },
-            "zugspitze": {
+            "06-zugspitze": {
               "title": "Zugspitze",
               "info": "16:30 – Vetta dello Zugspitze (2.962 m/9.718 piedi): godetevi la piattaforma panoramica e il caffè."
             },
-            "descent": {
+            "07-descent": {
               "title": "Discesa",
               "info": "17:30 – Discesa in funivia verso l'Eibsee o Garmisch (altamente raccomandato; scendere a piedi per tutto il tragitto aggiunge diverse ore)."
             }
@@ -868,7 +868,7 @@
           "name": "Lange Reintal-Route zur Zugspitze",
           "description": "Ein klassischer Eintagesaufstieg (sehr anstrengend) von Garmisch-Partenkirchen zum Zugspitzgipfel durch das Reintal – ca. 22 km (13,7 mi) einfache Strecke mit 2.200 m (7.218 ft) Höhenunterschied.",
           "waypoints": {
-            "garmischpartenkirchen-station": {
+            "01-garmischpartenkirchen-station": {
               "title": "Bahnhof Garmisch-Partenkirchen",
               "info": "Start (06:00 Uhr) am Bahnhof Garmisch-Partenkirchen: Folgen Sie dem ausgeschilderten Weg ins Reintal."
             },
@@ -880,19 +880,19 @@
               "title": "Reintalangerhütte",
               "info": "10:30 Uhr – Reintalangerhütte (11 km/6,8 mi; +1.300 m/+4.265 ft): kurze Rast und Snack."
             },
-            "knorrhtte": {
+            "04-knorrhtte": {
               "title": "Knorrhütte",
               "info": "13:30 Uhr – Vorbei an der Knorrhütte (15 km/9,3 mi; +1.950 m/+6.398 ft): letzte Hütte vor dem Gipfelsturm."
             },
-            "zugspitzplatt": {
+            "05-zugspitzplatt": {
               "title": "Zugspitzplatt",
               "info": "15:30 Uhr – Ankunft am Zugspitzplatt; optionale Fahrt mit der Gletscher-Seilbahn oder zu Fuß weiter."
             },
-            "zugspitze": {
+            "06-zugspitze": {
               "title": "Zugspitze",
               "info": "16:30 Uhr – Gipfel der Zugspitze (2.962 m/9.718 ft): Genießen Sie die Aussichtsplattform und das Café."
             },
-            "descent": {
+            "07-descent": {
               "title": "Abstieg",
               "info": "17:30 Uhr – Abstieg mit der Seilbahn zurück zum Eibsee oder nach Garmisch (dringend empfohlen; der vollständige Abstieg zu Fuß dauert mehrere Stunden)."
             }
@@ -1062,7 +1062,7 @@
           "name": "Ruta larga de Reintal al Zugspitze",
           "description": "Una ascensión clásica de un día (muy extenuante) desde Garmisch-Partenkirchen hasta la cima del Zugspitze a través del valle de Reintal: aproximadamente 22 km (13,7 mi) de ida con 2.200 m (7.218 pies) de desnivel positivo.",
           "waypoints": {
-            "garmischpartenkirchen-station": {
+            "01-garmischpartenkirchen-station": {
               "title": "Estación de Garmisch-Partenkirchen",
               "info": "Inicio (06:00) en la estación de Garmisch-Partenkirchen: siga el sendero señalizado hacia el valle de Reintal."
             },
@@ -1070,23 +1070,23 @@
               "title": "Desfiladero de Partnach",
               "info": "07:00 – Desfiladero de Partnach (1,5 km/0,9 mi; +50 m/+164 pies): atraviese pasarelas por el espectacular cañón."
             },
-            "reintalangerhtte": {
+            "03-reintalangerhtte": {
               "title": "Reintalangerhütte",
               "info": "10:30 – Reintalangerhütte (11 km/6,8 mi; +1.300 m/+4.265 pies): breve descanso y tentempié."
             },
-            "knorrhtte": {
+            "04-knorrhtte": {
               "title": "Knorrhütte",
               "info": "13:30 – Pase Knorrhütte (15 km/9,3 mi; +1.950 m/+6.398 pies): último refugio antes del ataque a la cumbre."
             },
-            "zugspitzplatt": {
+            "05-zugspitzplatt": {
               "title": "Zugspitzplatt",
               "info": "15:30 – Llegada a la meseta de Zugspitzplatt; paseo opcional en teleférico por el glaciar o continuar a pie."
             },
-            "zugspitze": {
+            "06-zugspitze": {
               "title": "Zugspitze",
               "info": "16:30 – Cima del Zugspitze (2.962 m/9.718 pies): disfrute del mirador y la cafetería."
             },
-            "descent": {
+            "07-descent": {
               "title": "Descenso",
               "info": "17:30 – Descenso en teleférico de vuelta a Eibsee o Garmisch (muy recomendable; bajar todo el camino a pie añade varias horas)."
             }
@@ -1256,7 +1256,7 @@
           "name": "Rota Longa de Reintal para o Zugspitze",
           "description": "Uma subida clássica de um dia (muito extenuante) de Garmisch-Partenkirchen ao cume do Zugspitze pelo vale de Reintal — aproximadamente 22 km (13,7 mi) de ida com 2.200 m (7.218 pés) de ganho de elevação.",
           "waypoints": {
-            "garmischpartenkirchen-station": {
+            "01-garmischpartenkirchen-station": {
               "title": "Estação de Garmisch-Partenkirchen",
               "info": "Início (06:00) na estação de Garmisch-Partenkirchen: siga o trilho sinalizado para o vale de Reintal."
             },
@@ -1264,23 +1264,23 @@
               "title": "Desfiladeiro de Partnach",
               "info": "07:00 – Desfiladeiro de Partnach (1,5 km/0,9 mi; +50 m/+164 pés): atravesse passadiços pelo desfiladeiro dramático."
             },
-            "reintalangerhtte": {
+            "03-reintalangerhtte": {
               "title": "Reintalangerhütte",
               "info": "10:30 – Reintalangerhütte (11 km/6,8 mi; +1.300 m/+4.265 pés): descanso rápido e lanche."
             },
-            "knorrhtte": {
+            "04-knorrhtte": {
               "title": "Knorrhütte",
               "info": "13:30 – Passe pela Knorrhütte (15 km/9,3 mi; +1.950 m/+6.398 pés): último refúgio antes do ataque ao cume."
             },
-            "zugspitzplatt": {
+            "05-zugspitzplatt": {
               "title": "Zugspitzplatt",
               "info": "15:30 – Chegada ao planalto de Zugspitzplatt; passeio opcional no teleférico do glaciar ou continue a pé."
             },
-            "zugspitze": {
+            "06-zugspitze": {
               "title": "Zugspitze",
               "info": "16:30 – Cume do Zugspitze (2.962 m/9.718 pés): desfrute da plataforma de observação и do café."
             },
-            "descent": {
+            "07-descent": {
               "title": "Descida",
               "info": "17:30 – Desça de teleférico de volta para Eibsee ou Garmisch (altamente recomendado; descer todo o caminho a pé acrescenta várias horas)."
             }
@@ -1450,7 +1450,7 @@
           "name": "ラインタール・ツークシュピッツェ長距離ルート",
           "description": "ガルミッシュ・パルテンキルヘンからラインタール渓谷を経由してツークシュピッツェ山頂を目指す、クラシックな1日（非常に過酷な）登山ルート。片道約22km（13.7mi）、標高差2,200m（7,218フィート）。",
           "waypoints": {
-            "garmischpartenkirchen-station": {
+            "01-garmischpartenkirchen-station": {
               "title": "ガルミッシュ・パルテンキルヘン駅",
               "info": "ガルミッシュ・パルテンキルヘン駅をスタート（午前6:00）：標識に従ってラインタール渓谷へ。"
             },
@@ -1458,23 +1458,23 @@
               "title": "パルトナッハ渓谷",
               "info": "午前7:00 – パルトナッハ渓谷（1.5km/0.9mi; +50m/+164ft）：壮大な峡谷の遊歩道を横断。"
             },
-            "reintalangerhtte": {
+            "03-reintalangerhtte": {
               "title": "ラインタールアンガーヒュッテ",
               "info": "午前10:30 – ラインタールアンガーヒュッテ（11km/6.8mi; +1,300m/+4,265ft）：短い休憩と軽食。"
             },
-            "knorrhtte": {
+            "04-knorrhtte": {
               "title": "クノールヒュッテ",
               "info": "午後1:30 – クノールヒュッテ通過（15km/9.3mi; +1,950m/+6,398ft）：山頂アタック前の最後の山小屋。"
             },
-            "zugspitzplatt": {
+            "05-zugspitzplatt": {
               "title": "ツークシュピッツプラット",
               "info": "午後3:30 – ツークシュピッツプラット台地に到着。オプションで氷河ケーブルカーに乗るか、徒歩で続行。"
             },
-            "zugspitze": {
+            "06-zugspitze": {
               "title": "ツークシュピッツェ",
               "info": "午後4:30 – ツークシュピッツェ山頂（2,962m/9,718ft）：展望台とカフェを楽しむ。"
             },
-            "descent": {
+            "07-descent": {
               "title": "下山",
               "info": "午後5:30 – ケーブルカーでアイプ湖またはガルミッシュへ下山（強く推奨。全行程を歩いて下ると数時間追加されます）。"
             }
@@ -1644,7 +1644,7 @@
           "name": "Longue route de Reintal vers la Zugspitze",
           "description": "Une ascension classique d'une journée (très ardue) de Garmisch-Partenkirchen au sommet de la Zugspitze via la vallée de Reintal — environ 22 km (13,7 mi) aller simple avec 2 200 m (7 218 pi) de dénivelé positif.",
           "waypoints": {
-            "garmischpartenkirchen-station": {
+            "01-01-garmischpartenkirchen-station": {
               "title": "Gare de Garmisch-Partenkirchen",
               "info": "Départ (06h00) à la gare de Garmisch-Partenkirchen : suivre le sentier balisé dans la vallée de Reintal."
             },
@@ -1652,23 +1652,23 @@
               "title": "Gorges de la Partnach",
               "info": "07h00 – Gorges de la Partnach (1,5 km/0,9 mi ; +50 m/+164 pi) : traversez les passerelles à travers le canyon spectaculaire."
             },
-            "reintalangerhtte": {
+            "03-reintalangerhtte": {
               "title": "Reintalangerhütte",
               "info": "10h30 – Reintalangerhütte (11 km/6,8 mi ; +1 300 m/+4 265 pi) : repos rapide et collation."
             },
-            "knorrhtte": {
+            "04-knorrhtte": {
               "title": "Knorrhütte",
               "info": "13h30 – Passez la Knorrhütte (15 km/9,3 mi ; +1 950 m/+6 398 pi) : dernier refuge avant la poussée vers le sommet."
             },
-            "zugspitzplatt": {
+            "05-zugspitzplatt": {
               "title": "Zugspitzplatt",
               "info": "15h30 – Arrivée au plateau de la Zugspitzplatt ; trajet facultatif en téléphérique du glacier ou continuer à pied."
             },
-            "zugspitze": {
+            "06-zugspitze": {
               "title": "Zugspitze",
               "info": "16h30 – Sommet de la Zugspitze (2 962 m/9 718 pi) : profitez de la plateforme d'observation et du café."
             },
-            "descent": {
+            "07-descent": {
               "title": "Descente",
               "info": "17h30 – Descente en téléphérique jusqu'à Eibsee ou Garmisch (fortement recommandé ; descendre tout le chemin à pied ajoute plusieurs heures)."
             }
