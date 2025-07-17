@@ -73,14 +73,14 @@
       "secondaryUnit": ""
     },
     "population-density": {
-      "icon": "",
+      "icon": "people",
       "value": "41 / km²",
       "unit": "",
       "secondaryValue": "106  / mi²",
       "secondaryUnit": ""
     },
     "highest-point": {
-      "icon": "",
+      "icon": "mountain",
       "value": "2706",
       "unit": "m",
       "secondaryValue": "8878",
