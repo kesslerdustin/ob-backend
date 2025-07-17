@@ -1,0 +1,1237 @@
+{
+  "likes": [],
+  "id": "pz-sardinia-gjatz7",
+  "author": "Wildscope",
+  "priority": 1,
+  "official": true,
+  "active": true,
+  "searchRadius": 150,
+  "center": [
+    39.788407,
+    8.874192
+  ],
+  "areaPolygon": [],
+  "customStyle": {
+    "color": "#4a90e2",
+    "icon": "location"
+  },
+  "heroImage": {
+    "storageRef": "partner-zones/pz-sardinia-gjatz7/hero/chia-beach-sardinia-italy.jpg",
+    "priority": "high",
+    "imageSource": "Wikimedia Commons - emmequadro61"
+  },
+  "contact": {
+    "website": "",
+    "phone": "",
+    "email": "",
+    "emergencyPhone": ""
+  },
+  "historicalInfo": {
+    "icon": "history_edu",
+    "images": {}
+  },
+  "quiz": {
+    "settings": {
+      "timePerQuestion": 30,
+      "passingScore": 70,
+      "randomizeQuestions": true,
+      "showExplanations": true
+    },
+    "rewards": {
+      "bronzeScore": 60,
+      "silverScore": 80,
+      "goldScore": 90,
+      "completionAchievement": ""
+    },
+    "questions": {}
+  },
+  "stats": {
+    "area": {
+      "icon": "landscape",
+      "value": " 24 090 km²",
+      "unit": "",
+      "secondaryValue": "9 300 mi²",
+      "secondaryUnit": ""
+    },
+    "inhabitants": {
+      "icon": "people",
+      "value": "1 561 339",
+      "unit": "",
+      "secondaryValue": "",
+      "secondaryUnit": ""
+    },
+    "population-density": {
+      "icon": "map",
+      "value": "65 / km²",
+      "unit": "",
+      "secondaryValue": "170 / mi²",
+      "secondaryUnit": ""
+    },
+    "coastline": {
+      "icon": "expand",
+      "value": "1850",
+      "unit": "km",
+      "secondaryValue": "1150",
+      "secondaryUnit": "miles"
+    },
+    "highest-point": {
+      "icon": "mountain",
+      "value": "1834",
+      "unit": "m",
+      "secondaryValue": "6017",
+      "secondaryUnit": "ft"
+    }
+  },
+  "interestingFacts": {
+    "longevity-blue-zone-sardinia-is-one-of-the-worlds-": {
+      "icon": "time",
+      "image": {
+        "storageRef": "",
+        "imageSource": ""
+      }
+    },
+    "bronzeage-nuraghi-the-island-is-dotted-with-over-7": {
+      "icon": "history",
+      "image": {
+        "storageRef": "partner-zones/pz-sardinia-gjatz7/facts/images-5.jpeg",
+        "imageSource": "Wikimedia Commons -  Norbert Nagel"
+      }
+    },
+    "pink-beach-of-budelli-spiaggia-rosa-on-budelli-isl": {
+      "icon": "terrain",
+      "image": {
+        "storageRef": "partner-zones/pz-sardinia-gjatz7/facts/spiaggia-rosa-cala-di-roto-isola-di-budelli-arcipe.jpg",
+        "imageSource": "Wikimedia Commons"
+      }
+    },
+    "albino-donkeys-of-asinara-on-asinara-national-park": {
+      "icon": "paw-outline",
+      "image": {
+        "storageRef": "partner-zones/pz-sardinia-gjatz7/facts/asino-albino-asinara-o.jpg",
+        "imageSource": "Wikimedia Commons - asibiri"
+      }
+    }
+  },
+  "news": {},
+  "pois": {
+    "nora": {
+      "type": "historic_site",
+      "coords": [
+        38.986046,
+        9.015849
+      ],
+      "amenities": [
+        "benches",
+        "guided_tours",
+        "museum"
+      ],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-sardinia-gjatz7/pois/poi-1/",
+        "images": {}
+      }
+    },
+    "su-nuraxi-di-barumini": {
+      "type": "historic_site",
+      "coords": [
+        39.705823,
+        8.990689
+      ],
+      "amenities": [
+        "accessibility",
+        "benches",
+        "guided_tours",
+        "visitor_center"
+      ],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-sardinia-gjatz7/pois/su-nuraxi-di-barumini/",
+        "images": {
+          "24518384464-af37eda76b-b": {
+            "filename": "24518384464-af37eda76b-b.jpg",
+            "type": "secondary",
+            "imageSource": ""
+          }
+        }
+      }
+    },
+    "grotta-di-nettuno": {
+      "type": "cave",
+      "coords": [
+        40.56483,
+        8.160364
+      ],
+      "amenities": [
+        "guided_tours",
+        "parking"
+      ],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-sardinia-gjatz7/pois/grotta-di-nettuno/",
+        "images": {
+          "alghero-grotta-di-nettuno-1": {
+            "filename": "alghero-grotta-di-nettuno-1.jpg",
+            "type": "main",
+            "imageSource": ""
+          }
+        }
+      }
+    },
+    "cala-goloritz": {
+      "type": "beach",
+      "coords": [
+        40.109878,
+        9.686807
+      ],
+      "amenities": [
+        "parking"
+      ],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-sardinia-gjatz7/pois/cala-goloritz/",
+        "images": {
+          "cala-goloritz-5": {
+            "filename": "cala-goloritz-5.jpeg",
+            "type": "secondary",
+            "imageSource": ""
+          }
+        }
+      }
+    },
+    "castelsardo": {
+      "type": "village",
+      "coords": [
+        40.915814,
+        8.712454
+      ],
+      "amenities": [
+        "atm",
+        "benches",
+        "museum",
+        "parking",
+        "pet_friendly",
+        "picnic_tables",
+        "restaurant",
+        "restrooms"
+      ],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-sardinia-gjatz7/pois/castelsardo/",
+        "images": {
+          "castelsardo-province-of-sassari-sardinia-italy-13-": {
+            "filename": "castelsardo-province-of-sassari-sardinia-italy-13-.jpg",
+            "type": "secondary",
+            "imageSource": ""
+          }
+        }
+      }
+    }
+  },
+  "tours": {
+    "south-sardinia-coastal-gems": {
+      "duration": "4-6 hours",
+      "difficulty": "Easy to moderate",
+      "distance": "20+ miles",
+      "waypoints": {
+        "nora-archaeological-park": {
+          "coords": [
+            38.984,
+            9.0163
+          ],
+          "estimatedTime": 0,
+          "type": "historic",
+          "images": []
+        },
+        "su-giudeu-beach": {
+          "coords": [
+            38.8822,
+            8.8643
+          ],
+          "estimatedTime": 0,
+          "type": "water",
+          "images": []
+        },
+        "tuerredda-bay": {
+          "coords": [
+            38.8953,
+            8.8861
+          ],
+          "estimatedTime": 0,
+          "type": "viewpoint",
+          "images": []
+        }
+      }
+    }
+  },
+  "translations": {
+    "en": {
+      "name": "Sardinia",
+      "region": "Mediterranean Sea, Italy",
+      "description": "Sardinia is a large Mediterranean island and autonomous region of Italy, situated south of Corsica and west of the Italian mainland. At about 24 100 km² (9 300 sq mi), it’s the second‑largest island in the Mediterranean. Its rugged interior features the Gennargentu mountains, while its 1 850 km (1 150 mi) of coastline range from white‑sand beaches to dramatic limestone cliffs. Cagliari, on the southern coast, is the regional capital. Sardinia boasts a unique Nuragic heritage—thousands of Bronze‑Age stone towers—and a distinct culture and language (Sardu), alongside celebrated cuisine (porceddu roast, pane carasau) and festivals like Sant’Efisio in May. Today it’s prized for hiking (the Selvaggio Blu trail), crystal‑clear waters and fiercely proud local traditions.",
+      "heroImage": {
+        "caption": "Chia beach, Sardinia",
+        "alt": ""
+      },
+      "stats": {
+        "area": {
+          "label": "Area",
+          "description": "Sardinia is the second‑largest island in the Mediterranean after Sicily"
+        },
+        "inhabitants": {
+          "label": "Inhabitants",
+          "description": "As of 2025, Sardinia is home to approximately 1 561 339 inhabitants, representing about 2.64 % of Italy’s estimated 59 146 260 population that year."
+        },
+        "population-density": {
+          "label": "Population density",
+          "description": "one of Italy’s least densely populated regions"
+        },
+        "coastline": {
+          "label": "Coastline",
+          "description": "giving the island its famed beaches and hidden coves"
+        },
+        "highest-point": {
+          "label": "Highest Point",
+          "description": "Punta La Marmora, 1 834 m (6 017 ft) — the summit of the Gennargentu massif"
+        }
+      },
+      "interestingFacts": {
+        "longevity-blue-zone-sardinia-is-one-of-the-worlds-": {
+          "text": "Longevity Blue Zone: Sardinia is one of the world’s five “Blue Zones,” boasting more than 20 times the centenarian rate of comparable U.S. populations—around 33.6 centenarians per 100 000 inhabitants—thanks to diet, lifestyle and tight‑knit communities",
+          "image": {
+            "caption": ""
+          }
+        },
+        "bronzeage-nuraghi-the-island-is-dotted-with-over-7": {
+          "text": "Bronze‑Age Nuraghi: The island is dotted with over 7 000 nuraghi, megalithic stone tower‑fortresses built between 1900–730 BC by the Nuragic civilization—more than anywhere else in Europe",
+          "image": {
+            "caption": "Tharros, Sardinia"
+          }
+        },
+        "pink-beach-of-budelli-spiaggia-rosa-on-budelli-isl": {
+          "text": "“Pink Beach” of Budelli: Spiaggia Rosa on Budelli Island features delicate blush‑colored sand created by crushed coral and shell fragments, one of the few naturally pink beaches in the world",
+          "image": {
+            "caption": "Spiaggia Rosa, Cala di Roto"
+          }
+        },
+        "albino-donkeys-of-asinara-on-asinara-national-park": {
+          "text": "Albino Donkeys of Asinara: On Asinara National Park you’ll find a free‑roaming population of albino donkeys, descendants of animals once used to haul prisoners’ supplies when the island was a Sardinian penitentiary ",
+          "image": {
+            "caption": "Albino donkey roaming freely"
+          }
+        }
+      },
+      "historicalInfo": {
+        "text": "Sardinia’s story begins in the Paleolithic, but it was the Bronze‑Age Nuragic civilization (roughly 1800 BC–200 AD) that left the island’s hallmark — thousands of stone tower‑fortresses called nuraghi. From the 8th century BC onward, Phoenician traders set up coastal emporia, later absorbed by Carthage, until Rome annexed Sardinia in 238 BC and governed it as a province for over seven centuries. After the fall of the Western Empire, the island passed briefly under Vandal then Byzantine rule before local nobles organized into four autonomous “Judicates” in the early Middle Ages. Competing claims by Pisa and Genoa gave way in 1324 to Aragonese control, establishing the Kingdom of Sardinia under Iberian sovereignty. Finally, in 1720 the island became part of the Savoyard state, whose “Kingdom of Sardinia” would lead the drive for Italian unification in 1861, making Sardinia a founding region of modern Italy.",
+        "images": {}
+      },
+      "contact": {
+        "websiteLabel": "",
+        "phoneLabel": "",
+        "emailLabel": "",
+        "emergencyLabel": "",
+        "address": "",
+        "hours": ""
+      },
+      "news": {},
+      "pois": {
+        "nora": {
+          "title": "Nora",
+          "description": "Ancient Phoenician, Carthaginian and Roman ruins on a promontory overlooking a sandy bay—mosaics, temples and a seaside theatre set against crystal‑clear waters.",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": ""
+        },
+        "su-nuraxi-di-barumini": {
+          "title": "Su Nuraxi di Barumini",
+          "description": "Sardinia’s premier Bronze‑Age site: a massive nuraghe complex surrounded by village huts, now a UNESCO World Heritage monument.",
+          "openingHours": "9am - 8pm",
+          "accessibility": "Accesible",
+          "bestTimeToVisit": "Early in the morning",
+          "address": "Viale Su Nuraxi, 09021 Barumini SU, Italien",
+          "phone": "+390709368128",
+          "gallery": {
+            "images": {
+              "24518384464-af37eda76b-b": {
+                "caption": "Su Nuraxi - Pet_r"
+              }
+            }
+          }
+        },
+        "grotta-di-nettuno": {
+          "title": "Grotta di Nettuno",
+          "description": "A spectacular sea cave near Alghero reached by boat or the 654‑step “Escala del Cabirol,” filled with stalactites, stalagmites and an underground lake.",
+          "openingHours": "9am - 7pm",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "07041 Alghero, Province of Sassari, Italien",
+          "phone": "+393457418361",
+          "gallery": {
+            "images": {
+              "alghero-grotta-di-nettuno-1": {
+                "caption": "The stalagtites and stalagmites of Grotta di Nettuno"
+              }
+            }
+          }
+        },
+        "cala-goloritz": {
+          "title": "Cala Goloritzé",
+          "description": "Famous for its soaring limestone arch and pebble beach, accessible via a scenic hike or by boat—one of the island’s most pristine coves.",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": "",
+          "gallery": {
+            "images": {
+              "cala-goloritz-5": {
+                "caption": "The cave and limestone cliffs of Cala Goloritzé"
+              }
+            }
+          }
+        },
+        "castelsardo": {
+          "title": "Castelsardo ",
+          "description": "A medieval hilltop town crowned by a 12th‑century fortress, winding alleys, artisan workshops and panoramic views over the Gulf of Asinara.",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": "",
+          "gallery": {
+            "images": {
+              "castelsardo-province-of-sassari-sardinia-italy-13-": {
+                "caption": "The town of Castelsardo"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "south-sardinia-coastal-gems": {
+          "name": "South Sardinia Coastal Gems",
+          "description": "Discover three of southern Sardinia’s most captivating coastal sites on a half‑day excursion. Begin with the ancient ruins of Nora overlooking a tranquil bay, then unwind on the powdery sands of Su Giudeu backed by rolling dunes, and finish at the crystal‑clear waters of Tuerredda Bay—each stop just a short drive apart and offering history, scenery and perfect swimming spots.",
+          "waypoints": {
+            "nora-archaeological-park": {
+              "title": "Nora Archaeological Park",
+              "info": "Wander among Phoenician, Carthaginian and Roman remains on a seaside promontory, with mosaics, temples and a cliff‑side theatre overlooking the Mediterranean."
+            },
+            "su-giudeu-beach": {
+              "title": "Su Giudeu Beach",
+              "info": "Relax on fine white sand fringed by juniper and dunes, swim in shallow clear waters, or climb the ridge for panoramic views of the Laguna di Chia and tiny offshore islets."
+            },
+            "tuerredda-bay": {
+              "title": "Tuerredda Bay",
+              "info": "End at one of Sardinia’s most pristine coves, a sheltered horseshoe of sand and sapphire water ideal for snorkeling, kayaking or simply soaking up the sun."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "",
+        "description": "",
+        "questions": {}
+      }
+    },
+    "it": {
+      "name": "Sardegna",
+      "region": "Mar Mediterraneo, Italia",
+      "description": "La Sardegna è una grande isola del Mediterraneo e una regione autonoma d'Italia, situata a sud della Corsica e a ovest della penisola italiana. Con i suoi circa 24.100 km² (9.300 sq mi), è la seconda isola più grande del Mediterraneo. Il suo aspro entroterra è caratterizzato dai monti del Gennargentu, mentre i suoi 1.850 km (1.150 mi) di costa spaziano da spiagge di sabbia bianca a spettacolari scogliere calcaree. Cagliari, sulla costa meridionale, è il capoluogo di regione. La Sardegna vanta un patrimonio nuragico unico, con migliaia di torri di pietra dell'età del bronzo, una cultura e una lingua distinte (il sardo), oltre a una celebre cucina (porceddu arrosto, pane carasau) e a festival come quello di Sant'Efisio a maggio. Oggi è apprezzata per l'escursionismo (il sentiero Selvaggio Blu), le acque cristalline e le tradizioni locali fieramente orgogliose.",
+      "heroImage": {
+        "caption": "Spiaggia di Chia, Sardegna"
+      },
+      "stats": {
+        "area": {
+          "label": "Superficie",
+          "description": "La Sardegna è la seconda isola più grande del Mediterraneo dopo la Sicilia"
+        },
+        "inhabitants": {
+          "label": "Abitanti",
+          "description": "Al 2025, la Sardegna conta circa 1.561.339 abitanti, che rappresentano circa il 2,64% della popolazione italiana stimata per quell'anno, pari a 59.146.260 persone."
+        },
+        "population-density": {
+          "label": "Densità di popolazione",
+          "description": "una delle regioni meno densamente popolate d'Italia"
+        },
+        "coastline": {
+          "label": "Costa",
+          "description": "che regala all'isola le sue famose spiagge e calette nascoste"
+        },
+        "highest-point": {
+          "label": "Punto più alto",
+          "description": "Punta La Marmora, 1.834 m (6.017 ft) — la vetta del massiccio del Gennargentu"
+        }
+      },
+      "interestingFacts": {
+        "longevity-blue-zone-sardinia-is-one-of-the-worlds-": {
+          "text": "Zona Blu della longevità: la Sardegna è una delle cinque “Zone Blu” del mondo e vanta un tasso di centenari 20 volte superiore a quello di popolazioni statunitensi comparabili, circa 33,6 centenari ogni 100.000 abitanti, grazie alla dieta, allo stile di vita e a comunità molto unite."
+        },
+        "bronzeage-nuraghi-the-island-is-dotted-with-over-7": {
+          "text": "Nuraghi dell'età del bronzo: l'isola è costellata da oltre 7.000 nuraghi, fortezze-torri megalitiche in pietra costruite tra il 1900 e il 730 a.C. dalla civiltà nuragica, un numero superiore a qualsiasi altro luogo in Europa.",
+          "image": {
+            "caption": "Tharros, Sardegna"
+          }
+        },
+        "pink-beach-of-budelli-spiaggia-rosa-on-budelli-isl": {
+          "text": "Spiaggia Rosa di Budelli: la Spiaggia Rosa dell'isola di Budelli presenta una delicata sabbia rosata creata da frammenti di corallo e conchiglie, una delle poche spiagge naturalmente rosa al mondo.",
+          "image": {
+            "caption": "Spiaggia Rosa, Cala di Roto"
+          }
+        },
+        "albino-donkeys-of-asinara-on-asinara-national-park": {
+          "text": "Asini albini dell'Asinara: nel Parco Nazionale dell'Asinara si trova una popolazione di asini albini che vaga liberamente, discendenti di animali un tempo utilizzati per trasportare i rifornimenti dei prigionieri quando l'isola era un penitenziario sardo.",
+          "image": {
+            "caption": "Asino albino che vaga liberamente"
+          }
+        }
+      },
+      "historicalInfo": {
+        "text": "La storia della Sardegna inizia nel Paleolitico, ma fu la civiltà nuragica dell'età del bronzo (all'incirca dal 1800 a.C. al 200 d.C.) a lasciare il segno sull'isola: migliaia di fortezze-torri in pietra chiamate nuraghi. A partire dall'VIII secolo a.C., i commercianti fenici stabilirono empori costieri, poi assorbiti da Cartagine, finché Roma non annesse la Sardegna nel 238 a.C., governandola come provincia per oltre sette secoli. Dopo la caduta dell'Impero d'Occidente, l'isola passò brevemente sotto il dominio vandalo e poi bizantino, prima che i nobili locali si organizzassero in quattro “Giudicati” autonomi nell'Alto Medioevo. Le pretese concorrenti di Pisa e Genova lasciarono il posto, nel 1324, al controllo aragonese, che istituì il Regno di Sardegna sotto la sovranità iberica. Infine, nel 1720 l'isola entrò a far parte dello Stato sabaudo, il cui “Regno di Sardegna” avrebbe guidato la spinta per l'unificazione italiana nel 1861, rendendo la Sardegna una delle regioni fondatrici dell'Italia moderna."
+      },
+      "pois": {
+        "nora": {
+          "title": "Nora",
+          "description": "Antiche rovine fenicie, cartaginesi e romane su un promontorio che domina una baia sabbiosa: mosaici, templi e un teatro sul mare che si staglia contro acque cristalline."
+        },
+        "su-nuraxi-di-barumini": {
+          "title": "Su Nuraxi di Barumini",
+          "description": "Il principale sito dell'età del bronzo della Sardegna: un imponente complesso nuragico circondato da capanne di villaggio, oggi monumento patrimonio dell'umanità dell'UNESCO.",
+          "openingHours": "09:00 - 20:00",
+          "accessibility": "Accessibile",
+          "bestTimeToVisit": "La mattina presto",
+          "address": "Viale Su Nuraxi, 09021 Barumini SU, Italien",
+          "phone": "+390709368128",
+          "gallery": {
+            "images": {
+              "24518384464-af37eda76b-b": {
+                "caption": "Su Nuraxi - Pet_r"
+              }
+            }
+          }
+        },
+        "grotta-di-nettuno": {
+          "title": "Grotta di Nettuno",
+          "description": "Una spettacolare grotta marina vicino ad Alghero, raggiungibile in barca o tramite i 654 gradini dell'“Escala del Cabirol”, ricca di stalattiti, stalagmiti e un lago sotterraneo.",
+          "openingHours": "09:00 - 19:00",
+          "address": "07041 Alghero, Province of Sassari, Italien",
+          "phone": "+393457418361",
+          "gallery": {
+            "images": {
+              "alghero-grotta-di-nettuno-1": {
+                "caption": "Le stalattiti e le stalagmiti della Grotta di Nettuno"
+              }
+            }
+          }
+        },
+        "cala-goloritz": {
+          "title": "Cala Goloritzé",
+          "description": "Famosa per il suo imponente arco di calcare e la sua spiaggia di ciottoli, accessibile tramite un'escursione panoramica o in barca, è una delle calette più incontaminate dell'isola.",
+          "gallery": {
+            "images": {
+              "cala-goloritz-5": {
+                "caption": "La grotta e le falesie calcaree di Cala Goloritzé"
+              }
+            }
+          }
+        },
+        "castelsardo": {
+          "title": "Castelsardo ",
+          "description": "Una cittadina medievale in cima a una collina, coronata da una fortezza del XII secolo, con vicoli tortuosi, botteghe artigiane e viste panoramiche sul Golfo dell'Asinara.",
+          "gallery": {
+            "images": {
+              "castelsardo-province-of-sassari-sardinia-italy-13-": {
+                "caption": "La città di Castelsardo"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "south-sardinia-coastal-gems": {
+          "name": "Gioielli costieri della Sardegna meridionale",
+          "description": "Scopri tre dei siti costieri più affascinanti della Sardegna meridionale con un'escursione di mezza giornata. Inizia con le antiche rovine di Nora che si affacciano su una baia tranquilla, poi rilassati sulle sabbie impalpabili di Su Giudeu, circondate da dune ondulate, e concludi nelle acque cristalline della Baia di Tuerredda. Ogni tappa è a breve distanza in auto e offre storia, paesaggi e luoghi perfetti per nuotare.",
+          "waypoints": {
+            "nora-archaeological-park": {
+              "title": "Parco Archeologico di Nora",
+              "info": "Passeggia tra i resti fenici, cartaginesi e romani su un promontorio sul mare, con mosaici, templi e un teatro a picco sul Mediterraneo."
+            },
+            "su-giudeu-beach": {
+              "title": "Spiaggia di Su Giudeu",
+              "info": "Rilassati sulla sabbia bianca e fine orlata da ginepri e dune, nuota in acque basse e limpide o sali sul crinale per godere di una vista panoramica sulla Laguna di Chia e sui piccoli isolotti al largo."
+            },
+            "tuerredda-bay": {
+              "title": "Baia di Tuerredda",
+              "info": "Termina in una delle calette più incontaminate della Sardegna, un ferro di cavallo riparato di sabbia e acqua color zaffiro, ideale per lo snorkeling, il kayak o semplicemente per prendere il sole."
+            }
+          }
+        }
+      }
+    },
+    "de": {
+      "name": "Sardinien",
+      "region": "Mittelmeer, Italien",
+      "description": "Sardinien ist eine große Mittelmeerinsel und autonome Region Italiens, südlich von Korsika und westlich des italienischen Festlands gelegen. Mit etwa 24.100 km² (9.300 sq mi) ist sie die zweitgrößte Insel im Mittelmeer. Ihr zerklüftetes Landesinnere ist geprägt vom Gennargentu-Gebirge, während ihre 1.850 km (1.150 mi) lange Küste von weißen Sandstränden bis hin zu dramatischen Kalksteinklippen reicht. Cagliari an der Südküste ist die Hauptstadt der Region. Sardinien verfügt über ein einzigartiges nuraghisches Erbe – Tausende von Steintürmen aus der Bronzezeit – sowie eine eigene Kultur und Sprache (Sardisch), eine berühmte Küche (gegrilltes Spanferkel Porceddu, Pane Carasau) und Feste wie Sant’Efisio im Mai. Heute wird die Insel für Wanderungen (der Wanderweg Selvaggio Blu), kristallklares Wasser und stolze lokale Traditionen geschätzt.",
+      "heroImage": {
+        "caption": "Strand von Chia, Sardinien"
+      },
+      "stats": {
+        "area": {
+          "label": "Fläche",
+          "description": "Sardinien ist nach Sizilien die zweitgrößte Insel im Mittelmeer"
+        },
+        "inhabitants": {
+          "label": "Einwohner",
+          "description": "Im Jahr 2025 leben auf Sardinien etwa 1.561.339 Einwohner, was etwa 2,64 % der geschätzten Bevölkerung Italiens von 59.146.260 in diesem Jahr entspricht."
+        },
+        "population-density": {
+          "label": "Bevölkerungsdichte",
+          "description": "eine der am dünnsten besiedelten Regionen Italiens"
+        },
+        "coastline": {
+          "label": "Küstenlinie",
+          "description": "was der Insel ihre berühmten Strände und versteckten Buchten verleiht"
+        },
+        "highest-point": {
+          "label": "Höchster Punkt",
+          "description": "Punta La Marmora, 1.834 m (6.017 ft) – der Gipfel des Gennargentu-Massivs"
+        }
+      },
+      "interestingFacts": {
+        "longevity-blue-zone-sardinia-is-one-of-the-worlds-": {
+          "text": "Blaue Zone der Langlebigkeit: Sardinien ist eine der fünf „Blauen Zonen“ der Welt und weist eine mehr als 20-mal höhere Rate an Hundertjährigen auf als vergleichbare US-Bevölkerungen – etwa 33,6 Hundertjährige pro 100.000 Einwohner – dank Ernährung, Lebensstil und eng verbundenen Gemeinschaften."
+        },
+        "bronzeage-nuraghi-the-island-is-dotted-with-over-7": {
+          "text": "Nuraghen aus der Bronzezeit: Die Insel ist mit über 7.000 Nuraghen übersät, megalithischen Steinturmfestungen, die zwischen 1900 und 730 v. Chr. von der Nuraghenkultur erbaut wurden – mehr als irgendwo sonst in Europa.",
+          "image": {
+            "caption": "Tharros, Sardinien"
+          }
+        },
+        "pink-beach-of-budelli-spiaggia-rosa-on-budelli-isl": {
+          "text": "„Rosa Strand“ von Budelli: Die Spiaggia Rosa auf der Insel Budelli zeichnet sich durch zart rosafarbenen Sand aus, der durch zermahlene Korallen- und Muschelfragmente entsteht. Sie ist einer der wenigen natürlich rosafarbenen Strände der Welt.",
+          "image": {
+            "caption": "Spiaggia Rosa, Cala di Roto"
+          }
+        },
+        "albino-donkeys-of-asinara-on-asinara-national-park": {
+          "text": "Albino-Esel von Asinara: Im Nationalpark Asinara gibt es eine frei lebende Population von Albino-Eseln, Nachkommen von Tieren, die einst zum Transport von Vorräten für Gefangene dienten, als die Insel ein sardisches Zuchthaus war.",
+          "image": {
+            "caption": "Frei laufender Albino-Esel"
+          }
+        }
+      },
+      "historicalInfo": {
+        "text": "Die Geschichte Sardiniens beginnt im Paläolithikum, aber es war die bronzezeitliche Nuraghenkultur (ca. 1800 v. Chr.–200 n. Chr.), die das Wahrzeichen der Insel hinterließ – Tausende von Steinturmfestungen, die Nuraghen genannt werden. Ab dem 8. Jahrhundert v. Chr. errichteten phönizische Händler Küstenemporien, die später von Karthago übernommen wurden, bis Rom Sardinien 238 v. Chr. annektierte und es über sieben Jahrhunderte als Provinz regierte. Nach dem Fall des Weströmischen Reiches geriet die Insel kurzzeitig unter vandalische, dann byzantinische Herrschaft, bevor sich im frühen Mittelalter lokale Adlige zu vier autonomen „Judikaten“ zusammenschlossen. Konkurrierende Ansprüche von Pisa und Genua wichen 1324 der aragonesischen Kontrolle, die das Königreich Sardinien unter iberischer Souveränität begründete. Schließlich wurde die Insel 1720 Teil des savoyischen Staates, dessen „Königreich Sardinien“ 1861 die treibende Kraft für die italienische Einigung sein sollte, wodurch Sardinien zu einer Gründungsregion des modernen Italiens wurde."
+      },
+      "pois": {
+        "nora": {
+          "title": "Nora",
+          "description": "Antike phönizische, karthagische und römische Ruinen auf einer Landzunge mit Blick auf eine Sandbucht – Mosaike, Tempel und ein Theater am Meer vor kristallklarem Wasser."
+        },
+        "su-nuraxi-di-barumini": {
+          "title": "Su Nuraxi di Barumini",
+          "description": "Sardiniens führende bronzezeitliche Stätte: ein massiver Nuraghenkomplex, umgeben von Dorfhütten, heute ein UNESCO-Weltkulturerbe.",
+          "openingHours": "9 - 20 Uhr",
+          "accessibility": "Zugänglich",
+          "bestTimeToVisit": "Früh am Morgen",
+          "address": "Viale Su Nuraxi, 09021 Barumini SU, Italien",
+          "phone": "+390709368128",
+          "gallery": {
+            "images": {
+              "24518384464-af37eda76b-b": {
+                "caption": "Su Nuraxi - Pet_r"
+              }
+            }
+          }
+        },
+        "grotta-di-nettuno": {
+          "title": "Grotta di Nettuno",
+          "description": "Eine spektakuläre Meereshöhle in der Nähe von Alghero, die mit dem Boot oder über die 654 Stufen der „Escala del Cabirol“ erreichbar ist und mit Stalaktiten, Stalagmiten und einem unterirdischen See gefüllt ist.",
+          "openingHours": "9 - 19 Uhr",
+          "address": "07041 Alghero, Province of Sassari, Italien",
+          "phone": "+393457418361",
+          "gallery": {
+            "images": {
+              "alghero-grotta-di-nettuno-1": {
+                "caption": "Die Stalaktiten und Stalagmiten der Grotta di Nettuno"
+              }
+            }
+          }
+        },
+        "cala-goloritz": {
+          "title": "Cala Goloritzé",
+          "description": "Berühmt für seinen hoch aufragenden Kalksteinbogen und seinen Kieselstrand, erreichbar über eine malerische Wanderung oder mit dem Boot – eine der unberührtesten Buchten der Insel.",
+          "gallery": {
+            "images": {
+              "cala-goloritz-5": {
+                "caption": "Die Höhle und die Kalksteinklippen von Cala Goloritzé"
+              }
+            }
+          }
+        },
+        "castelsardo": {
+          "title": "Castelsardo ",
+          "description": "Eine mittelalterliche Stadt auf einem Hügel, gekrönt von einer Festung aus dem 12. Jahrhundert, mit verwinkelten Gassen, Kunsthandwerksläden und Panoramablick auf den Golf von Asinara.",
+          "gallery": {
+            "images": {
+              "castelsardo-province-of-sassari-sardinia-italy-13-": {
+                "caption": "Die Stadt Castelsardo"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "south-sardinia-coastal-gems": {
+          "name": "Küstenschätze Südsardiniens",
+          "description": "Entdecken Sie auf einem Halbtagesausflug drei der faszinierendsten Küstenorte Südsardiniens. Beginnen Sie mit den antiken Ruinen von Nora mit Blick auf eine ruhige Bucht, entspannen Sie sich dann auf dem feinen Sand von Su Giudeu vor sanften Dünen und beenden Sie den Ausflug im kristallklaren Wasser der Bucht von Tuerredda – jede Station ist nur eine kurze Autofahrt entfernt und bietet Geschichte, Landschaft und perfekte Badestellen.",
+          "waypoints": {
+            "nora-archaeological-park": {
+              "title": "Archäologischer Park von Nora",
+              "info": "Spazieren Sie zwischen phönizischen, karthagischen und römischen Überresten auf einer Landzunge am Meer, mit Mosaiken, Tempeln und einem Klippentheater mit Blick auf das Mittelmeer."
+            },
+            "su-giudeu-beach": {
+              "title": "Strand Su Giudeu",
+              "info": "Entspannen Sie sich auf feinem weißen Sand, gesäumt von Wacholder und Dünen, schwimmen Sie in flachem, klarem Wasser oder erklimmen Sie den Bergrücken für einen Panoramablick auf die Laguna di Chia und die winzigen vorgelagerten Inseln."
+            },
+            "tuerredda-bay": {
+              "title": "Bucht von Tuerredda",
+              "info": "Beenden Sie den Tag in einer der unberührtesten Buchten Sardiniens, einer geschützten hufeisenförmigen Bucht mit Sand und saphirblauem Wasser, ideal zum Schnorcheln, Kajakfahren oder einfach nur zum Sonnenbaden."
+            }
+          }
+        }
+      }
+    },
+    "es": {
+      "name": "Cerdeña",
+      "region": "Mar Mediterráneo, Italia",
+      "description": "Cerdeña es una gran isla del Mediterráneo y una región autónoma de Italia, situada al sur de Córcega y al oeste de la península itálica. Con unos 24 100 km² (9300 sq mi), es la segunda isla más grande del Mediterráneo. Su escarpado interior alberga los montes Gennargentu, mientras que sus 1850 km (1150 mi) de costa abarcan desde playas de arena blanca hasta espectaculares acantilados de piedra caliza. Cagliari, en la costa sur, es la capital de la región. Cerdeña presume de un patrimonio nurágico único (miles de torres de piedra de la Edad del Bronce), una cultura y una lengua (el sardo) distintas, además de una célebre gastronomía (cochinillo asado o «porceddu», pan «carasau») y festivales como el de San Efisio en mayo. Hoy en día es apreciada por el senderismo (la ruta Selvaggio Blu), sus aguas cristalinas y unas tradiciones locales de las que sus gentes se sienten muy orgullosas.",
+      "heroImage": {
+        "caption": "Playa de Chia, Cerdeña"
+      },
+      "stats": {
+        "area": {
+          "label": "Superficie",
+          "description": "Cerdeña es la segunda isla más grande del Mediterráneo, después de Sicilia"
+        },
+        "inhabitants": {
+          "label": "Habitantes",
+          "description": "En 2025, Cerdeña tiene una población de aproximadamente 1 561 339 habitantes, lo que representa alrededor del 2,64 % de la población estimada de Italia para ese año, de 59 146 260 personas."
+        },
+        "population-density": {
+          "label": "Densidad de población",
+          "description": "una de las regiones menos densamente pobladas de Italia"
+        },
+        "coastline": {
+          "label": "Litoral",
+          "description": "que le da a la isla sus famosas playas y calas escondidas"
+        },
+        "highest-point": {
+          "label": "Punto más alto",
+          "description": "Punta La Marmora, 1834 m (6017 pies): la cumbre del macizo de Gennargentu"
+        }
+      },
+      "interestingFacts": {
+        "longevity-blue-zone-sardinia-is-one-of-the-worlds-": {
+          "text": "Zona azul de longevidad: Cerdeña es una de las cinco «zonas azules» del mundo, con una tasa de centenarios más de 20 veces superior a la de poblaciones estadounidenses comparables (unos 33,6 centenarios por cada 100 000 habitantes) gracias a la dieta, el estilo de vida y unas comunidades muy unidas."
+        },
+        "bronzeage-nuraghi-the-island-is-dotted-with-over-7": {
+          "text": "Nuragas de la Edad del Bronce: la isla está salpicada de más de 7000 nuragas, fortalezas megalíticas en forma de torre de piedra construidas entre el 1900 y el 730 a. C. por la civilización nurágica; más que en ningún otro lugar de Europa.",
+          "image": {
+            "caption": "Tharros, Cerdeña"
+          }
+        },
+        "pink-beach-of-budelli-spiaggia-rosa-on-budelli-isl": {
+          "text": "La «playa rosa» de Budelli: la Spiaggia Rosa, en la isla de Budelli, presenta una delicada arena de color rosado creada por fragmentos de coral y conchas trituradas, una de las pocas playas naturalmente rosas del mundo.",
+          "image": {
+            "caption": "Spiaggia Rosa, Cala di Roto"
+          }
+        },
+        "albino-donkeys-of-asinara-on-asinara-national-park": {
+          "text": "Asnos albinos de Asinara: en el Parque Nacional de Asinara encontrará una población de asnos albinos en libertad, descendientes de los animales que se utilizaban para transportar los suministros de los prisioneros cuando la isla era un centro penitenciario sardo.",
+          "image": {
+            "caption": "Asno albino en libertad"
+          }
+        }
+      },
+      "historicalInfo": {
+        "text": "La historia de Cerdeña comienza en el Paleolítico, pero fue la civilización nurágica de la Edad del Bronce (aproximadamente del 1800 a. C. al 200 d. C.) la que dejó la seña de identidad de la isla: miles de fortalezas en forma de torre de piedra llamadas nuragas. A partir del siglo VIII a. C., los comerciantes fenicios establecieron emporios costeros, posteriormente absorbidos por Cartago, hasta que Roma anexionó Cerdeña en el 238 a. C. y la gobernó como provincia durante más de siete siglos. Tras la caída del Imperio de Occidente, la isla pasó brevemente bajo dominio vándalo y luego bizantino, antes de que los nobles locales se organizaran en cuatro «juzgados» autónomos a principios de la Edad Media. Las pretensiones rivales de Pisa y Génova dieron paso en 1324 al control aragonés, que estableció el Reino de Cerdeña bajo soberanía ibérica. Finalmente, en 1720 la isla pasó a formar parte del Estado de Saboya, cuyo «Reino de Cerdeña» lideraría el impulso hacia la unificación italiana en 1861, convirtiendo a Cerdeña en una de las regiones fundadoras de la Italia moderna."
+      },
+      "pois": {
+        "nora": {
+          "title": "Nora",
+          "description": "Antiguas ruinas fenicias, cartaginesas y romanas en un promontorio con vistas a una bahía de arena: mosaicos, templos y un teatro junto al mar con aguas cristalinas de fondo."
+        },
+        "su-nuraxi-di-barumini": {
+          "title": "Su Nuraxi di Barumini",
+          "description": "El principal yacimiento de la Edad del Bronce de Cerdeña: un enorme complejo de nuragas rodeado de cabañas de pueblo, hoy monumento declarado Patrimonio de la Humanidad por la UNESCO.",
+          "openingHours": "9:00 - 20:00",
+          "accessibility": "Accesible",
+          "bestTimeToVisit": "A primera hora de la mañana",
+          "address": "Viale Su Nuraxi, 09021 Barumini SU, Italien",
+          "phone": "+390709368128",
+          "gallery": {
+            "images": {
+              "24518384464-af37eda76b-b": {
+                "caption": "Su Nuraxi - Pet_r"
+              }
+            }
+          }
+        },
+        "grotta-di-nettuno": {
+          "title": "Gruta de Neptuno",
+          "description": "Una espectacular cueva marina cerca de Alguer a la que se llega en barco o por la «Escala del Cabirol» de 654 escalones, llena de estalactitas, estalagmitas y un lago subterráneo.",
+          "openingHours": "9:00 - 19:00",
+          "address": "07041 Alghero, Province of Sassari, Italien",
+          "phone": "+393457418361",
+          "gallery": {
+            "images": {
+              "alghero-grotta-di-nettuno-1": {
+                "caption": "Las estalactitas y estalagmitas de la Gruta de Neptuno"
+              }
+            }
+          }
+        },
+        "cala-goloritz": {
+          "title": "Cala Goloritzé",
+          "description": "Famosa por su imponente arco de piedra caliza y su playa de guijarros, accesible a través de una pintoresca ruta de senderismo o en barco, es una de las calas más vírgenes de la isla.",
+          "gallery": {
+            "images": {
+              "cala-goloritz-5": {
+                "caption": "La cueva y los acantilados de piedra caliza de Cala Goloritzé"
+              }
+            }
+          }
+        },
+        "castelsardo": {
+          "title": "Castelsardo ",
+          "description": "Un pueblo medieval en lo alto de una colina coronado por una fortaleza del siglo XII, con callejuelas sinuosas, talleres de artesanos y vistas panorámicas del golfo de Asinara.",
+          "gallery": {
+            "images": {
+              "castelsardo-province-of-sassari-sardinia-italy-13-": {
+                "caption": "El pueblo de Castelsardo"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "south-sardinia-coastal-gems": {
+          "name": "Joyas costeras del sur de Cerdeña",
+          "description": "Descubra tres de los enclaves costeros más cautivadores del sur de Cerdeña en una excursión de medio día. Empiece por las antiguas ruinas de Nora, con vistas a una tranquila bahía; después, relájese en las arenas de Su Giudeu, rodeada de dunas, y termine en las aguas cristalinas de la bahía de Tuerredda. Todas las paradas están a poca distancia en coche y ofrecen historia, paisajes y lugares perfectos para nadar.",
+          "waypoints": {
+            "nora-archaeological-park": {
+              "title": "Parque Arqueológico de Nora",
+              "info": "Pasee entre restos fenicios, cartagineses y romanos en un promontorio junto al mar, con mosaicos, templos y un teatro en un acantilado con vistas al Mediterráneo."
+            },
+            "su-giudeu-beach": {
+              "title": "Playa de Su Giudeu",
+              "info": "Relájese en la fina arena blanca bordeada de enebros y dunas, nade en aguas claras y poco profundas o suba a la cresta para disfrutar de las vistas panorámicas de la laguna de Chia y los pequeños islotes cercanos a la costa."
+            },
+            "tuerredda-bay": {
+              "title": "Bahía de Tuerredda",
+              "info": "Termine en una de las calas más vírgenes de Cerdeña, una bahía resguardada en forma de herradura de arena y aguas de color zafiro, ideal para bucear, hacer kayak o simplemente tomar el sol."
+            }
+          }
+        }
+      }
+    },
+    "pt": {
+      "name": "Sardenha",
+      "region": "Mar Mediterrâneo, Itália",
+      "description": "A Sardenha é uma grande ilha mediterrânica e uma região autónoma da Itália, situada a sul da Córsega e a oeste da Itália continental. Com cerca de 24 100 km² (9 300 sq mi), é a segunda maior ilha do Mediterrâneo. O seu interior acidentado apresenta as montanhas Gennargentu, enquanto os seus 1 850 km (1 150 mi) de costa vão desde praias de areia branca a impressionantes falésias de calcário. Cagliari, na costa sul, é a capital regional. A Sardenha possui um património nurágico único — milhares de torres de pedra da Idade do Bronze — e uma cultura e língua distintas (sardo), juntamente com uma gastronomia célebre (leitão assado \"porceddu\", pão \"carasau\") e festivais como o de Sant'Efisio, em maio. Atualmente, é apreciada pelas suas caminhadas (o trilho Selvaggio Blu), águas cristalinas e tradições locais de forte orgulho.",
+      "heroImage": {
+        "caption": "Praia de Chia, Sardenha"
+      },
+      "stats": {
+        "area": {
+          "label": "Área",
+          "description": "A Sardenha é a segunda maior ilha do Mediterrâneo, a seguir à Sicília"
+        },
+        "inhabitants": {
+          "label": "Habitantes",
+          "description": "Em 2025, a Sardenha terá aproximadamente 1 561 339 habitantes, o que representa cerca de 2,64% da população estimada da Itália para esse ano, de 59 146 260 habitantes."
+        },
+        "population-density": {
+          "label": "Densidade populacional",
+          "description": "uma das regiões menos densamente povoadas de Itália"
+        },
+        "coastline": {
+          "label": "Litoral",
+          "description": "dando à ilha as suas famosas praias e enseadas escondidas"
+        },
+        "highest-point": {
+          "label": "Ponto mais alto",
+          "description": "Punta La Marmora, 1 834 m (6 017 pés) — o cume do maciço de Gennargentu"
+        }
+      },
+      "interestingFacts": {
+        "longevity-blue-zone-sardinia-is-one-of-the-worlds-": {
+          "text": "Zona Azul de Longevidade: A Sardenha é uma das cinco \"Zonas Azuis\" do mundo, com uma taxa de centenários 20 vezes superior à de populações comparáveis nos EUA — cerca de 33,6 centenários por 100 000 habitantes — graças à dieta, ao estilo de vida e a comunidades muito unidas."
+        },
+        "bronzeage-nuraghi-the-island-is-dotted-with-over-7": {
+          "text": "Nuragues da Idade do Bronze: A ilha está repleta de mais de 7 000 nuragues, fortalezas megalíticas em forma de torre de pedra construídas entre 1900-730 a.C. pela civilização nurágica — mais do que em qualquer outro lugar na Europa.",
+          "image": {
+            "caption": "Tharros, Sardenha"
+          }
+        },
+        "pink-beach-of-budelli-spiaggia-rosa-on-budelli-isl": {
+          "text": "A \"Praia Rosa\" de Budelli: A Spiaggia Rosa, na Ilha de Budelli, apresenta uma areia delicada de cor rosada, criada por fragmentos de corais e conchas esmagados, uma das poucas praias naturalmente cor-de-rosa do mundo.",
+          "image": {
+            "caption": "Spiaggia Rosa, Cala di Roto"
+          }
+        },
+        "albino-donkeys-of-asinara-on-asinara-national-park": {
+          "text": "Burros albinos de Asinara: No Parque Nacional de Asinara, encontrará uma população de burros albinos em liberdade, descendentes de animais que outrora foram utilizados para transportar os mantimentos dos prisioneiros quando a ilha era uma penitenciária da Sardenha.",
+          "image": {
+            "caption": "Burro albino a vaguear livremente"
+          }
+        }
+      },
+      "historicalInfo": {
+        "text": "A história da Sardenha começa no Paleolítico, mas foi a civilização nurágica da Idade do Bronze (aproximadamente 1800 a.C.–200 d.C.) que deixou a marca da ilha — milhares de fortalezas em forma de torre de pedra chamadas nuragues. A partir do século VIII a.C., os comerciantes fenícios estabeleceram entrepostos costeiros, mais tarde absorvidos por Cartago, até que Roma anexou a Sardenha em 238 a.C. e a governou como província durante mais de sete séculos. Após a queda do Império Ocidental, a ilha passou brevemente pelo domínio vândalo e depois bizantino, antes de os nobres locais se organizarem em quatro \"Judicados\" autónomos no início da Idade Média. As reivindicações concorrentes de Pisa e Génova deram lugar, em 1324, ao controlo aragonês, estabelecendo o Reino da Sardenha sob soberania ibérica. Finalmente, em 1720, a ilha tornou-se parte do estado de Saboia, cujo \"Reino da Sardenha\" lideraria o movimento para a unificação italiana em 1861, tornando a Sardenha uma região fundadora da Itália moderna."
+      },
+      "pois": {
+        "nora": {
+          "title": "Nora",
+          "description": "Antigas ruínas fenícias, cartaginesas e romanas num promontório com vista para uma baía de areia — mosaicos, templos e um teatro à beira-mar emoldurado por águas cristalinas."
+        },
+        "su-nuraxi-di-barumini": {
+          "title": "Su Nuraxi di Barumini",
+          "description": "O principal local da Idade do Bronze da Sardenha: um enorme complexo de nuragues rodeado por cabanas de aldeia, atualmente um monumento do Património Mundial da UNESCO.",
+          "openingHours": "09:00 - 20:00",
+          "accessibility": "Acessível",
+          "bestTimeToVisit": "De manhã cedo",
+          "address": "Viale Su Nuraxi, 09021 Barumini SU, Italien",
+          "phone": "+390709368128",
+          "gallery": {
+            "images": {
+              "24518384464-af37eda76b-b": {
+                "caption": "Su Nuraxi - Pet_r"
+              }
+            }
+          }
+        },
+        "grotta-di-nettuno": {
+          "title": "Gruta de Neptuno",
+          "description": "Uma espetacular gruta marítima perto de Alghero, acessível por barco ou pela \"Escala del Cabirol\" de 654 degraus, repleta de estalactites, estalagmites e um lago subterrâneo.",
+          "openingHours": "09:00 - 19:00",
+          "address": "07041 Alghero, Province of Sassari, Italien",
+          "phone": "+393457418361",
+          "gallery": {
+            "images": {
+              "alghero-grotta-di-nettuno-1": {
+                "caption": "As estalactites e estalagmites da Gruta de Neptuno"
+              }
+            }
+          }
+        },
+        "cala-goloritz": {
+          "title": "Cala Goloritzé",
+          "description": "Famosa pelo seu imponente arco de calcário e praia de seixos, acessível através de uma caminhada cénica ou de barco — uma das enseadas mais imaculadas da ilha.",
+          "gallery": {
+            "images": {
+              "cala-goloritz-5": {
+                "caption": "A gruta e as falésias de calcário de Cala Goloritzé"
+              }
+            }
+          }
+        },
+        "castelsardo": {
+          "title": "Castelsardo ",
+          "description": "Uma cidade medieval no topo de uma colina, coroada por uma fortaleza do século XII, com ruelas sinuosas, oficinas de artesanato e vistas panorâmicas sobre o Golfo de Asinara.",
+          "gallery": {
+            "images": {
+              "castelsardo-province-of-sassari-sardinia-italy-13-": {
+                "caption": "A cidade de Castelsardo"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "south-sardinia-coastal-gems": {
+          "name": "Jóias costeiras do Sul da Sardenha",
+          "description": "Descubra três dos locais costeiros mais cativantes do sul da Sardenha numa excursão de meio dia. Comece com as antigas ruínas de Nora, com vista para uma baía tranquila, depois relaxe nas areias finas de Su Giudeu, rodeada por dunas ondulantes, e termine nas águas cristalinas da Baía de Tuerredda — cada paragem fica a uma curta distância de carro e oferece história, paisagens e locais perfeitos para nadar.",
+          "waypoints": {
+            "nora-archaeological-park": {
+              "title": "Parque Arqueológico de Nora",
+              "info": "Passeie entre vestígios fenícios, cartagineses e romanos num promontório à beira-mar, com mosaicos, templos e um teatro na falésia com vista para o Mediterrâneo."
+            },
+            "su-giudeu-beach": {
+              "title": "Praia de Su Giudeu",
+              "info": "Relaxe na areia branca e fina, rodeada por zimbros e dunas, nade em águas límpidas e pouco profundas, ou suba ao cume para ter vistas panorâmicas da Laguna di Chia e das pequenas ilhotas ao largo da costa."
+            },
+            "tuerredda-bay": {
+              "title": "Baía de Tuerredda",
+              "info": "Termine numa das enseadas mais imaculadas da Sardenha, uma ferradura abrigada de areia e água safira, ideal para snorkeling, caiaque ou simplesmente para apanhar sol."
+            }
+          }
+        }
+      }
+    },
+    "ja": {
+      "name": "サルデーニャ",
+      "region": "地中海、イタリア",
+      "description": "サルデーニャは地中海に浮かぶ大きな島で、イタリアの自治州です。コルシカ島の南、イタリア本土の西に位置しています。面積は約24,100km²（9,300平方マイル）で、地中海で2番目に大きな島です。起伏の激しい内陸部にはジェンナルジェントゥ山地があり、一方、1,850km（1,150マイル）に及ぶ海岸線は、白砂のビーチからドラマチックな石灰岩の崖まで多岐にわたります。南海岸に位置するカリアリが州都です。サルデーニャは、青銅器時代の何千もの石の塔というユニークなヌラーゲ遺産、独自の文化と言語（サルデーニャ語）、有名な料理（子豚の丸焼き「ポルチェッドゥ」、薄焼きパン「パーネ・カラザウ」）、そして5月の聖エフィジオ祭のような祭りを誇っています。今日では、ハイキング（セルヴァッジョ・ブル・トレイル）、透き通った海、そして誇り高い地元の伝統で高く評価されています。",
+      "heroImage": {
+        "caption": "キアビーチ、サルデーニャ"
+      },
+      "stats": {
+        "area": {
+          "label": "面積",
+          "description": "サルデーニャはシチリアに次いで地中海で2番目に大きい島です"
+        },
+        "inhabitants": {
+          "label": "住民",
+          "description": "2025年現在、サルデーニャには約1,561,339人の住民がおり、これは同年のイタリアの推定人口59,146,260人の約2.64%に相当します。"
+        },
+        "population-density": {
+          "label": "人口密度",
+          "description": "イタリアで最も人口密度が低い地域の一つ"
+        },
+        "coastline": {
+          "label": "海岸線",
+          "description": "島に有名なビーチや隠れた入り江をもたらしています"
+        },
+        "highest-point": {
+          "label": "最高地点",
+          "description": "ラ・マルモラ山、1,834m（6,017フィート）— ジェンナルジェントゥ山塊の山頂"
+        }
+      },
+      "interestingFacts": {
+        "longevity-blue-zone-sardinia-is-one-of-the-worlds-": {
+          "text": "長寿のブルーゾーン：サルデーニャは世界の5つの「ブルーゾーン」の1つで、米国の同等の人口と比較して20倍以上の百寿者率（住民10万人あたり約33.6人）を誇ります。これは食事、ライフスタイル、緊密なコミュニティのおかげです。"
+        },
+        "bronzeage-nuraghi-the-island-is-dotted-with-over-7": {
+          "text": "青銅器時代のヌラーゲ：島には、ヌラーゲ文明によって紀元前1900年から730年の間に建てられた7,000以上のヌラーゲ（巨石の塔の要塞）が点在しており、これはヨーロッパの他のどの場所よりも多い数です。",
+          "image": {
+            "caption": "タロス、サルデーニャ"
+          }
+        },
+        "pink-beach-of-budelli-spiaggia-rosa-on-budelli-isl": {
+          "text": "ブデッリ島の「ピンクビーチ」：ブデッリ島の「スピアッジャ・ローザ」は、砕かれたサンゴや貝殻の破片によってできた繊細なピンク色の砂が特徴で、世界でも数少ない自然のピンク色のビーチの一つです。",
+          "image": {
+            "caption": "スピアッジャ・ローザ、カラ・ディ・ロト"
+          }
+        },
+        "albino-donkeys-of-asinara-on-asinara-national-park": {
+          "text": "アジナーラ島の白いロバ：アジナーラ国立公園には、野生の白いロバの群れがいます。これらは、島がサルデーニャの刑務所だった頃、囚人の物資を運ぶために使われていた動物の子孫です。",
+          "image": {
+            "caption": "自由に歩き回る白いロバ"
+          }
+        }
+      },
+      "historicalInfo": {
+        "text": "サルデーニャの物語は旧石器時代に始まりますが、島の象徴を残したのは青銅器時代のヌラーゲ文明（紀元前1800年頃～西暦200年頃）でした。それはヌラーゲと呼ばれる何千もの石の塔の要塞です。紀元前8世紀以降、フェニキアの商人が沿岸に商業拠点を設立し、後にカルタゴに吸収されましたが、紀元前238年にローマがサルデーニャを併合し、7世紀以上にわたって属州として統治しました。西ローマ帝国の崩壊後、島はヴァンダル族、次いでビザンツ帝国の支配下に入りましたが、中世初期に地元の貴族が4つの自治的な「ジュディカーティ」を組織しました。ピサとジェノヴァによる競合する領有権主張は、1324年にアラゴン王国の支配に取って代わられ、イベリア主権下のサルデーニャ王国が設立されました。最終的に、1720年に島はサヴォイア家の国家の一部となり、その「サルデーニャ王国」が1861年のイタリア統一運動を主導し、サルデーニャは近代イタリアの創設地域となりました。"
+      },
+      "pois": {
+        "nora": {
+          "title": "ノラ",
+          "description": "砂浜の湾を見下ろす岬にある古代フェニキア、カルタゴ、ローマの遺跡。モザイク、神殿、そして透き通った海を背景にした海辺の劇場があります。"
+        },
+        "su-nuraxi-di-barumini": {
+          "title": "スー・ヌラージ・ディ・バルーミニ",
+          "description": "サルデーニャを代表する青銅器時代の遺跡。村の小屋に囲まれた巨大なヌラーゲ複合体で、現在はユネスコの世界遺産に登録されています。",
+          "openingHours": "午前9時～午後8時",
+          "accessibility": "アクセス可能",
+          "bestTimeToVisit": "早朝",
+          "address": "Viale Su Nuraxi, 09021 Barumini SU, Italien",
+          "phone": "+390709368128",
+          "gallery": {
+            "images": {
+              "24518384464-af37eda76b-b": {
+                "caption": "スー・ヌラージ - Pet_r"
+              }
+            }
+          }
+        },
+        "grotta-di-nettuno": {
+          "title": "ネプチューンの洞窟",
+          "description": "アルゲーロ近郊の壮大な海食洞。ボートまたは654段の「エスカラ・デル・カビロル」でアクセスでき、鍾乳石、石筍、地底湖で満たされています。",
+          "openingHours": "午前9時～午後7時",
+          "address": "07041 Alghero, Province of Sassari, Italien",
+          "phone": "+393457418361",
+          "gallery": {
+            "images": {
+              "alghero-grotta-di-nettuno-1": {
+                "caption": "ネプチューンの洞窟の鍾乳石と石筍"
+              }
+            }
+          }
+        },
+        "cala-goloritz": {
+          "title": "カラ・ゴロリッツェ",
+          "description": "そびえ立つ石灰岩のアーチと小石のビーチで有名。風光明媚なハイキングまたはボートでアクセス可能で、島で最も手付かずの入り江の一つです。",
+          "gallery": {
+            "images": {
+              "cala-goloritz-5": {
+                "caption": "カラ・ゴロリッツェの洞窟と石灰岩の崖"
+              }
+            }
+          }
+        },
+        "castelsardo": {
+          "title": "カステルサルド ",
+          "description": "12世紀の要塞が頂上にそびえる中世の丘の上の町。曲がりくねった路地、職人の工房、アジナーラ湾のパノラマビューが楽しめます。",
+          "gallery": {
+            "images": {
+              "castelsardo-province-of-sassari-sardinia-italy-13-": {
+                "caption": "カステルサルドの町"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "south-sardinia-coastal-gems": {
+          "name": "南サルデーニャの海岸の宝石",
+          "description": "半日ツアーで南サルデーニャの最も魅力的な3つの海岸スポットを発見しましょう。穏やかな湾を見下ろす古代ノラの遺跡から始め、次に起伏のある砂丘を背景にしたス・ジュデウのパウダーサンドでリラックスし、最後にトゥエレッダ湾の透き通った水で締めくくります。各停留所は車ですぐの距離にあり、歴史、風景、そして完璧な海水浴スポットを提供します。",
+          "waypoints": {
+            "nora-archaeological-park": {
+              "title": "ノラ考古学公園",
+              "info": "海辺の岬にあるフェニキア、カルタゴ、ローマの遺跡を散策。モザイク、神殿、地中海を見下ろす崖の上の劇場があります。"
+            },
+            "su-giudeu-beach": {
+              "title": "ス・ジュデウ・ビーチ",
+              "info": "ジュニパーと砂丘に縁取られた白い砂浜でリラックスしたり、浅く澄んだ水で泳いだり、尾根に登ってキアのラグーンや沖合の小さな島々のパノラマビューを楽しんだりできます。"
+            },
+            "tuerredda-bay": {
+              "title": "トゥエレッダ湾",
+              "info": "サルデーニャで最も手付かずの入り江の一つで締めくくります。砂とサファイア色の水が広がる保護された馬蹄形の入り江は、シュノーケリング、カヤック、または単に日光浴をするのに最適です。"
+            }
+          }
+        }
+      }
+    },
+    "fr": {
+      "name": "Sardaigne",
+      "region": "Mer Méditerranée, Italie",
+      "description": "La Sardaigne est une grande île de la Méditerranée et une région autonome d'Italie, située au sud de la Corse et à l'ouest de l'Italie continentale. Avec ses quelque 24 100 km² (9 300 sq mi), c'est la deuxième plus grande île de la Méditerranée. Son intérieur accidenté est caractérisé par les montagnes du Gennargentu, tandis que ses 1 850 km (1 150 mi) de côtes alternent plages de sable blanc et falaises de calcaire spectaculaires. Cagliari, sur la côte sud, est la capitale régionale. La Sardaigne possède un héritage nuragique unique — des milliers de tours de pierre de l'âge du bronze — ainsi qu'une culture et une langue distinctes (le sarde), une cuisine réputée (le cochon de lait rôti « porceddu », le pain « carasau ») et des festivals comme celui de Sant'Efisio en mai. Aujourd'hui, elle est prisée pour la randonnée (le sentier Selvaggio Blu), ses eaux cristallines et ses traditions locales dont les habitants sont très fiers.",
+      "heroImage": {
+        "caption": "Plage de Chia, Sardaigne"
+      },
+      "stats": {
+        "area": {
+          "label": "Superficie",
+          "description": "La Sardaigne est la deuxième plus grande île de la Méditerranée après la Sicile"
+        },
+        "inhabitants": {
+          "label": "Habitants",
+          "description": "En 2025, la Sardaigne compte environ 1 561 339 habitants, ce qui représente environ 2,64 % de la population italienne estimée à 59 146 260 personnes cette année-là."
+        },
+        "population-density": {
+          "label": "Densité de population",
+          "description": "l'une des régions les moins densément peuplées d'Italie"
+        },
+        "coastline": {
+          "label": "Littoral",
+          "description": "donnant à l'île ses plages réputées et ses criques secrètes"
+        },
+        "highest-point": {
+          "label": "Point culminant",
+          "description": "Punta La Marmora, 1 834 m (6 017 ft) — le sommet du massif du Gennargentu"
+        }
+      },
+      "interestingFacts": {
+        "longevity-blue-zone-sardinia-is-one-of-the-worlds-": {
+          "text": "Zone bleue de longévité : la Sardaigne est l'une des cinq « zones bleues » du monde, affichant un taux de centenaires plus de 20 fois supérieur à celui de populations américaines comparables — environ 33,6 centenaires pour 100 000 habitants — grâce à l'alimentation, au mode de vie et à des communautés très soudées."
+        },
+        "bronzeage-nuraghi-the-island-is-dotted-with-over-7": {
+          "text": "Nuraghes de l'âge du bronze : l'île est parsemée de plus de 7 000 nuraghes, forteresses-tours mégalithiques en pierre construites entre 1900 et 730 av. J.-C. par la civilisation nuragique, plus que partout ailleurs en Europe.",
+          "image": {
+            "caption": "Tharros, Sardaigne"
+          }
+        },
+        "pink-beach-of-budelli-spiaggia-rosa-on-budelli-isl": {
+          "text": "« Plage rose » de Budelli : la Spiaggia Rosa sur l'île de Budelli se caractérise par un sable délicat de couleur rosée, créé par des fragments de coraux et de coquillages broyés, l'une des rares plages naturellement roses au monde.",
+          "image": {
+            "caption": "Spiaggia Rosa, Cala di Roto"
+          }
+        },
+        "albino-donkeys-of-asinara-on-asinara-national-park": {
+          "text": "Ânes albinos d'Asinara : dans le parc national d'Asinara, vous trouverez une population d'ânes albinos en liberté, descendants d'animaux autrefois utilisés pour transporter les provisions des prisonniers lorsque l'île était un pénitencier sarde.",
+          "image": {
+            "caption": "Âne albinos en liberté"
+          }
+        }
+      },
+      "historicalInfo": {
+        "text": "L'histoire de la Sardaigne commence au Paléolithique, mais c'est la civilisation nuragique de l'âge du bronze (environ 1800 av. J.-C. à 200 apr. J.-C.) qui a laissé la marque de l'île : des milliers de forteresses-tours en pierre appelées nuraghes. À partir du VIIIe siècle av. J.-C., les commerçants phéniciens établirent des comptoirs côtiers, plus tard absorbés par Carthage, jusqu'à ce que Rome annexe la Sardaigne en 238 av. J.-C. et la gouverne comme une province pendant plus de sept siècles. Après la chute de l'Empire d'Occident, l'île passa brièvement sous la domination vandale puis byzantine avant que les nobles locaux ne s'organisent en quatre « Judicats » autonomes au début du Moyen Âge. Les revendications concurrentes de Pise et de Gênes cédèrent la place en 1324 au contrôle aragonais, qui établit le royaume de Sardaigne sous souveraineté ibérique. Finalement, en 1720, l'île devint partie intégrante de l'État de Savoie, dont le « royaume de Sardaigne » mènera la marche vers l'unification italienne en 1861, faisant de la Sardaigne une région fondatrice de l'Italie moderne."
+      },
+      "pois": {
+        "nora": {
+          "title": "Nora",
+          "description": "Anciennes ruines phéniciennes, carthaginoises et romaines sur un promontoire surplombant une baie de sable — mosaïques, temples et un théâtre en bord de mer sur fond d'eaux cristallines."
+        },
+        "su-nuraxi-di-barumini": {
+          "title": "Su Nuraxi di Barumini",
+          "description": "Le plus important site de l'âge du bronze de Sardaigne : un immense complexe nuragique entouré de huttes de village, aujourd'hui monument classé au patrimoine mondial de l'UNESCO.",
+          "openingHours": "9h - 20h",
+          "accessibility": "Accessible",
+          "bestTimeToVisit": "Tôt le matin",
+          "address": "Viale Su Nuraxi, 09021 Barumini SU, Italien",
+          "phone": "+390709368128",
+          "gallery": {
+            "images": {
+              "24518384464-af37eda76b-b": {
+                "caption": "Su Nuraxi - Pet_r"
+              }
+            }
+          }
+        },
+        "grotta-di-nettuno": {
+          "title": "Grotte de Neptune",
+          "description": "Une grotte marine spectaculaire près d'Alghero, accessible par bateau ou par l'« Escala del Cabirol » de 654 marches, remplie de stalactites, de stalagmites et d'un lac souterrain.",
+          "openingHours": "9h - 19h",
+          "address": "07041 Alghero, Province of Sassari, Italien",
+          "phone": "+393457418361",
+          "gallery": {
+            "images": {
+              "alghero-grotta-di-nettuno-1": {
+                "caption": "Les stalactites et stalagmites de la Grotte de Neptune"
+              }
+            }
+          }
+        },
+        "cala-goloritz": {
+          "title": "Cala Goloritzé",
+          "description": "Célèbre pour son arche de calcaire et sa plage de galets, accessible par une randonnée panoramique ou par bateau — l'une des criques les plus préservées de l'île.",
+          "gallery": {
+            "images": {
+              "cala-goloritz-5": {
+                "caption": "La grotte et les falaises de calcaire de Cala Goloritzé"
+              }
+            }
+          }
+        },
+        "castelsardo": {
+          "title": "Castelsardo ",
+          "description": "Une ville médiévale au sommet d'une colline, couronnée par une forteresse du XIIe siècle, des ruelles sinueuses, des ateliers d'artisans et des vues panoramiques sur le golfe de l'Asinara.",
+          "gallery": {
+            "images": {
+              "castelsardo-province-of-sassari-sardinia-italy-13-": {
+                "caption": "La ville de Castelsardo"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "south-sardinia-coastal-gems": {
+          "name": "Joyaux côtiers du sud de la Sardaigne",
+          "description": "Découvrez trois des sites côtiers les plus captivants du sud de la Sardaigne lors d'une excursion d'une demi-journée. Commencez par les ruines antiques de Nora surplombant une baie tranquille, puis détendez-vous sur le sable fin de Su Giudeu, adossé à des dunes vallonnées, et terminez dans les eaux cristallines de la baie de Tuerredda. Chaque arrêt est à une courte distance en voiture et offre histoire, paysages et lieux de baignade parfaits.",
+          "waypoints": {
+            "nora-archaeological-park": {
+              "title": "Parc archéologique de Nora",
+              "info": "Déambulez parmi les vestiges phéniciens, carthaginois et romains sur un promontoire en bord de mer, avec des mosaïques, des temples et un théâtre à flanc de falaise surplombant la Méditerranée."
+            },
+            "su-giudeu-beach": {
+              "title": "Plage de Su Giudeu",
+              "info": "Détendez-vous sur du sable blanc et fin bordé de genévriers et de dunes, nagez dans des eaux claires et peu profondes, ou grimpez sur la crête pour une vue panoramique sur la lagune de Chia et les petits îlots au large."
+            },
+            "tuerredda-bay": {
+              "title": "Baie de Tuerredda",
+              "info": "Terminez dans l'une des criques les plus préservées de Sardaigne, une anse abritée en forme de fer à cheval, avec du sable et une eau saphir, idéale pour la plongée avec tuba, le kayak ou simplement pour prendre le soleil."
+            }
+          }
+        }
+      }
+    }
+  }
+}

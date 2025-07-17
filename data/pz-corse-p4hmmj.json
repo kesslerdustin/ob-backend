@@ -1,0 +1,1202 @@
+{
+  "likes": [],
+  "id": "pz-corse-p4hmmj",
+  "author": "Wildscope",
+  "priority": 1,
+  "official": true,
+  "active": true,
+  "searchRadius": 100,
+  "center": [
+    42.124402,
+    9.047261
+  ],
+  "areaPolygon": [],
+  "customStyle": {
+    "color": "#4a90e2",
+    "icon": "mountain"
+  },
+  "heroImage": {
+    "storageRef": "partner-zones/pz-corse-p4hmmj/hero/piana-in-corsica-1601201044mst.jpg",
+    "priority": "high",
+    "imageSource": "Public Domain Images"
+  },
+  "contact": {
+    "website": "",
+    "phone": "",
+    "email": "",
+    "emergencyPhone": ""
+  },
+  "historicalInfo": {
+    "icon": "compass",
+    "images": {
+      "martello-tower-st-fiorenza-bay-corsica-sketched-17": {
+        "storageRef": "partner-zones/pz-corse-p4hmmj/history/martello-tower-st-fiorenza-bay-corsica-sketched-17.jpg",
+        "imageSource": "GetArchive"
+      }
+    }
+  },
+  "quiz": {
+    "settings": {
+      "timePerQuestion": 30,
+      "passingScore": 70,
+      "randomizeQuestions": true,
+      "showExplanations": true
+    },
+    "rewards": {
+      "bronzeScore": 60,
+      "silverScore": 80,
+      "goldScore": 90,
+      "completionAchievement": ""
+    },
+    "questions": {}
+  },
+  "stats": {
+    "area": {
+      "icon": "resize",
+      "value": "8722 km²",
+      "unit": "",
+      "secondaryValue": "3368 mi²",
+      "secondaryUnit": ""
+    },
+    "coastline-length": {
+      "icon": "landscape",
+      "value": "1000",
+      "unit": "km",
+      "secondaryValue": "621",
+      "secondaryUnit": "miles"
+    },
+    "population": {
+      "icon": "people",
+      "value": "355 528",
+      "unit": "",
+      "secondaryValue": "",
+      "secondaryUnit": ""
+    },
+    "population-density": {
+      "icon": "",
+      "value": "41 / km²",
+      "unit": "",
+      "secondaryValue": "106  / mi²",
+      "secondaryUnit": ""
+    },
+    "highest-point": {
+      "icon": "",
+      "value": "2706",
+      "unit": "m",
+      "secondaryValue": "8878",
+      "secondaryUnit": "ft"
+    }
+  },
+  "interestingFacts": {
+    "ancient-inhabitation-corsica-has-been-continuously": {
+      "icon": "history_edu",
+      "image": {
+        "storageRef": "partner-zones/pz-corse-p4hmmj/facts/piedicroce-couvent-ruin.jpg",
+        "imageSource": "Wikimedia Commons"
+      }
+    },
+    "napoleons-birthplace-french-ownership-after-centur": {
+      "icon": "history",
+      "image": {
+        "storageRef": "partner-zones/pz-corse-p4hmmj/facts/napolen-bonaparte.jpg",
+        "imageSource": ""
+      }
+    },
+    "living-language-although-french-is-the-official-to": {
+      "icon": "chatbubbles",
+      "image": {
+        "storageRef": "",
+        "imageSource": ""
+      }
+    },
+    "chestnut-civilization-from-the-14th-century-onward": {
+      "icon": "tree-outline",
+      "image": {
+        "storageRef": "partner-zones/pz-corse-p4hmmj/facts/castanea-sativa-jpg-c0.jpg",
+        "imageSource": ""
+      }
+    },
+    "corsicas-landscape-spans-multiple-mediterranean-li": {
+      "icon": "earth",
+      "image": {
+        "storageRef": "",
+        "imageSource": ""
+      }
+    }
+  },
+  "news": {},
+  "pois": {
+    "calvi": {
+      "type": "village",
+      "coords": [
+        42.568404,
+        8.760599
+      ],
+      "amenities": [
+        "accessibility",
+        "atm",
+        "bakery",
+        "benches",
+        "communication",
+        "gift_shop",
+        "guesthouse",
+        "guided_tours",
+        "museum",
+        "picnic_tables",
+        "restaurant",
+        "visitor_center"
+      ],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-corse-p4hmmj/pois/calvi/",
+        "images": {
+          "calvi-semper-fidelis": {
+            "filename": "calvi-semper-fidelis.jpg",
+            "type": "secondary",
+            "imageSource": ""
+          }
+        }
+      }
+    },
+    "bonifacio": {
+      "type": "village",
+      "coords": [
+        41.387633,
+        9.15954
+      ],
+      "amenities": [
+        "accessibility",
+        "bakery",
+        "benches",
+        "communication",
+        "guesthouse",
+        "guided_tours",
+        "museum",
+        "pet_friendly",
+        "restaurant",
+        "restrooms",
+        "visitor_center"
+      ],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-corse-p4hmmj/pois/poi-2/",
+        "images": {}
+      }
+    },
+    "monte-cinto": {
+      "type": "viewpoint",
+      "coords": [
+        42.378766,
+        8.945542
+      ],
+      "amenities": [],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-corse-p4hmmj/pois/poi-3/",
+        "images": {}
+      }
+    },
+    "fango-valley": {
+      "type": "picnic_area",
+      "coords": [
+        42.383074,
+        8.752233
+      ],
+      "amenities": [
+        "parking"
+      ],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-corse-p4hmmj/pois/fango-valley/",
+        "images": {
+          "35490980025-0763d6526a-b": {
+            "filename": "35490980025-0763d6526a-b.jpg",
+            "type": "secondary",
+            "imageSource": ""
+          }
+        }
+      }
+    },
+    "corsicas-west-coast-scenic-drive": {
+      "type": "viewpoint",
+      "coords": [
+        41.83467,
+        8.778806
+      ],
+      "amenities": [],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-corse-p4hmmj/pois/corsicas-west-coast-scenic-drive/",
+        "images": {
+          "19360240708-c8e77dce57-b": {
+            "filename": "19360240708-c8e77dce57-b.jpg",
+            "type": "secondary",
+            "imageSource": ""
+          }
+        }
+      }
+    }
+  },
+  "tours": {
+    "g-20": {
+      "duration": "Multi-day",
+      "difficulty": "Very difficult",
+      "distance": "20+ miles",
+      "waypoints": {
+        "calenzana": {
+          "coords": [
+            42.508661,
+            8.855475
+          ],
+          "estimatedTime": 0,
+          "type": "start",
+          "images": []
+        },
+        "conca": {
+          "coords": [
+            41.73457,
+            9.333336
+          ],
+          "estimatedTime": 0,
+          "type": "end",
+          "images": []
+        }
+      }
+    }
+  },
+  "translations": {
+    "en": {
+      "name": "Corsica Roundtrip",
+      "region": "Corsica, France",
+      "description": "Corsica is a mountainous Mediterranean island and territorial collectivity of France, situated southeast of mainland France and west of Italy. Covering about 8 722 km², it’s famed for dramatic granite peaks (the “Monte Cinto” massif), rugged coastline with hidden coves, and dense maquis shrubland. Its capital, Ajaccio, is Napoleon Bonaparte’s birthplace. Corsica’s distinct culture blends French and Italian influences, visible in its language (Corsu), cuisine (figatellu, brocciu) and traditional polyphonic singing. Today it’s prized for hiking (the GR 20 trail), beach‑side villages and a strong sense of local identity.",
+      "heroImage": {
+        "caption": "The rugged cliffs of Corsicas west coast. ",
+        "alt": ""
+      },
+      "stats": {
+        "area": {
+          "label": "Area",
+          "description": "Corsica is the fourth‑largest Mediterranean island, its rugged mountains and deep valleys dominating a landscape larger than Cyprus."
+        },
+        "coastline-length": {
+          "label": "Coastline length",
+          "description": "Over a thousand kilometres of coast give Corsica a stunning variety of beaches, rocky coves and seaside cliffs."
+        },
+        "population": {
+          "label": "Population ",
+          "description": "Home to just over 350 000 people, the island’s settlements cluster in coastal towns like Ajaccio and Bastia, leaving much interior wilderness."
+        },
+        "population-density": {
+          "label": "Population density",
+          "description": "With fewer than 50 residents per square kilometre, Corsica remains one of Europe’s least densely populated regions."
+        },
+        "highest-point": {
+          "label": "Highest point",
+          "description": "Towering nearly three kilometres above sea level, Monte Cinto dominates the island’s interior and challenges hikers on the famed GR 20 trail."
+        }
+      },
+      "interestingFacts": {
+        "ancient-inhabitation-corsica-has-been-continuously": {
+          "text": "Ancient Inhabitation: Corsica has been continuously inhabited since at least the 6th millennium BC, as evidenced by dolmens, menhirs and the Bronze‑Age Torrean civilization in the south of the island",
+          "image": {
+            "caption": "The Piedicroce ruin on Corsica"
+          }
+        },
+        "napoleons-birthplace-french-ownership-after-centur": {
+          "text": "Napoleon’s Birthplace & French Ownership: After centuries under Genoese control, Corsica was ceded to France in 1768; one year later, on August 15 1769, Napoleon Bonaparte was born in Ajaccio, cementing the island’s place in European history",
+          "image": {
+            "caption": "Napoleón Bonaparte"
+          }
+        },
+        "living-language-although-french-is-the-official-to": {
+          "text": "Living Language: Although French is the official tongue, Corsican (Corsu) remains alive—around 150 000 people speak it today—reflecting its roots in medieval Tuscan dialect and later Italian and French influences",
+          "image": {
+            "caption": ""
+          }
+        },
+        "chestnut-civilization-from-the-14th-century-onward": {
+          "text": "“Chestnut Civilization”: From the 14th century onward, chestnut trees were extensively planted under Genoese rule, and today Corsica still produces some 300 tons of AOC‑protected chestnut flour annually—central to traditional dishes and celebrated each autumn at local chestnut fairs.",
+          "image": {
+            "caption": "An old chestnut tree in the forests of corsica"
+          }
+        },
+        "corsicas-landscape-spans-multiple-mediterranean-li": {
+          "text": "Corsica’s landscape spans multiple Mediterranean life‑zones—from low‑elevation thermomediterranean maquis scrub along the coast up through meso‑ and supramediterranean oak and pine forests, to montane beech and laricio pine at 900–1 800 m, and finally alpine meadows above 2 100 m—making it one of the few European islands with such a complete elevation‑driven biome gradient",
+          "image": {
+            "caption": ""
+          }
+        }
+      },
+      "historicalInfo": {
+        "text": "Corsica’s human history begins with Neolithic settlers who left megalithic monuments across the island. It passed through Greek, Etruscan and Roman control, then was contested by Byzantines, Lombards, Pisa and finally Genoa, which built coastal towers and imposed feudal rule. In 1755 Pasquale Paoli established a democratic Corsican Republic that lasted until Genoa ceded the island to France in 1768, a year before Napoleon’s birth in Ajaccio. Throughout the 19th and 20th centuries, Corsica was integrated into France even as its rugged interior preserved strong clan traditions; post‑1950 tourism transformed its coastlines while local identity remains fiercely alive.",
+        "images": {
+          "martello-tower-st-fiorenza-bay-corsica-sketched-17": {
+            "caption": "Martello Tower, St. Fiorenza Bay, Corsica, sketched 1795",
+            "alt": ""
+          }
+        }
+      },
+      "contact": {
+        "websiteLabel": "",
+        "phoneLabel": "",
+        "emailLabel": "",
+        "emergencyLabel": "",
+        "address": "",
+        "hours": ""
+      },
+      "news": {},
+      "pois": {
+        "calvi": {
+          "title": "Calvi",
+          "description": "Calvi is a coastal commune in the department of Haute‑Corse on the northwest tip of Corsica. It covers about 31.2 km² (12.0 sq mi) and had a population of 5,720 in 2022, making it one of the island’s smaller but historically significant towns.\n\nFounded in the 13th century as a Genoese stronghold, Calvi’s citadel still dominates the rocky promontory above a sweeping five‑kilometre beach and bustling marina. Its motto, “Semper Fidelis,” reflects centuries of strategic importance and fierce defense against pirates and rival powers.\n\nLegend holds that Christopher Columbus was born here when Corsica was under Genoese rule—an association celebrated in local monuments, though unproven. Today, Calvi blends heritage and hospitality: alongside medieval ramparts you’ll find cafés, summer music festivals, and the 2nd Foreign Parachute Regiment of the French Foreign Legion stationed within its historic precincts.",
+          "openingHours": "always",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": "",
+          "gallery": {
+            "images": {
+              "calvi-semper-fidelis": {
+                "caption": "Image by Pierre Bona"
+              }
+            }
+          }
+        },
+        "bonifacio": {
+          "title": "Bonifacio",
+          "description": "Bonifacio perches on a narrow peninsula at Corsica’s southern tip, linked to the mainland by an isthmus. Covering about 138 km², the town sits atop limestone cliffs up to 70 m high, overlooking rugged sea inlets. Founded in 828 AD by Boniface II of Tuscany, its hilltop citadel still boasts medieval walls and the distinctive “Torrione” tower. Below lies a small harbor and the Îles Lavezzi, part of a protected marine reserve. Nearby prehistoric sites like the Araguina‑Sennola cave attest to ancient habitation, while the lively old town—with cafés and a Foreign Legion garrison—blends tradition and modern life.",
+          "openingHours": "always",
+          "accessibility": "by car",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": ""
+        },
+        "monte-cinto": {
+          "title": "Monte Cinto",
+          "description": "Monte Cinto is Corsica’s loftiest summit, rising to 2 706 m (8 878 ft) within the island’s rugged granite spine. Dominating the Monte Cinto massif in the northwest, it’s known for steep cirques and dramatic ridgelines. The peak can be reached via challenging alpine trails—most famously as a highlight of the GR 20—and rewards climbers with sweeping panoramas of Corsica’s mountains, forests and Mediterranean coastline. Its geology of ancient Hercynian granite and glacially carved valleys makes it both a hiker’s mecca and a symbol of the island’s wild interior.",
+          "openingHours": "",
+          "accessibility": "Only by trail, very difficult",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": ""
+        },
+        "fango-valley": {
+          "title": "Fango Valley",
+          "description": "The Fango Valley (Vallée du Fango) is a wild, forest‑clad gorge carved by the Fango River as it descends from the Monte Cinto massif to the Gulf of Galeria on Corsica’s west coast. Stretching roughly 30 km from its mountain springs down to sea level, it forms one of Europe’s few mountainous riverine biosphere reserves, recognized by UNESCO for its exceptional biodiversity. Ancient oak, chestnut and maritime pine forests cloak its steep slopes, while dramatic granite cliffs and natural pools punctuate its riverbed—many of which are perfect for a refreshing swim. Crisscrossed by rustic footpaths, the valley offers hikers secluded gorges, cascading waterfalls and prime habitat for otters, golden eagles and the endemic Corsican mouflon.",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "Early in the morning",
+          "address": "",
+          "phone": "",
+          "gallery": {
+            "images": {
+              "35490980025-0763d6526a-b": {
+                "caption": "Fango River - Paul Asman and Jill Lenoble"
+              }
+            }
+          }
+        },
+        "corsicas-west-coast-scenic-drive": {
+          "title": "Corsicas West Coast - Scenic Drive",
+          "description": "A stunning 300 km coastal route from Calvi down to Ajaccio, the drive hugs winding cliffs and fragrant maquis, linking hidden coves and sandy beaches with hilltop villages like Nonza and Piana. You’ll pass dramatic granite spires in the Calanche, cross the wild Désert des Agriates, and can detour by boat to secluded Girolata, all before finishing amidst the palm‑lined promenades of Ajaccio’s old port.",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": "",
+          "gallery": {
+            "images": {
+              "19360240708-c8e77dce57-b": {
+                "caption": "West coast mountain road to Porto, Corsica: Peter Rintels"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "g-20": {
+          "name": "G-20 ",
+          "description": "The GR20 (“Grande Randonnée 20”) is a legendary 180 km high‑mountain trek that bisects Corsica from Calenzana in the north to Conca in the south. Typically done in 12–15 stages (one per day), it climbs over rugged alpine ridges—peaking at over 2 600 m on rocky cols—and descends through glacial cirques, pine forests and dramatic granite spires. Mountain refuges spaced roughly a day’s hike apart offer basic dormitory lodging and meals. The northern half is famed for its technical, exposed scrambling, while the southern section is still steep but more forgiving. Best tackled between June and September when snow has melted and refuges are open, the GR20 is widely regarded as one of Europe’s toughest—and most rewarding—long‑distance trails. This tour only marks the start and finish of the trail, please use proper maps and guides to plan your trip.",
+          "waypoints": {
+            "calenzana": {
+              "title": "Calenzana",
+              "info": "Calenzana is a commune in the Haute‑Corse department of northern Corsica, best known as the traditional starting point of the GR 20 trail. It spans 182.8 km², with elevations ranging from sea level up to 2 144 m on the surrounding peaks, and its village sits at about 250 m above sea level. As of 2022, Calenzana had approximately 2 571 residents, many of whom work in pastoralism, forestry or tourism linked to hiking and the nearby Étang de Crovani coastal lagoon. The commune also played a role in Corsican resistance: in 1732, local nationalists rose against Genoese rule here"
+            },
+            "conca": {
+              "title": "Conca",
+              "info": "Conca lies in southern Corsica’s Corse‑du‑Sud department at the southern terminus of the GR 20. Covering 78.0 km², its landscape ranges from the sea‑level hamlet of Favone on the east coast up to forested hills, with the main village perched at about 245 m elevation. In 2022, Conca’s population stood at around 1 167, giving it a low density of about 15 inhabitants/km². The area is noted for its seaside resort of Favone, its proximity to the dramatic Bavella Needles mountain massif, and as the GR 20’s celebrated finishing point."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "",
+        "description": "",
+        "questions": {}
+      }
+    },
+    "it": {
+      "name": "Tour della Corsica",
+      "region": "Corsica, Francia",
+      "description": "La Corsica è un'isola montuosa del Mediterraneo e una collettività territoriale della Francia, situata a sud-est della Francia continentale e a ovest dell'Italia. Con una superficie di circa 8.722 km², è famosa per le sue imponenti cime di granito (il massiccio del Monte Cinto), la costa frastagliata con calette nascoste e la fitta macchia mediterranea. La sua capitale, Ajaccio, è il luogo di nascita di Napoleone Bonaparte. La cultura distintiva della Corsica fonde influenze francesi e italiane, visibili nella sua lingua (u corsu), nella cucina (figatellu, brocciu) e nel canto polifonico tradizionale. Oggi è apprezzata per l'escursionismo (il sentiero GR 20), i villaggi sul mare e un forte senso di identità locale.",
+      "heroImage": {
+        "caption": "Le aspre scogliere della costa occidentale della Corsica."
+      },
+      "stats": {
+        "area": {
+          "label": "Superficie",
+          "description": "La Corsica è la quarta isola più grande del Mediterraneo; le sue montagne scoscese e le valli profonde dominano un paesaggio più vasto di Cipro."
+        },
+        "coastline-length": {
+          "label": "Lunghezza della costa",
+          "description": "Oltre mille chilometri di costa conferiscono alla Corsica una straordinaria varietà di spiagge, calette rocciose e scogliere a picco sul mare."
+        },
+        "population": {
+          "label": "Popolazione",
+          "description": "Con poco più di 350.000 abitanti, gli insediamenti dell'isola si concentrano in città costiere come Ajaccio e Bastia, lasciando gran parte dell'interno selvaggio."
+        },
+        "population-density": {
+          "label": "Densità di popolazione",
+          "description": "Con meno di 50 residenti per chilometro quadrato, la Corsica rimane una delle regioni meno densamente popolate d'Europa."
+        },
+        "highest-point": {
+          "label": "Punto più alto",
+          "description": "Svetta a quasi tre chilometri sul livello del mare: il Monte Cinto domina l'interno dell'isola e sfida gli escursionisti sul famoso sentiero GR 20."
+        }
+      },
+      "interestingFacts": {
+        "ancient-inhabitation-corsica-has-been-continuously": {
+          "text": "Abitata fin dall'antichità: la Corsica è stata abitata ininterrottamente almeno dal VI millennio a.C., come testimoniano dolmen, menhir e la civiltà torreana dell'età del bronzo nel sud dell'isola.",
+          "image": {
+            "caption": "Le rovine di Piedicroce in Corsica"
+          }
+        },
+        "napoleons-birthplace-french-ownership-after-centur": {
+          "text": "Luogo di nascita di Napoleone e dominio francese: dopo secoli sotto il controllo genovese, la Corsica fu ceduta alla Francia nel 1768; un anno dopo, il 15 agosto 1769, Napoleone Bonaparte nacque ad Ajaccio, consolidando il posto dell'isola nella storia europea.",
+          "image": {
+            "caption": "Napoleone Bonaparte"
+          }
+        },
+        "living-language-although-french-is-the-official-to": {
+          "text": "Lingua viva: sebbene il francese sia la lingua ufficiale, il corso (u corsu) rimane vivo — oggi lo parlano circa 150.000 persone — e riflette le sue radici nel dialetto toscano medievale e le successive influenze italiane e francesi."
+        },
+        "chestnut-civilization-from-the-14th-century-onward": {
+          "text": "“Civiltà del castagno”: dal XIV secolo in poi, i castagni furono piantati in modo estensivo sotto il dominio genovese, e ancora oggi la Corsica produce circa 300 tonnellate di farina di castagne protetta dalla denominazione AOC, un elemento centrale dei piatti tradizionali celebrato ogni autunno nelle sagre locali.",
+          "image": {
+            "caption": "Un vecchio castagno nelle foreste della Corsica"
+          }
+        },
+        "corsicas-landscape-spans-multiple-mediterranean-li": {
+          "text": "Il paesaggio della Corsica si estende su più zone di vita mediterranee: dalla macchia termomediterranea a bassa quota lungo la costa, passando per le foreste di querce e pini meso e supramediterranee, fino ai faggi montani e al pino laricio a 900-1.800 m, e infine ai prati alpini sopra i 2.100 m, il che la rende una delle poche isole europee con un gradiente di biomi così completo, determinato dall'altitudine."
+        }
+      },
+      "historicalInfo": {
+        "text": "La storia umana della Corsica inizia con i coloni del Neolitico che lasciarono monumenti megalitici in tutta l'isola. Passò sotto il controllo greco, etrusco e romano, per poi essere contesa da Bizantini, Longobardi, Pisani e infine da Genova, che costruì torri costiere e impose il dominio feudale. Nel 1755 Pasquale Paoli istituì una repubblica democratica corsa che durò fino a quando Genova cedette l'isola alla Francia nel 1768, un anno prima della nascita di Napoleone ad Ajaccio. Per tutto il XIX e XX secolo, la Corsica fu integrata nella Francia, anche se il suo aspro interno conservò forti tradizioni claniche; dopo il 1950 il turismo trasformò le sue coste, mentre l'identità locale rimane ferocemente viva.",
+        "images": {
+          "martello-tower-st-fiorenza-bay-corsica-sketched-17": {
+            "caption": "Torre della Mortella, Golfo di San Fiorenzo, Corsica, schizzo del 1795"
+          }
+        }
+      },
+      "pois": {
+        "calvi": {
+          "title": "Calvi",
+          "description": "Calvi è un comune costiero del dipartimento dell'Alta Corsica, sulla punta nord-occidentale dell'isola. Si estende per circa 31,2 km² e nel 2022 contava 5.720 abitanti, il che la rende una delle città più piccole ma storicamente significative dell'isola.\n\nFondata nel XIII secolo come roccaforte genovese, la cittadella di Calvi domina ancora oggi il promontorio roccioso che sovrasta un'ampia spiaggia di cinque chilometri e un vivace porto turistico. Il suo motto, “Semper Fidelis”, riflette secoli di importanza strategica e di strenua difesa contro pirati e potenze rivali.\n\nLa leggenda vuole che Cristoforo Colombo sia nato qui quando la Corsica era sotto il dominio genovese, un'associazione celebrata nei monumenti locali, anche se non provata. Oggi, Calvi fonde patrimonio e ospitalità: accanto ai bastioni medievali si trovano caffè, festival musicali estivi e il 2º Reggimento Paracadutisti della Legione Straniera francese di stanza nel suo centro storico.",
+          "openingHours": "sempre",
+          "gallery": {
+            "images": {
+              "calvi-semper-fidelis": {
+                "caption": "Image by Pierre Bona"
+              }
+            }
+          }
+        },
+        "bonifacio": {
+          "title": "Bonifacio",
+          "description": "Bonifacio è arroccata su una stretta penisola sulla punta meridionale della Corsica, collegata alla terraferma da un istmo. Con una superficie di circa 138 km², la città si erge su scogliere calcaree alte fino a 70 m, che si affacciano su frastagliate insenature marine. Fondata nell'828 d.C. da Bonifacio II di Toscana, la sua cittadella in cima alla collina vanta ancora mura medievali e il caratteristico Torrione. Sotto si trovano un piccolo porto e le Isole Lavezzi, parte di una riserva marina protetta. I vicini siti preistorici, come la grotta di Araguina-Sennola, testimoniano un'antica abitazione, mentre il vivace centro storico, con i suoi caffè e una guarnigione della Legione Straniera, fonde tradizione e vita moderna.",
+          "openingHours": "sempre",
+          "accessibility": "in auto"
+        },
+        "monte-cinto": {
+          "title": "Monte Cinto",
+          "description": "Il Monte Cinto è la vetta più alta della Corsica, con i suoi 2.706 m di altezza, e si trova sulla dorsale granitica dell'isola. Dominando il massiccio del Monte Cinto a nord-ovest, è noto per i suoi ripidi circhi glaciali e le sue creste spettacolari. La cima può essere raggiunta attraverso impegnativi sentieri alpini — il più famoso dei quali è un punto culminante del GR 20 — e ricompensa gli alpinisti con ampi panorami sulle montagne, le foreste e la costa mediterranea della Corsica. La sua geologia, fatta di antico granito ercinico e di valli scavate dai ghiacciai, la rende una mecca per gli escursionisti e un simbolo dell'entroterra selvaggio dell'isola.",
+          "accessibility": "Solo tramite sentiero, molto difficile"
+        },
+        "fango-valley": {
+          "title": "Valle del Fango",
+          "description": "La Valle del Fango (Vallée du Fango) è una gola selvaggia e boscosa scavata dal fiume Fango mentre scende dal massiccio del Monte Cinto fino al Golfo di Galeria, sulla costa occidentale della Corsica. Estendendosi per circa 30 km dalle sue sorgenti montane fino al livello del mare, costituisce una delle poche riserve della biosfera fluviali montane d'Europa, riconosciuta dall'UNESCO per la sua eccezionale biodiversità. Antiche foreste di querce, castagni e pini marittimi ne ammantano i ripidi pendii, mentre spettacolari scogliere di granito e piscine naturali ne punteggiano il letto del fiume, molte delle quali sono perfette per una nuotata rinfrescante. Attraversata da rustici sentieri, la valle offre agli escursionisti gole appartate, cascate e l'habitat ideale per lontre, aquile reali e il muflone endemico corso.",
+          "bestTimeToVisit": "Al mattino presto",
+          "gallery": {
+            "images": {
+              "35490980025-0763d6526a-b": {
+                "caption": "Fiume Fango - Paul Asman e Jill Lenoble"
+              }
+            }
+          }
+        },
+        "corsicas-west-coast-scenic-drive": {
+          "title": "Costa occidentale della Corsica - Itinerario panoramico",
+          "description": "Una splendida strada costiera di 300 km da Calvi ad Ajaccio, che si snoda tra scogliere e macchia profumata, collegando calette nascoste e spiagge sabbiose con villaggi collinari come Nonza e Piana. Attraverserete le spettacolari guglie di granito delle Calanche, il selvaggio Désert des Agriates, e potrete fare una deviazione in barca per la appartata Girolata, prima di concludere tra le passeggiate fiancheggiate da palme del vecchio porto di Ajaccio.",
+          "gallery": {
+            "images": {
+              "19360240708-c8e77dce57-b": {
+                "caption": "Strada di montagna della costa occidentale verso Porto, Corsica: Peter Rintels"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "g-20": {
+          "name": "GR 20",
+          "description": "Il GR 20 (“Grande Randonnée 20”) è un leggendario trekking di alta montagna di 180 km che attraversa la Corsica da Calenzana a nord a Conca a sud. Solitamente percorso in 12-15 tappe (una al giorno), si arrampica su aspre creste alpine — con picchi di oltre 2.600 m su colli rocciosi — e scende attraverso circhi glaciali, foreste di pini e spettacolari guglie di granito. I rifugi di montagna, distanziati di circa un giorno di cammino, offrono alloggi spartani in dormitorio e pasti. La metà settentrionale è famosa per i suoi passaggi tecnici ed esposti, mentre la sezione meridionale è ancora ripida ma più indulgente. Da affrontare preferibilmente tra giugno e settembre, quando la neve si è sciolta e i rifugi sono aperti, il GR 20 è considerato uno dei sentieri a lunga percorrenza più duri — e più gratificanti — d'Europa. Questo tour indica solo l'inizio e la fine del sentiero; si prega di utilizzare mappe e guide adeguate per pianificare il viaggio.",
+          "waypoints": {
+            "calenzana": {
+              "title": "Calenzana",
+              "info": "Calenzana è un comune del dipartimento dell'Alta Corsica, nel nord della Corsica, noto soprattutto per essere il punto di partenza tradizionale del sentiero GR 20. Si estende per 182,8 km², con altitudini che vanno dal livello del mare fino a 2.144 m sulle cime circostanti, e il suo villaggio si trova a circa 250 m sul livello del mare. Nel 2022, Calenzana contava circa 2.571 residenti, molti dei quali lavorano nella pastorizia, nella silvicoltura o nel turismo legato all'escursionismo e alla vicina laguna costiera dell'Étang de Crovani. Il comune ha anche svolto un ruolo nella resistenza corsa: nel 1732, i nazionalisti locali si ribellarono qui al dominio genovese."
+            },
+            "conca": {
+              "title": "Conca",
+              "info": "Conca si trova nel dipartimento della Corsica del Sud, all'estremità meridionale del GR 20. Con una superficie di 78,0 km², il suo paesaggio spazia dalla frazione di Favone, a livello del mare sulla costa orientale, fino alle colline boscose, con il villaggio principale arroccato a circa 245 m di altitudine. Nel 2022, la popolazione di Conca era di circa 1.167 abitanti, con una bassa densità di circa 15 abitanti/km². La zona è nota per la sua località balneare di Favone, la sua vicinanza al suggestivo massiccio montuoso delle Guglie di Bavella e per essere il celebre punto di arrivo del GR 20."
+            }
+          }
+        }
+      }
+    },
+    "de": {
+      "name": "Korsika-Rundreise",
+      "region": "Korsika, Frankreich",
+      "description": "Korsika ist eine gebirgige Mittelmeerinsel und eine Gebietskörperschaft Frankreichs, die südöstlich des französischen Festlandes und westlich von Italien liegt. Mit einer Fläche von etwa 8.722 km² ist sie berühmt für dramatische Granitgipfel (das Monte-Cinto-Massiv), eine zerklüftete Küste mit versteckten Buchten und dichte Macchia-Strauchlandschaften. Ihre Hauptstadt Ajaccio ist der Geburtsort von Napoleon Bonaparte. Die ausgeprägte Kultur Korsikas vermischt französische und italienische Einflüsse, was sich in der Sprache (Korsisch), der Küche (Figatellu, Brocciu) und dem traditionellen polyphonen Gesang zeigt. Heute wird die Insel für Wanderungen (der GR 20-Wanderweg), küstennahe Dörfer und ein starkes Gefühl lokaler Identität geschätzt.",
+      "heroImage": {
+        "caption": "Die schroffen Klippen der Westküste Korsikas."
+      },
+      "stats": {
+        "area": {
+          "label": "Fläche",
+          "description": "Korsika ist die viertgrößte Mittelmeerinsel; ihre zerklüfteten Berge und tiefen Täler beherrschen eine Landschaft, die größer ist als Zypern."
+        },
+        "coastline-length": {
+          "label": "Küstenlänge",
+          "description": "Über tausend Kilometer Küste verleihen Korsika eine atemberaubende Vielfalt an Stränden, felsigen Buchten und Küstenklippen."
+        },
+        "population": {
+          "label": "Bevölkerung",
+          "description": "Die Insel beheimatet etwas mehr als 350.000 Menschen, deren Siedlungen sich in Küstenstädten wie Ajaccio und Bastia konzentrieren und viel unberührte Wildnis im Landesinneren zurücklassen."
+        },
+        "population-density": {
+          "label": "Bevölkerungsdichte",
+          "description": "Mit weniger als 50 Einwohnern pro Quadratkilometer bleibt Korsika eine der am dünnsten besiedelten Regionen Europas."
+        },
+        "highest-point": {
+          "label": "Höchster Punkt",
+          "description": "Der Monte Cinto, der fast drei Kilometer über dem Meeresspiegel aufragt, dominiert das Inselinnere und fordert Wanderer auf dem berühmten GR 20-Weg heraus."
+        }
+      },
+      "interestingFacts": {
+        "ancient-inhabitation-corsica-has-been-continuously": {
+          "text": "Antike Besiedlung: Korsika ist seit mindestens dem 6. Jahrtausend v. Chr. ununterbrochen bewohnt, was durch Dolmen, Menhire und die bronzezeitliche Torre-Kultur im Süden der Insel belegt ist.",
+          "image": {
+            "caption": "Die Ruine von Piedicroce auf Korsika"
+          }
+        },
+        "napoleons-birthplace-french-ownership-after-centur": {
+          "text": "Napoleons Geburtsort & französischer Besitz: Nach Jahrhunderten unter genuesischer Kontrolle wurde Korsika 1768 an Frankreich abgetreten; ein Jahr später, am 15. August 1769, wurde Napoleon Bonaparte in Ajaccio geboren, was den Platz der Insel in der europäischen Geschichte festigte.",
+          "image": {
+            "caption": "Napoleon Bonaparte"
+          }
+        },
+        "living-language-although-french-is-the-official-to": {
+          "text": "Lebendige Sprache: Obwohl Französisch die Amtssprache ist, ist das Korsische (Corsu) lebendig geblieben – heute sprechen es rund 150.000 Menschen – und spiegelt seine Wurzeln im mittelalterlichen toskanischen Dialekt sowie spätere italienische und französische Einflüsse wider."
+        },
+        "chestnut-civilization-from-the-14th-century-onward": {
+          "text": "„Kastanien-Zivilisation“: Ab dem 14. Jahrhundert wurden unter genuesischer Herrschaft ausgiebig Kastanienbäume gepflanzt, und noch heute produziert Korsika jährlich etwa 300 Tonnen AOC-geschütztes Kastanienmehl – ein zentraler Bestandteil traditioneller Gerichte, der jeden Herbst auf lokalen Kastanienfesten gefeiert wird.",
+          "image": {
+            "caption": "Ein alter Kastanienbaum in den Wäldern Korsikas"
+          }
+        },
+        "corsicas-landscape-spans-multiple-mediterranean-li": {
+          "text": "Die Landschaft Korsikas erstreckt sich über mehrere mediterrane Lebenszonen – von der niederen thermomediterranen Macchia entlang der Küste über meso- und supramediterrane Eichen- und Kiefernwälder bis hin zu montanen Buchen- und Laricio-Kiefernwäldern auf 900–1.800 m und schließlich alpinen Wiesen über 2.100 m – was sie zu einer der wenigen europäischen Inseln mit einem so vollständigen, höhenbedingten Biom-Gradienten macht."
+        }
+      },
+      "historicalInfo": {
+        "text": "Die menschliche Geschichte Korsikas beginnt mit neolithischen Siedlern, die megalithische Monumente auf der ganzen Insel hinterließen. Sie durchlief griechische, etruskische und römische Herrschaft, wurde dann von Byzantinern, Langobarden, Pisa und schließlich Genua umkämpft, das Küstentürme baute und eine Feudalherrschaft errichtete. 1755 gründete Pasquale Paoli eine demokratische Korsische Republik, die bis zur Abtretung der Insel an Frankreich durch Genua im Jahr 1768 bestand, ein Jahr vor Napoleons Geburt in Ajaccio. Im 19. und 20. Jahrhundert wurde Korsika in Frankreich integriert, auch wenn sein raues Landesinneres starke Clan-Traditionen bewahrte; nach 1950 veränderte der Tourismus seine Küstenlinien, während die lokale Identität nach wie vor lebendig ist.",
+        "images": {
+          "martello-tower-st-fiorenza-bay-corsica-sketched-17": {
+            "caption": "Martello-Turm, Bucht von St. Fiorenza, Korsika, gezeichnet 1795"
+          }
+        }
+      },
+      "pois": {
+        "calvi": {
+          "title": "Calvi",
+          "description": "Calvi ist eine Küstengemeinde im Département Haute-Corse an der Nordwestspitze Korsikas. Sie umfasst etwa 31,2 km² und hatte im Jahr 2022 eine Bevölkerung von 5.720 Einwohnern, was sie zu einer der kleineren, aber historisch bedeutenden Städte der Insel macht.\n\nIm 13. Jahrhundert als genuesische Festung gegründet, dominiert die Zitadelle von Calvi noch heute den felsigen Vorsprung über einem weitläufigen, fünf Kilometer langen Strand und einem belebten Yachthafen. Ihr Motto „Semper Fidelis“ spiegelt Jahrhunderte strategischer Bedeutung und erbitterter Verteidigung gegen Piraten und rivalisierende Mächte wider.\n\nDer Legende nach wurde Christoph Kolumbus hier geboren, als Korsika unter genuesischer Herrschaft stand – eine Verbindung, die in lokalen Denkmälern gefeiert wird, obwohl sie unbewiesen ist. Heute verbindet Calvi Erbe und Gastfreundschaft: Neben mittelalterlichen Wällen finden Sie Cafés, sommerliche Musikfestivals und das 2. Fremdenregiment der Fallschirmjäger der französischen Fremdenlegion, das in seinen historischen Mauern stationiert ist.",
+          "openingHours": "immer",
+          "gallery": {
+            "images": {
+              "calvi-semper-fidelis": {
+                "caption": "Image by Pierre Bona"
+              }
+            }
+          }
+        },
+        "bonifacio": {
+          "title": "Bonifacio",
+          "description": "Bonifacio liegt auf einer schmalen Halbinsel an der Südspitze Korsikas, die durch eine Landenge mit dem Festland verbunden ist. Die Stadt, die sich über etwa 138 km² erstreckt, thront auf bis zu 70 m hohen Kalksteinfelsen über schroffen Meeresbuchten. Im Jahr 828 n. Chr. von Bonifatius II. von der Toskana gegründet, besitzt ihre auf einem Hügel gelegene Zitadelle noch immer mittelalterliche Mauern und den markanten „Torrione“-Turm. Darunter liegen ein kleiner Hafen und die Îles Lavezzi, Teil eines geschützten Meeresreservats. Nahegelegene prähistorische Stätten wie die Höhle von Araguina-Sennola zeugen von antiker Besiedlung, während die lebhafte Altstadt – mit Cafés und einer Garnison der Fremdenlegion – Tradition und modernes Leben verbindet.",
+          "openingHours": "immer",
+          "accessibility": "mit dem Auto"
+        },
+        "monte-cinto": {
+          "title": "Monte Cinto",
+          "description": "Der Monte Cinto ist der höchste Gipfel Korsikas und erhebt sich auf 2.706 m im zerklüfteten Granitrückgrat der Insel. Er dominiert das Monte-Cinto-Massiv im Nordwesten und ist bekannt für steile Kare und dramatische Gebirgskämme. Der Gipfel kann über anspruchsvolle alpine Pfade erreicht werden – am berühmtesten als Höhepunkt des GR 20 – und belohnt Kletterer mit weitreichenden Panoramen über die Berge, Wälder und die Mittelmeerküste Korsikas. Seine Geologie aus altem variszischem Granit und von Gletschern geformten Tälern macht ihn sowohl zu einem Mekka für Wanderer als auch zu einem Symbol des wilden Inselinneren.",
+          "accessibility": "Nur über Wanderweg, sehr schwierig"
+        },
+        "fango-valley": {
+          "title": "Fango-Tal",
+          "description": "Das Fango-Tal (Vallée du Fango) ist eine wilde, waldbedeckte Schlucht, die vom Fluss Fango gegraben wurde, während er vom Monte-Cinto-Massiv zum Golf von Galeria an der Westküste Korsikas hinabfließt. Es erstreckt sich über rund 30 km von seinen Bergquellen bis zum Meeresspiegel und bildet eines der wenigen gebirgigen Flussbiosphärenreservate Europas, das von der UNESCO für seine außergewöhnliche Artenvielfalt anerkannt ist. Uralte Eichen-, Kastanien- und Seekiefernwälder bedecken seine steilen Hänge, während dramatische Granitfelsen und natürliche Becken sein Flussbett unterbrechen – viele davon eignen sich perfekt für ein erfrischendes Bad. Das von rustikalen Fußwegen durchzogene Tal bietet Wanderern abgeschiedene Schluchten, rauschende Wasserfälle und einen erstklassigen Lebensraum für Otter, Steinadler und den endemischen korsischen Mufflon.",
+          "bestTimeToVisit": "Früh am Morgen",
+          "gallery": {
+            "images": {
+              "35490980025-0763d6526a-b": {
+                "caption": "Fango-Fluss - Paul Asman und Jill Lenoble"
+              }
+            }
+          }
+        },
+        "corsicas-west-coast-scenic-drive": {
+          "title": "Korsikas Westküste – Panoramastraße",
+          "description": "Eine atemberaubende 300 km lange Küstenroute von Calvi hinunter nach Ajaccio. Die Fahrt schlängelt sich entlang kurvenreicher Klippen und duftender Macchia und verbindet versteckte Buchten und Sandstrände mit Bergdörfern wie Nonza und Piana. Sie passieren dramatische Granitspitzen in den Calanche, durchqueren die wilde Désert des Agriates und können einen Abstecher mit dem Boot zum abgelegenen Girolata machen, bevor Sie inmitten der palmengesäumten Promenaden des alten Hafens von Ajaccio ankommen.",
+          "gallery": {
+            "images": {
+              "19360240708-c8e77dce57-b": {
+                "caption": "Bergstraße an der Westküste nach Porto, Korsika: Peter Rintels"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "g-20": {
+          "name": "GR 20",
+          "description": "Der GR 20 („Grande Randonnée 20“) ist eine legendäre 180 km lange Hochgebirgswanderung, die Korsika von Calenzana im Norden bis Conca im Süden durchquert. Normalerweise in 12–15 Etappen (eine pro Tag) bewältigt, führt sie über zerklüftete alpine Kämme – mit Gipfeln von über 2.600 m auf felsigen Pässen – und hinab durch Gletschertäler, Kiefernwälder und dramatische Granitspitzen. Berghütten, die etwa eine Tageswanderung voneinander entfernt liegen, bieten einfache Unterkünfte im Schlafsaal und Mahlzeiten. Die nördliche Hälfte ist für ihre technischen, ausgesetzten Kletterpartien bekannt, während der südliche Abschnitt zwar immer noch steil, aber nachsichtiger ist. Am besten zwischen Juni und September zu bewältigen, wenn der Schnee geschmolzen und die Hütten geöffnet sind, gilt der GR 20 weithin als einer der härtesten – und lohnendsten – Fernwanderwege Europas. Diese Tour markiert nur den Start und das Ziel des Weges, bitte verwenden Sie für die Planung Ihrer Reise entsprechende Karten und Führer.",
+          "waypoints": {
+            "calenzana": {
+              "title": "Calenzana",
+              "info": "Calenzana ist eine Gemeinde im Département Haute-Corse im Norden Korsikas, die vor allem als traditioneller Ausgangspunkt des GR 20-Wanderwegs bekannt ist. Sie erstreckt sich über 182,8 km², mit Höhenlagen vom Meeresspiegel bis zu 2.144 m auf den umliegenden Gipfeln, und ihr Dorf liegt auf etwa 250 m über dem Meeresspiegel. Im Jahr 2022 hatte Calenzana etwa 2.571 Einwohner, von denen viele in der Weidewirtschaft, der Forstwirtschaft oder im Tourismus im Zusammenhang mit Wandern und der nahe gelegenen Küstenlagune Étang de Crovani arbeiten. Die Gemeinde spielte auch eine Rolle im korsischen Widerstand: 1732 erhoben sich hier lokale Nationalisten gegen die genuesische Herrschaft."
+            },
+            "conca": {
+              "title": "Conca",
+              "info": "Conca liegt im südkorsischen Département Corse-du-Sud am südlichen Endpunkt des GR 20. Auf einer Fläche von 78,0 km² erstreckt sich die Landschaft vom Küstenweiler Favone auf Meereshöhe an der Ostküste bis zu bewaldeten Hügeln, wobei das Hauptdorf auf etwa 245 m Höhe thront. Im Jahr 2022 betrug die Einwohnerzahl von Conca rund 1.167, was einer geringen Dichte von etwa 15 Einwohnern/km² entspricht. Die Gegend ist bekannt für ihren Badeort Favone, ihre Nähe zum dramatischen Bergmassiv der Bavella-Nadeln und als gefeierter Endpunkt des GR 20."
+            }
+          }
+        }
+      }
+    },
+    "es": {
+      "name": "Viaje de ida y vuelta a Córcega",
+      "region": "Córcega, Francia",
+      "description": "Córcega es una isla montañosa del Mediterráneo y una colectividad territorial de Francia, situada al sureste de la Francia continental y al oeste de Italia. Con una superficie de unos 8.722 km², es famosa por sus impresionantes picos de granito (el macizo del Monte Cinto), su costa escarpada con calas escondidas y su denso matorral de maquis. Su capital, Ajaccio, es el lugar de nacimiento de Napoleón Bonaparte. La cultura distintiva de Córcega mezcla influencias francesas e italianas, visibles en su idioma (corsu), su gastronomía (figatellu, brocciu) y su canto polifónico tradicional. Hoy en día es apreciada por el senderismo (la ruta GR 20), sus pueblos costeros y un fuerte sentido de identidad local.",
+      "heroImage": {
+        "caption": "Los escarpados acantilados de la costa oeste de Córcega."
+      },
+      "stats": {
+        "area": {
+          "label": "Superficie",
+          "description": "Córcega es la cuarta isla más grande del Mediterráneo, sus escarpadas montañas y profundos valles dominan un paisaje más grande que el de Chipre."
+        },
+        "coastline-length": {
+          "label": "Longitud de la costa",
+          "description": "Más de mil kilómetros de costa otorgan a Córcega una impresionante variedad de playas, calas rocosas y acantilados."
+        },
+        "population": {
+          "label": "Población",
+          "description": "Hogar de poco más de 350.000 personas, los asentamientos de la isla se agrupan en ciudades costeras como Ajaccio y Bastia, dejando gran parte del interior en estado salvaje."
+        },
+        "population-density": {
+          "label": "Densidad de población",
+          "description": "Con menos de 50 residentes por kilómetro cuadrado, Córcega sigue siendo una de las regiones menos densamente pobladas de Europa."
+        },
+        "highest-point": {
+          "label": "Punto más alto",
+          "description": "Con casi tres kilómetros de altura sobre el nivel del mar, el Monte Cinto domina el interior de la isla y desafía a los excursionistas en la famosa ruta GR 20."
+        }
+      },
+      "interestingFacts": {
+        "ancient-inhabitation-corsica-has-been-continuously": {
+          "text": "Antiguo poblamiento: Córcega ha estado habitada de forma continua desde al menos el sexto milenio a. C., como lo demuestran los dólmenes, menhires y la civilización torreana de la Edad del Bronce en el sur de la isla.",
+          "image": {
+            "caption": "La ruina de Piedicroce en Córcega"
+          }
+        },
+        "napoleons-birthplace-french-ownership-after-centur": {
+          "text": "Lugar de nacimiento de Napoleón y propiedad francesa: Tras siglos bajo control genovés, Córcega fue cedida a Francia en 1768; un año después, el 15 de agosto de 1769, Napoleón Bonaparte nació en Ajaccio, consolidando el lugar de la isla en la historia europea.",
+          "image": {
+            "caption": "Napoleón Bonaparte"
+          }
+        },
+        "living-language-although-french-is-the-official-to": {
+          "text": "Lengua viva: Aunque el francés es la lengua oficial, el corso (Corsu) sigue vivo —unas 150.000 personas lo hablan hoy en día—, lo que refleja sus raíces en el dialecto toscano medieval y las posteriores influencias italianas y francesas."
+        },
+        "chestnut-civilization-from-the-14th-century-onward": {
+          "text": "«Civilización de la castaña»: A partir del siglo XIV, se plantaron extensamente castaños bajo el dominio genovés, y hoy en día Córcega sigue produciendo unas 300 toneladas anuales de harina de castaña con protección AOC, un elemento central de los platos tradicionales que se celebra cada otoño en las ferias locales de la castaña.",
+          "image": {
+            "caption": "Un viejo castaño en los bosques de Córcega"
+          }
+        },
+        "corsicas-landscape-spans-multiple-mediterranean-li": {
+          "text": "El paisaje de Córcega abarca múltiples zonas de vida mediterráneas: desde el matorral de maquis termomediterráneo de baja altitud a lo largo de la costa, pasando por los bosques de robles y pinos meso y supramediterráneos, hasta los hayedos y pinares de pino laricio de montaña a 900-1.800 m, y finalmente los prados alpinos por encima de los 2.100 m, lo que la convierte en una de las pocas islas europeas con un gradiente de biomas tan completo impulsado por la altitud."
+        }
+      },
+      "historicalInfo": {
+        "text": "La historia humana de Córcega comienza con los colonos neolíticos que dejaron monumentos megalíticos por toda la isla. Pasó por el control griego, etrusco y romano, y luego fue disputada por bizantinos, lombardos, Pisa y finalmente Génova, que construyó torres costeras e impuso el dominio feudal. En 1755, Pasquale Paoli estableció una República Corsa democrática que duró hasta que Génova cedió la isla a Francia en 1768, un año antes del nacimiento de Napoleón en Ajaccio. A lo largo de los siglos XIX y XX, Córcega se integró en Francia, aunque su escarpado interior conservó fuertes tradiciones de clanes; el turismo posterior a 1950 transformó sus costas, mientras que la identidad local sigue ferozmente viva.",
+        "images": {
+          "martello-tower-st-fiorenza-bay-corsica-sketched-17": {
+            "caption": "Torre Martello, Bahía de San Fiorenzo, Córcega, boceto de 1795"
+          }
+        }
+      },
+      "pois": {
+        "calvi": {
+          "title": "Calvi",
+          "description": "Calvi es una comuna costera en el departamento de Alta Córcega, en el extremo noroeste de Córcega. Abarca unos 31,2 km² y en 2022 tenía una población de 5.720 habitantes, lo que la convierte en una de las ciudades más pequeñas pero históricamente significativas de la isla.\n\nFundada en el siglo XIII como un bastión genovés, la ciudadela de Calvi sigue dominando el promontorio rocoso sobre una extensa playa de cinco kilómetros y un bullicioso puerto deportivo. Su lema, «Semper Fidelis», refleja siglos de importancia estratégica y una feroz defensa contra piratas y potencias rivales.\n\nLa leyenda cuenta que Cristóbal Colón nació aquí cuando Córcega estaba bajo dominio genovés, una asociación celebrada en los monumentos locales, aunque no probada. Hoy en día, Calvi combina patrimonio y hospitalidad: junto a las murallas medievales encontrará cafés, festivales de música de verano y el 2.º Regimiento de Paracaidistas de la Legión Extranjera Francesa, estacionado en su recinto histórico.",
+          "openingHours": "siempre",
+          "gallery": {
+            "images": {
+              "calvi-semper-fidelis": {
+                "caption": "Image by Pierre Bona"
+              }
+            }
+          }
+        },
+        "bonifacio": {
+          "title": "Bonifacio",
+          "description": "Bonifacio se alza sobre una estrecha península en el extremo sur de Córcega, unida al continente por un istmo. Con una superficie de unos 138 km², la ciudad se asienta sobre acantilados de piedra caliza de hasta 70 m de altura, con vistas a escarpadas ensenadas marinas. Fundada en el año 828 d. C. por Bonifacio II de Toscana, su ciudadela en la cima de la colina todavía presume de murallas medievales y de la distintiva torre «Torrione». Abajo se encuentra un pequeño puerto y las islas Lavezzi, que forman parte de una reserva marina protegida. Los yacimientos prehistóricos cercanos, como la cueva de Araguina-Sennola, atestiguan la antigua ocupación, mientras que el animado casco antiguo —con cafés y una guarnición de la Legión Extranjera— mezcla tradición y vida moderna.",
+          "openingHours": "siempre",
+          "accessibility": "en coche"
+        },
+        "monte-cinto": {
+          "title": "Monte Cinto",
+          "description": "El Monte Cinto es la cumbre más alta de Córcega, con 2.706 m de altitud, en la escarpada espina dorsal de granito de la isla. Dominando el macizo del Monte Cinto en el noroeste, es conocido por sus circos escarpados y sus espectaculares crestas. Se puede llegar a la cima por desafiantes senderos alpinos —el más famoso como punto culminante del GR 20— y recompensa a los escaladores con vistas panorámicas de las montañas, los bosques y la costa mediterránea de Córcega. Su geología de antiguo granito herciniano y valles de origen glaciar lo convierten en una meca para los excursionistas y en un símbolo del interior salvaje de la isla.",
+          "accessibility": "Solo por sendero, muy difícil"
+        },
+        "fango-valley": {
+          "title": "Valle del Fango",
+          "description": "El Valle del Fango (Vallée du Fango) es un desfiladero salvaje y boscoso excavado por el río Fango a medida que desciende desde el macizo del Monte Cinto hasta el Golfo de Galeria, en la costa oeste de Córcega. Con una extensión de aproximadamente 30 km desde sus manantiales en la montaña hasta el nivel del mar, forma una de las pocas reservas de la biosfera fluviales de montaña de Europa, reconocida por la UNESCO por su excepcional biodiversidad. Antiguos bosques de robles, castaños y pinos marítimos cubren sus escarpadas laderas, mientras que espectaculares acantilados de granito y piscinas naturales salpican el lecho del río, muchas de las cuales son perfectas para un refrescante baño. Atravesado por senderos rústicos, el valle ofrece a los excursionistas gargantas solitarias, cascadas y un hábitat privilegiado para nutrias, águilas reales y el muflón endémico de Córcega.",
+          "bestTimeToVisit": "Temprano por la mañana",
+          "gallery": {
+            "images": {
+              "35490980025-0763d6526a-b": {
+                "caption": "Río Fango - Paul Asman y Jill Lenoble"
+              }
+            }
+          }
+        },
+        "corsicas-west-coast-scenic-drive": {
+          "title": "Costa Oeste de Córcega - Ruta Panorámica",
+          "description": "Una impresionante ruta costera de 300 km desde Calvi hasta Ajaccio, que recorre sinuosos acantilados y fragantes maquis, uniendo calas escondidas y playas de arena con pueblos en lo alto de las colinas como Nonza y Piana. Pasará por espectaculares agujas de granito en las Calanches, cruzará el salvaje Désert des Agriates y podrá desviarse en barco hasta la solitaria Girolata, todo ello antes de terminar entre los paseos bordeados de palmeras del antiguo puerto de Ajaccio.",
+          "gallery": {
+            "images": {
+              "19360240708-c8e77dce57-b": {
+                "caption": "Carretera de montaña de la costa oeste a Porto, Córcega: Peter Rintels"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "g-20": {
+          "name": "GR 20",
+          "description": "El GR 20 («Grande Randonnée 20») es una legendaria travesía de alta montaña de 180 km que atraviesa Córcega desde Calenzana, en el norte, hasta Conca, en el sur. Normalmente se realiza en 12-15 etapas (una por día), asciende por escarpadas crestas alpinas —con picos de más de 2.600 m en collados rocosos— y desciende a través de circos glaciares, bosques de pinos y espectaculares agujas de granito. Los refugios de montaña, espaciados aproximadamente a un día de caminata, ofrecen alojamiento básico en dormitorios y comidas. La mitad norte es famosa por sus trepadas técnicas y expuestas, mientras que la sección sur sigue siendo empinada pero más indulgente. El GR 20, que se aborda mejor entre junio y septiembre, cuando la nieve se ha derretido y los refugios están abiertos, está considerado como uno de los senderos de larga distancia más duros y gratificantes de Europa. Este recorrido solo marca el inicio y el final del sendero, por favor, utilice mapas y guías adecuados para planificar su viaje.",
+          "waypoints": {
+            "calenzana": {
+              "title": "Calenzana",
+              "info": "Calenzana es una comuna del departamento de Alta Córcega, en el norte de Córcega, más conocida por ser el punto de partida tradicional de la ruta GR 20. Abarca 182,8 km², con elevaciones que van desde el nivel del mar hasta los 2.144 m en los picos circundantes, y su pueblo se encuentra a unos 250 m sobre el nivel del mar. En 2022, Calenzana tenía aproximadamente 2.571 residentes, muchos de los cuales trabajan en el pastoreo, la silvicultura o el turismo vinculado al senderismo y a la cercana laguna costera de Étang de Crovani. La comuna también desempeñó un papel en la resistencia corsa: en 1732, los nacionalistas locales se levantaron aquí contra el dominio genovés."
+            },
+            "conca": {
+              "title": "Conca",
+              "info": "Conca se encuentra en el departamento de Córcega del Sur, en el sur de Córcega, en el extremo sur del GR 20. Con una superficie de 78,0 km², su paisaje abarca desde la aldea de Favone, a nivel del mar en la costa este, hasta colinas boscosas, con el pueblo principal encaramado a unos 245 m de altitud. En 2022, la población de Conca era de unos 1.167 habitantes, lo que le da una baja densidad de unos 15 habitantes/km². La zona es conocida por su balneario de Favone, su proximidad al espectacular macizo montañoso de las Agujas de Bavella y por ser el célebre punto final del GR 20."
+            }
+          }
+        }
+      }
+    },
+    "pt": {
+      "name": "Viagem de ida e volta pela Córsega",
+      "region": "Córsega, França",
+      "description": "A Córsega é uma ilha montanhosa do Mediterrâneo e uma coletividade territorial da França, situada a sudeste da França continental e a oeste da Itália. Cobrindo cerca de 8.722 km², é famosa pelos seus impressionantes picos de granito (o maciço do Monte Cinto), pela sua costa acidentada com enseadas escondidas e pelo seu denso matagal de maquis. A sua capital, Ajaccio, é o local de nascimento de Napoleão Bonaparte. A cultura distinta da Córsega mistura influências francesas e italianas, visíveis na sua língua (Corsu), na sua gastronomia (figatellu, brocciu) e no seu canto polifónico tradicional. Hoje é apreciada pelas suas caminhadas (o trilho GR 20), pelas suas aldeias à beira-mar e por um forte sentido de identidade local.",
+      "heroImage": {
+        "caption": "As falésias escarpadas da costa oeste da Córsega."
+      },
+      "stats": {
+        "area": {
+          "label": "Área",
+          "description": "A Córsega é a quarta maior ilha do Mediterrâneo, com as suas montanhas escarpadas e vales profundos a dominarem uma paisagem maior do que a de Chipre."
+        },
+        "coastline-length": {
+          "label": "Comprimento da costa",
+          "description": "Mais de mil quilómetros de costa conferem à Córsega uma variedade impressionante de praias, enseadas rochosas e falésias à beira-mar."
+        },
+        "population": {
+          "label": "População",
+          "description": "Com pouco mais de 350.000 habitantes, os povoados da ilha concentram-se em cidades costeiras como Ajaccio e Bastia, deixando grande parte do interior selvagem."
+        },
+        "population-density": {
+          "label": "Densidade populacional",
+          "description": "Com menos de 50 residentes por quilómetro quadrado, a Córsega continua a ser uma das regiões menos densamente povoadas da Europa."
+        },
+        "highest-point": {
+          "label": "Ponto mais alto",
+          "description": "Elevando-se a quase três quilómetros acima do nível do mar, o Monte Cinto domina o interior da ilha e desafia os caminhantes no famoso trilho GR 20."
+        }
+      },
+      "interestingFacts": {
+        "ancient-inhabitation-corsica-has-been-continuously": {
+          "text": "Habitação antiga: A Córsega tem sido continuamente habitada desde, pelo menos, o 6º milénio a.C., como evidenciado por dólmenes, menires e pela civilização Torreana da Idade do Bronze no sul da ilha.",
+          "image": {
+            "caption": "A ruína de Piedicroce na Córsega"
+          }
+        },
+        "napoleons-birthplace-french-ownership-after-centur": {
+          "text": "Local de nascimento de Napoleão e domínio francês: Após séculos sob controlo genovês, a Córsega foi cedida à França em 1768; um ano depois, a 15 de agosto de 1769, Napoleão Bonaparte nasceu em Ajaccio, consolidando o lugar da ilha na história europeia.",
+          "image": {
+            "caption": "Napoleão Bonaparte"
+          }
+        },
+        "living-language-although-french-is-the-official-to": {
+          "text": "Língua viva: Embora o francês seja a língua oficial, o corso (Corsu) permanece vivo — cerca de 150.000 pessoas falam-no hoje em dia — refletindo as suas raízes no dialeto toscano medieval e as influências italianas e francesas posteriores."
+        },
+        "chestnut-civilization-from-the-14th-century-onward": {
+          "text": "“Civilização da Castanha”: A partir do século XIV, foram plantados extensivamente castanheiros sob o domínio genovês, e hoje a Córsega ainda produz cerca de 300 toneladas de farinha de castanha protegida por AOC anualmente — central para os pratos tradicionais e celebrada todos os outonos nas feiras locais da castanha.",
+          "image": {
+            "caption": "Um velho castanheiro nas florestas da Córsega"
+          }
+        },
+        "corsicas-landscape-spans-multiple-mediterranean-li": {
+          "text": "A paisagem da Córsega abrange múltiplas zonas de vida mediterrânicas — desde o matagal de maquis termomediterrânico de baixa altitude ao longo da costa, passando por florestas de carvalhos e pinheiros meso e supramediterrânicas, até faias e pinheiros-larício de montanha a 900-1.800 m, e finalmente prados alpinos acima de 2.100 m — tornando-a uma das poucas ilhas europeias com um gradiente de biomas tão completo impulsionado pela elevação."
+        }
+      },
+      "historicalInfo": {
+        "text": "A história humana da Córsega começa com colonos neolíticos que deixaram monumentos megalíticos por toda a ilha. Passou pelo controlo grego, etrusco e romano, depois foi disputada por bizantinos, lombardos, Pisa e, finalmente, Génova, que construiu torres costeiras e impôs o domínio feudal. Em 1755, Pasquale Paoli estabeleceu uma República Corsa democrática que durou até Génova ceder a ilha à França em 1768, um ano antes do nascimento de Napoleão em Ajaccio. Ao longo dos séculos XIX e XX, a Córsega foi integrada na França, mesmo quando o seu interior acidentado preservou fortes tradições de clãs; o turismo pós-1950 transformou as suas costas, enquanto a identidade local permanece ferozmente viva.",
+        "images": {
+          "martello-tower-st-fiorenza-bay-corsica-sketched-17": {
+            "caption": "Torre Martello, Baía de St. Fiorenza, Córsega, esboço de 1795"
+          }
+        }
+      },
+      "pois": {
+        "calvi": {
+          "title": "Calvi",
+          "description": "Calvi é uma comuna costeira no departamento de Haute-Corse, na ponta noroeste da Córsega. Abrange cerca de 31,2 km² e tinha uma população de 5.720 habitantes em 2022, o que a torna uma das cidades mais pequenas, mas historicamente significativas, da ilha.\n\nFundada no século XIII como um reduto genovês, a cidadela de Calvi ainda domina o promontório rochoso sobre uma vasta praia de cinco quilómetros e uma marina movimentada. O seu lema, “Semper Fidelis”, reflete séculos de importância estratégica e de defesa feroz contra piratas e potências rivais.\n\nA lenda diz que Cristóvão Colombo nasceu aqui quando a Córsega estava sob domínio genovês — uma associação celebrada em monumentos locais, embora não provada. Hoje, Calvi mistura património e hospitalidade: ao lado de muralhas medievais, encontrará cafés, festivais de música de verão e o 2º Regimento de Paraquedistas Estrangeiros da Legião Estrangeira Francesa, estacionado nos seus recintos históricos.",
+          "openingHours": "sempre",
+          "gallery": {
+            "images": {
+              "calvi-semper-fidelis": {
+                "caption": "Image by Pierre Bona"
+              }
+            }
+          }
+        },
+        "bonifacio": {
+          "title": "Bonifacio",
+          "description": "Bonifacio ergue-se numa península estreita na ponta sul da Córsega, ligada ao continente por um istmo. Cobrindo cerca de 138 km², a cidade assenta em falésias de calcário com até 70 m de altura, com vista para enseadas marítimas acidentadas. Fundada em 828 d.C. por Bonifácio II da Toscânia, a sua cidadela no topo da colina ainda ostenta muralhas medievais e a distinta torre “Torrione”. Abaixo, encontra-se um pequeno porto e as Ilhas Lavezzi, parte de uma reserva marinha protegida. Sítios pré-históricos próximos, como a gruta de Araguina-Sennola, atestam a antiga habitação, enquanto a animada cidade velha — com cafés e uma guarnição da Legião Estrangeira — mistura tradição e vida moderna.",
+          "openingHours": "sempre",
+          "accessibility": "de carro"
+        },
+        "monte-cinto": {
+          "title": "Monte Cinto",
+          "description": "O Monte Cinto é o cume mais alto da Córsega, elevando-se a 2.706 m na espinha dorsal de granito da ilha. Dominando o maciço do Monte Cinto a noroeste, é conhecido pelos seus circos íngremes e cumeadas impressionantes. O pico pode ser alcançado através de trilhos alpinos desafiadores — o mais famoso como um dos pontos altos do GR 20 — e recompensa os alpinistas com panoramas arrebatadores das montanhas, florestas e costa mediterrânica da Córsega. A sua geologia de granito hercínico antigo e vales esculpidos por glaciares fazem dele um paraíso para os caminhantes e um símbolo do interior selvagem da ilha.",
+          "accessibility": "Apenas por trilho, muito difícil"
+        },
+        "fango-valley": {
+          "title": "Vale do Fango",
+          "description": "O Vale do Fango (Vallée du Fango) é um desfiladeiro selvagem e arborizado, esculpido pelo rio Fango à medida que desce do maciço do Monte Cinto até ao Golfo de Galeria, na costa oeste da Córsega. Estendendo-se por cerca de 30 km desde as suas nascentes nas montanhas até ao nível do mar, forma uma das poucas reservas da biosfera fluviais montanhosas da Europa, reconhecida pela UNESCO pela sua excecional biodiversidade. Florestas antigas de carvalhos, castanheiros e pinheiros-bravos cobrem as suas encostas íngremes, enquanto falésias de granito impressionantes e piscinas naturais pontuam o leito do rio — muitas das quais são perfeitas para um mergulho refrescante. Atravessado por caminhos rústicos, o vale oferece aos caminhantes desfiladeiros isolados, cascatas e um habitat privilegiado para lontras, águias-reais e o endémico muflão da Córsega.",
+          "bestTimeToVisit": "De manhã cedo",
+          "gallery": {
+            "images": {
+              "35490980025-0763d6526a-b": {
+                "caption": "Rio Fango - Paul Asman e Jill Lenoble"
+              }
+            }
+          }
+        },
+        "corsicas-west-coast-scenic-drive": {
+          "title": "Costa Oeste da Córsega - Estrada Panorâmica",
+          "description": "Uma deslumbrante rota costeira de 300 km de Calvi a Ajaccio, a estrada contorna falésias sinuosas e maquis perfumados, ligando enseadas escondidas e praias de areia a aldeias no topo de colinas como Nonza e Piana. Passará por impressionantes agulhas de granito nas Calanches, atravessará o selvagem Désert des Agriates e poderá fazer um desvio de barco para a isolada Girolata, tudo antes de terminar no meio dos passeios ladeados de palmeiras do antigo porto de Ajaccio.",
+          "gallery": {
+            "images": {
+              "19360240708-c8e77dce57-b": {
+                "caption": "Estrada de montanha da costa oeste para Porto, Córsega: Peter Rintels"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "g-20": {
+          "name": "GR 20",
+          "description": "O GR 20 (“Grande Randonnée 20”) é uma lendária caminhada de alta montanha de 180 km que atravessa a Córsega de Calenzana, no norte, a Conca, no sul. Normalmente feito em 12-15 etapas (uma por dia), sobe por cumes alpinos acidentados — atingindo mais de 2.600 m em passagens rochosas — e desce por circos glaciares, florestas de pinheiros e impressionantes agulhas de granito. Refúgios de montanha, espaçados a cerca de um dia de caminhada, oferecem alojamento básico em dormitórios e refeições. A metade norte é famosa pelas suas escaladas técnicas e expostas, enquanto a secção sul, embora ainda íngreme, é mais tolerante. Melhor percorrido entre junho e setembro, quando a neve derreteu e os refúgios estão abertos, o GR 20 é amplamente considerado um dos trilhos de longa distância mais difíceis — e gratificantes — da Europa. Este passeio marca apenas o início e o fim do trilho, por favor, use mapas e guias adequados para planear a sua viagem.",
+          "waypoints": {
+            "calenzana": {
+              "title": "Calenzana",
+              "info": "Calenzana é uma comuna no departamento de Haute-Corse, no norte da Córsega, mais conhecida como o ponto de partida tradicional do trilho GR 20. Abrange 182,8 km², com elevações que vão do nível do mar até 2.144 m nos picos circundantes, e a sua aldeia fica a cerca de 250 m acima do nível do mar. Em 2022, Calenzana tinha aproximadamente 2.571 residentes, muitos dos quais trabalham na pastorícia, na silvicultura ou no turismo ligado às caminhadas e à lagoa costeira vizinha Étang de Crovani. A comuna também desempenhou um papel na resistência corsa: em 1732, nacionalistas locais levantaram-se aqui contra o domínio genovês."
+            },
+            "conca": {
+              "title": "Conca",
+              "info": "Conca situa-se no departamento de Corse-du-Sud, no sul da Córsega, no término sul do GR 20. Cobrindo 78,0 km², a sua paisagem vai desde a aldeia de Favone, ao nível do mar na costa leste, até colinas florestadas, com a aldeia principal situada a cerca de 245 m de altitude. Em 2022, a população de Conca era de cerca de 1.167 habitantes, o que lhe confere uma baixa densidade de cerca de 15 habitantes/km². A área é conhecida pela sua estância balnear de Favone, pela sua proximidade com o impressionante maciço montanhoso das Agulhas de Bavella e por ser o célebre ponto final do GR 20."
+            }
+          }
+        }
+      }
+    },
+    "ja": {
+      "name": "コルシカ島周遊",
+      "region": "コルシカ島、フランス",
+      "description": "コルシカ島は地中海に浮かぶ山がちな島で、フランスの領土的共同体であり、フランス本土の南東、イタリアの西に位置しています。面積は約8,722㎢で、ドラマチックな花崗岩の峰々（チント山塊）、隠れた入り江のある険しい海岸線、そして密集したマキの低木地帯で有名です。首都のアジャクシオはナポレオン・ボナパルトの生誕地です。コルシカ島の独特な文化はフランスとイタリアの影響が融合しており、その言語（コルシカ語）、料理（フィガテル、ブロッチュ）、そして伝統的なポリフォニー歌唱に見られます。今日ではハイキング（GR20トレイル）、海辺の村々、そして強い地域アイデンティティで高く評価されています。",
+      "heroImage": {
+        "caption": "コルシカ島西海岸の険しい崖。"
+      },
+      "stats": {
+        "area": {
+          "label": "面積",
+          "description": "コルシカ島は地中海で4番目に大きい島であり、その険しい山々と深い谷はキプロス島よりも広大な景観を支配しています。"
+        },
+        "coastline-length": {
+          "label": "海岸線の長さ",
+          "description": "1000キロメートルを超える海岸線は、コルシカ島に驚くほど多様なビーチ、岩の入り江、海辺の崖をもたらしています。"
+        },
+        "population": {
+          "label": "人口",
+          "description": "人口わずか35万人強のこの島では、集落はアジャクシオやバスティアといった沿岸の町に集中しており、内陸部の多くは原生地域として残されています。"
+        },
+        "population-density": {
+          "label": "人口密度",
+          "description": "1平方キロメートルあたりの住民が50人未満であるコルシカ島は、ヨーロッパで最も人口密度が低い地域の一つです。"
+        },
+        "highest-point": {
+          "label": "最高地点",
+          "description": "海抜約3キロメートルにそびえるチント山は、島の内陸部を支配し、有名なGR20トレイルでハイカーに挑戦を挑みます。"
+        }
+      },
+      "interestingFacts": {
+        "ancient-inhabitation-corsica-has-been-continuously": {
+          "text": "古代からの居住：コルシカ島には少なくとも紀元前6千年紀から継続的に人が住んでおり、島の南部にあるドルメン、メンヒル、青銅器時代のトッレ文明がその証拠です。",
+          "image": {
+            "caption": "コルシカ島のピエディクローチェの遺跡"
+          }
+        },
+        "napoleons-birthplace-french-ownership-after-centur": {
+          "text": "ナポレオンの生誕地とフランス領有：ジェノヴァ支配の数世紀の後、コルシカ島は1768年にフランスに割譲されました。その1年後の1769年8月15日、ナポレオン・ボナパルトがアジャクシオで生まれ、ヨーロッパ史におけるこの島の地位を不動のものにしました。",
+          "image": {
+            "caption": "ナポレオン・ボナパルト"
+          }
+        },
+        "living-language-although-french-is-the-official-to": {
+          "text": "生きた言語：公用語はフランス語ですが、コルシカ語（コルシカ語：Corsu）は今も生きており、今日では約15万人が話しています。これは中世トスカーナ方言にルーツを持ち、後のイタリア語やフランス語の影響を反映しています。"
+        },
+        "chestnut-civilization-from-the-14th-century-onward": {
+          "text": "「栗の文明」：14世紀以降、ジェノヴァ支配下で栗の木が広範囲に植えられ、今日でもコルシカ島では年間約300トンのAOC保護の栗粉を生産しています。これは伝統料理の中心であり、毎年秋に地元の栗祭りで祝われます。",
+          "image": {
+            "caption": "コルシカの森にある古い栗の木"
+          }
+        },
+        "corsicas-landscape-spans-multiple-mediterranean-li": {
+          "text": "コルシカ島の景観は、海岸沿いの低地の温地中海性マキ低木林から、中地中海性および上地中海性のオークと松の森林、標高900～1,800mの山地ブナとラリシオ松、そして最終的に2,100m以上の高山草原まで、複数の地中海生命圏にまたがっています。これにより、標高による完全な生物群系勾配を持つヨーロッパでも数少ない島の一つとなっています。"
+        }
+      },
+      "historicalInfo": {
+        "text": "コルシカ島の人類の歴史は、島中に巨石記念物を残した新石器時代の入植者から始まります。ギリシャ、エトルリア、ローマの支配を経て、ビザンツ、ロンバルド、ピサ、そして最終的にはジェノヴァによって争われました。ジェノヴァは沿岸に塔を建て、封建支配を敷きました。1755年、パスカル・パオリが民主的なコルシカ共和国を設立しましたが、これはジェノヴァが1768年に島をフランスに割譲するまで続きました。これはナポレオンがアジャクシオで生まれる1年前のことです。19世紀から20世紀にかけて、コルシカ島はフランスに統合されましたが、その険しい内陸部は強い氏族の伝統を保持していました。1950年以降の観光業は海岸線を変貌させましたが、地域のアイデンティティは今もなお力強く生きています。",
+        "images": {
+          "martello-tower-st-fiorenza-bay-corsica-sketched-17": {
+            "caption": "マルテッロ塔、サン・フィオレンツァ湾、コルシカ島、1795年スケッチ"
+          }
+        }
+      },
+      "pois": {
+        "calvi": {
+          "title": "カルヴィ",
+          "description": "カルヴィはコルシカ島北西端のオート＝コルス県にある沿岸のコミューンです。面積は約31.2㎢で、2022年の人口は5,720人であり、島で最も小さいながらも歴史的に重要な町の一つです。\n\n13世紀にジェノヴァの要塞として設立されたカルヴィの城塞は、今もなお5キロメートルにわたる広大なビーチと賑やかなマリーナを見下ろす岩の岬を支配しています。そのモットーである「Semper Fidelis」は、数世紀にわたる戦略的重要性、そして海賊やライバル勢力に対する激しい防衛を反映しています。\n\n伝説によれば、コルシカ島がジェノヴァ支配下にあった時代にクリストファー・コロンブスがここで生まれたとされていますが、証明はされていません。この関連性は地元の記念碑で祝われています。今日、カルヴィは遺産とおもてなしを融合させています。中世の城壁のそばにはカフェ、夏の音楽祭、そしてその歴史地区内に駐留するフランス外人部隊の第2外人落下傘連隊があります。",
+          "openingHours": "常時",
+          "gallery": {
+            "images": {
+              "calvi-semper-fidelis": {
+                "caption": "Image by Pierre Bona"
+              }
+            }
+          }
+        },
+        "bonifacio": {
+          "title": "ボニファシオ",
+          "description": "ボニファシオはコルシカ島南端の狭い半島に位置し、地峡で本土と繋がっています。面積約138㎢のこの町は、高さ70mにもなる石灰岩の崖の上にあり、険しい入り江を見下ろしています。西暦828年にトスカーナのボニファティウス2世によって創設され、丘の上の城塞には今も中世の城壁と特徴的な「トッリオーネ」の塔が残っています。その下には小さな港と、海洋保護区の一部であるラヴェッツィ諸島があります。アラグイナ・センノラの洞窟のような近くの先史時代の遺跡は古代の居住を証明しており、カフェや外人部隊の駐屯地がある活気のある旧市街は、伝統と現代生活を融合させています。",
+          "openingHours": "常時",
+          "accessibility": "車で"
+        },
+        "monte-cinto": {
+          "title": "チント山",
+          "description": "チント山はコルシカ島の最高峰で、島の険しい花崗岩の背骨の中に標高2,706m（8,878フィート）までそびえ立っています。北西部にあるチント山塊を支配し、急なカールとドラマチックな尾根で知られています。この山頂へは、挑戦的な高山トレイル（最も有名なのはGR20のハイライトとして）を経由して到達でき、登山者にはコルシカの山々、森林、地中海の海岸線の広大なパノラマが報われます。古代ヘルシニア花崗岩と氷河によって削られた谷からなるその地質は、ハイカーのメッカであると同時に、島の野生的な内陸部の象徴でもあります。",
+          "accessibility": "登山道のみ、非常に困難"
+        },
+        "fango-valley": {
+          "title": "ファンゴ渓谷",
+          "description": "ファンゴ渓谷（Vallée du Fango）は、ファンゴ川がチント山塊からコルシカ島西海岸のガレリア湾に下る際に刻まれた、野生の森に覆われた峡谷です。山の源流から海面まで約30kmにわたり、ヨーロッパでも数少ない山岳河川生物圏保護区の一つを形成しており、その卓越した生物多様性でユネスコに認められています。古代のオーク、栗、海岸松の森が急な斜面を覆い、ドラマチックな花崗岩の崖と自然のプールが川床を点在させています。その多くは爽やかな水泳に最適です。素朴な小道が交差するこの渓谷は、ハイカーに人里離れた峡谷、滝、そしてカワウソ、イヌワシ、コルシカ島固有のムフロンの最高の生息地を提供します。",
+          "bestTimeToVisit": "早朝",
+          "gallery": {
+            "images": {
+              "35490980025-0763d6526a-b": {
+                "caption": "ファンゴ川 - Paul AsmanとJill Lenoble"
+              }
+            }
+          }
+        },
+        "corsicas-west-coast-scenic-drive": {
+          "title": "コルシカ西海岸 - 絶景ドライブ",
+          "description": "カルヴィからアジャクシオまで続く300kmの見事な海岸ルート。曲がりくねった崖と香り高いマキに沿って走り、隠れた入り江や砂浜を、ノンザやピアナのような丘の上の村々と結びつけます。カランケのドラマチックな花崗岩の尖塔を通り過ぎ、野生のデザール・デ・ザグリアートを横断し、ボートで人里離れたジロラタに立ち寄ることもできます。そして最後に、アジャクシオの旧港のヤシの木が並ぶ遊歩道の中で旅を終えます。",
+          "gallery": {
+            "images": {
+              "19360240708-c8e77dce57-b": {
+                "caption": "ポルトへ向かう西海岸の山道、コルシカ島：Peter Rintels"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "g-20": {
+          "name": "GR20",
+          "description": "GR20（「グランド・ランドネ20」）は、コルシカ島を北のカレンツァーナから南のコンカまで二分する、伝説的な180kmの高山トレッキングコースです。通常12～15ステージ（1日1ステージ）で行われ、険しい高山の尾根（岩だらけの峠では標高2,600mを超える）を登り、氷河のカール、松林、ドラマチックな花崗岩の尖塔を下ります。約1日のハイキング間隔で配置された山小屋では、基本的なドミトリー式の宿泊施設と食事が提供されます。北半分は技術的で露出したスクランブリングで有名ですが、南半分はまだ急であるものの、より寛容です。雪が解け、山小屋が開いている6月から9月の間に挑戦するのが最適で、GR20はヨーロッパで最も過酷で、最もやりがいのある長距離トレイルの一つとして広く認識されています。このツアーはトレイルのスタートとゴール地点のみを示しています。旅行の計画には適切な地図とガイドを使用してください。",
+          "waypoints": {
+            "calenzana": {
+              "title": "カレンツァーナ",
+              "info": "カレンツァーナは、コルシカ島北部のオート＝コルス県にあるコミューンで、GR20トレイルの伝統的な出発点として最もよく知られています。面積は182.8㎢で、標高は海抜0mから周囲の山頂の2,144mまであり、村は約250mの標高に位置しています。2022年現在、カレンツァーナの住民は約2,571人で、その多くは牧畜、林業、またはハイキングや近くのクロヴァニ沿岸ラグーンに関連する観光業に従事しています。このコミューンはコルシカの抵抗運動でも役割を果たしました。1732年、地元のナショナリストがここでジェノヴァ支配に対して蜂起しました。"
+            },
+            "conca": {
+              "title": "コンカ",
+              "info": "コンカは、コルシカ島南部のコルス＝デュ＝シュド県にあり、GR20の南の終点に位置します。面積は78.0㎢で、その景観は東海岸の海抜0mのファヴォーネ集落から森林に覆われた丘陵地帯まで広がり、主要な村は約245mの標高にあります。2022年のコンカの人口は約1,167人で、人口密度は約15人/㎢と低いです。この地域は、海辺のリゾート地ファヴォーネ、ドラマチックなバヴェッラ針峰群への近さ、そしてGR20の栄光のゴール地点として知られています。"
+            }
+          }
+        }
+      }
+    },
+    "fr": {
+      "name": "Tour de Corse",
+      "region": "Corse, France",
+      "description": "La Corse est une île méditerranéenne montagneuse et une collectivité territoriale de la France, située au sud-est de la France continentale et à l'ouest de l'Italie. D'une superficie d'environ 8 722 km², elle est célèbre pour ses pics de granit spectaculaires (le massif du Monte Cinto), son littoral accidenté aux criques cachées et son maquis dense. Sa capitale, Ajaccio, est le lieu de naissance de Napoléon Bonaparte. La culture distincte de la Corse mêle des influences françaises et italiennes, visibles dans sa langue (le corse), sa cuisine (figatellu, brocciu) et ses chants polyphoniques traditionnels. Aujourd'hui, elle est prisée pour la randonnée (le sentier GR 20), ses villages en bord de mer et un fort sentiment d'identité locale.",
+      "heroImage": {
+        "caption": "Les falaises escarpées de la côte ouest de la Corse."
+      },
+      "stats": {
+        "area": {
+          "label": "Superficie",
+          "description": "La Corse est la quatrième plus grande île de la Méditerranée ; ses montagnes escarpées et ses vallées profondes dominent un paysage plus vaste que celui de Chypre."
+        },
+        "coastline-length": {
+          "label": "Longueur du littoral",
+          "description": "Plus de mille kilomètres de côtes confèrent à la Corse une variété étonnante de plages, de criques rocheuses et de falaises en bord de mer."
+        },
+        "population": {
+          "label": "Population",
+          "description": "Avec un peu plus de 350 000 habitants, les agglomérations de l'île se concentrent dans des villes côtières comme Ajaccio et Bastia, laissant une grande partie de l'intérieur à l'état sauvage."
+        },
+        "population-density": {
+          "label": "Densité de population",
+          "description": "Avec moins de 50 habitants par kilomètre carré, la Corse reste l'une des régions les moins densément peuplées d'Europe."
+        },
+        "highest-point": {
+          "label": "Point culminant",
+          "description": "S'élevant à près de trois kilomètres au-dessus du niveau de la mer, le Monte Cinto domine l'intérieur de l'île et met au défi les randonneurs sur le célèbre sentier GR 20."
+        }
+      },
+      "interestingFacts": {
+        "ancient-inhabitation-corsica-has-been-continuously": {
+          "text": "Peuplement ancien : La Corse est habitée sans interruption depuis au moins le VIe millénaire avant J.-C., comme en témoignent les dolmens, les menhirs et la civilisation torréenne de l'âge du bronze dans le sud de l'île.",
+          "image": {
+            "caption": "La ruine de Piedicroce en Corse"
+          }
+        },
+        "napoleons-birthplace-french-ownership-after-centur": {
+          "text": "Lieu de naissance de Napoléon et possession française : Après des siècles sous contrôle génois, la Corse a été cédée à la France en 1768 ; un an plus tard, le 15 août 1769, Napoléon Bonaparte naissait à Ajaccio, scellant ainsi la place de l'île dans l'histoire européenne.",
+          "image": {
+            "caption": "Napoléon Bonaparte"
+          }
+        },
+        "living-language-although-french-is-the-official-to": {
+          "text": "Langue vivante : Bien que le français soit la langue officielle, le corse (Corsu) reste vivant — environ 150 000 personnes le parlent aujourd'hui — reflétant ses racines dans le dialecte toscan médiéval et les influences italiennes et françaises ultérieures."
+        },
+        "chestnut-civilization-from-the-14th-century-onward": {
+          "text": "« Civilisation du châtaignier » : À partir du XIVe siècle, des châtaigniers ont été plantés à grande échelle sous la domination génoise, et aujourd'hui encore, la Corse produit quelque 300 tonnes de farine de châtaigne protégée par l'AOC chaque année — un élément central des plats traditionnels, célébré chaque automne lors des foires locales à la châtaigne.",
+          "image": {
+            "caption": "Un vieux châtaignier dans les forêts de Corse"
+          }
+        },
+        "corsicas-landscape-spans-multiple-mediterranean-li": {
+          "text": "Le paysage de la Corse s'étend sur plusieurs zones de vie méditerranéennes — du maquis thermoméditerranéen de basse altitude le long de la côte, en passant par les forêts de chênes et de pins méso- et supraméditerranéennes, jusqu'aux hêtres et pins laricio de montagne entre 900 et 1 800 m, et enfin les prairies alpines au-dessus de 2 100 m — ce qui en fait l'une des rares îles européennes à présenter un gradient de biomes aussi complet, déterminé par l'altitude."
+        }
+      },
+      "historicalInfo": {
+        "text": "L'histoire humaine de la Corse commence avec les colons du Néolithique qui ont laissé des monuments mégalithiques à travers l'île. Elle est passée sous le contrôle des Grecs, des Étrusques et des Romains, puis a été disputée par les Byzantins, les Lombards, Pise et enfin Gênes, qui a construit des tours côtières et imposé un régime féodal. En 1755, Pasquale Paoli a établi une République corse démocratique qui a duré jusqu'à ce que Gênes cède l'île à la France en 1768, un an avant la naissance de Napoléon à Ajaccio. Tout au long des XIXe et XXe siècles, la Corse a été intégrée à la France, même si son intérieur accidenté a préservé de fortes traditions claniques ; après 1950, le tourisme a transformé ses côtes, tandis que l'identité locale reste farouchement vivante.",
+        "images": {
+          "martello-tower-st-fiorenza-bay-corsica-sketched-17": {
+            "caption": "Tour de la Mortella, baie de Saint-Florent, Corse, croquis de 1795"
+          }
+        }
+      },
+      "pois": {
+        "calvi": {
+          "title": "Calvi",
+          "description": "Calvi est une commune côtière du département de la Haute-Corse, à la pointe nord-ouest de l'île. Elle s'étend sur environ 31,2 km² et comptait 5 720 habitants en 2022, ce qui en fait l'une des plus petites mais des plus importantes villes de l'île sur le plan historique.\n\nFondée au XIIIe siècle comme une place forte génoise, la citadelle de Calvi domine toujours le promontoire rocheux au-dessus d'une plage de cinq kilomètres et d'un port de plaisance animé. Sa devise, « Semper Fidelis », reflète des siècles d'importance stratégique et de défense acharnée contre les pirates et les puissances rivales.\n\nLa légende veut que Christophe Colomb soit né ici lorsque la Corse était sous domination génoise — une association célébrée dans les monuments locaux, bien que non prouvée. Aujourd'hui, Calvi allie patrimoine et hospitalité : à côté des remparts médiévaux, vous trouverez des cafés, des festivals de musique estivaux et le 2e régiment étranger de parachutistes de la Légion étrangère française, stationné dans son enceinte historique.",
+          "openingHours": "toujours",
+          "gallery": {
+            "images": {
+              "calvi-semper-fidelis": {
+                "caption": "Image by Pierre Bona"
+              }
+            }
+          }
+        },
+        "bonifacio": {
+          "title": "Bonifacio",
+          "description": "Bonifacio est perchée sur une étroite péninsule à la pointe sud de la Corse, reliée au continent par un isthme. S'étendant sur environ 138 km², la ville se dresse sur des falaises de calcaire pouvant atteindre 70 m de haut, surplombant des bras de mer accidentés. Fondée en 828 après J.-C. par Boniface II de Toscane, sa citadelle au sommet de la colline arbore encore des murs médiévaux et le « Torrione », une tour distinctive. En contrebas se trouvent un petit port et les îles Lavezzi, qui font partie d'une réserve marine protégée. Des sites préhistoriques voisins comme la grotte d'Araguina-Sennola témoignent d'une occupation ancienne, tandis que la vieille ville animée — avec ses cafés et une garnison de la Légion étrangère — mêle tradition et vie moderne.",
+          "openingHours": "toujours",
+          "accessibility": "en voiture"
+        },
+        "monte-cinto": {
+          "title": "Monte Cinto",
+          "description": "Le Monte Cinto est le plus haut sommet de la Corse, s'élevant à 2 706 m au sein de l'épine dorsale de granit de l'île. Dominant le massif du Monte Cinto au nord-ouest, il est connu pour ses cirques escarpés et ses crêtes spectaculaires. Le sommet est accessible par des sentiers alpins exigeants — dont le plus célèbre est un point culminant du GR 20 — et récompense les grimpeurs par des panoramas imprenables sur les montagnes, les forêts et le littoral méditerranéen de la Corse. Sa géologie de granit hercynien ancien et de vallées creusées par les glaciers en fait à la fois un haut lieu de la randonnée et un symbole de l'intérieur sauvage de l'île.",
+          "accessibility": "Uniquement par sentier, très difficile"
+        },
+        "fango-valley": {
+          "title": "Vallée du Fango",
+          "description": "La vallée du Fango (Vallée du Fango) est une gorge sauvage et boisée, creusée par le fleuve Fango alors qu'il descend du massif du Monte Cinto vers le golfe de Galeria sur la côte ouest de la Corse. S'étendant sur environ 30 km depuis ses sources en montagne jusqu'au niveau de la mer, elle forme l'une des rares réserves de biosphère fluviales de montagne d'Europe, reconnue par l'UNESCO pour sa biodiversité exceptionnelle. Des forêts anciennes de chênes, de châtaigniers et de pins maritimes recouvrent ses pentes abruptes, tandis que des falaises de granit spectaculaires et des piscines naturelles ponctuent le lit de la rivière — dont beaucoup sont parfaites pour une baignade rafraîchissante. Sillonée de sentiers rustiques, la vallée offre aux randonneurs des gorges isolées, des cascades et un habitat de choix pour les loutres, les aigles royaux et le mouflon corse endémique.",
+          "bestTimeToVisit": "Tôt le matin",
+          "gallery": {
+            "images": {
+              "35490980025-0763d6526a-b": {
+                "caption": "Le Fango - Paul Asman et Jill Lenoble"
+              }
+            }
+          }
+        },
+        "corsicas-west-coast-scenic-drive": {
+          "title": "Côte ouest de la Corse - Route panoramique",
+          "description": "Une superbe route côtière de 300 km de Calvi à Ajaccio, qui longe des falaises sinueuses et un maquis odorant, reliant des criques cachées et des plages de sable à des villages perchés comme Nonza et Piana. Vous passerez devant des aiguilles de granit spectaculaires dans les Calanche, traverserez le sauvage Désert des Agriates, et pourrez faire un détour en bateau vers la secrète Girolata, le tout avant de finir au milieu des promenades bordées de palmiers du vieux port d'Ajaccio.",
+          "gallery": {
+            "images": {
+              "19360240708-c8e77dce57-b": {
+                "caption": "Route de montagne de la côte ouest vers Porto, Corse : Peter Rintels"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "g-20": {
+          "name": "GR 20",
+          "description": "Le GR 20 (« Grande Randonnée 20 ») est un trek légendaire de 180 km en haute montagne qui traverse la Corse de Calenzana au nord à Conca au sud. Généralement effectué en 12 à 15 étapes (une par jour), il grimpe sur des crêtes alpines escarpées — culminant à plus de 2 600 m sur des cols rocheux — et descend à travers des cirques glaciaires, des forêts de pins et des aiguilles de granit spectaculaires. Des refuges de montagne, espacés d'environ une journée de marche, offrent un hébergement de base en dortoir et des repas. La moitié nord est réputée pour ses passages techniques et exposés, tandis que la partie sud, bien que toujours raide, est plus clémente. Idéalement entrepris entre juin et septembre, lorsque la neige a fondu et que les refuges sont ouverts, le GR 20 est largement considéré comme l'un des sentiers de grande randonnée les plus difficiles — et les plus gratifiants — d'Europe. Ce circuit ne marque que le début et la fin du sentier, veuillez utiliser des cartes et des guides appropriés pour planifier votre voyage.",
+          "waypoints": {
+            "calenzana": {
+              "title": "Calenzana",
+              "info": "Calenzana est une commune du département de la Haute-Corse, dans le nord de la Corse, surtout connue comme le point de départ traditionnel du sentier GR 20. Elle s'étend sur 182,8 km², avec des altitudes allant du niveau de la mer jusqu'à 2 144 m sur les sommets environnants, et son village se situe à environ 250 m d'altitude. En 2022, Calenzana comptait environ 2 571 habitants, dont beaucoup travaillent dans le pastoralisme, la sylviculture ou le tourisme lié à la randonnée et à l'étang côtier de Crovani, situé à proximité. La commune a également joué un rôle dans la résistance corse : en 1732, des nationalistes locaux se sont soulevés ici contre la domination génoise."
+            },
+            "conca": {
+              "title": "Conca",
+              "info": "Conca se trouve dans le département de la Corse-du-Sud, à l'extrémité sud du GR 20. S'étendant sur 78,0 km², son paysage va du hameau de Favone, au niveau de la mer sur la côte est, à des collines boisées, le village principal étant perché à environ 245 m d'altitude. En 2022, la population de Conca s'élevait à environ 1 167 habitants, ce qui lui confère une faible densité d'environ 15 habitants/km². La région est connue pour sa station balnéaire de Favone, sa proximité avec le spectaculaire massif montagneux des Aiguilles de Bavella, et comme le célèbre point d'arrivée du GR 20."
+            }
+          }
+        }
+      }
+    }
+  }
+}

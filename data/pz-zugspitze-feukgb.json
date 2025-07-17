@@ -1,0 +1,1746 @@
+{
+  "likes": [],
+  "id": "pz-zugspitze-feukgb",
+  "author": "Wildscope",
+  "priority": 1,
+  "official": true,
+  "active": true,
+  "searchRadius": 50,
+  "center": [
+    47.419508,
+    10.985516
+  ],
+  "areaPolygon": [],
+  "customStyle": {
+    "color": "#4a90e2",
+    "icon": "mountain"
+  },
+  "heroImage": {
+    "storageRef": "partner-zones/pz-zugspitze-feukgb/hero/zugspitze-2.jpeg",
+    "priority": "low",
+    "imageSource": "Wikimedia Commons"
+  },
+  "contact": {
+    "website": "https://zugspitze.de/de",
+    "phone": "",
+    "email": "",
+    "emergencyPhone": ""
+  },
+  "historicalInfo": {
+    "icon": "history_edu",
+    "images": {
+      "an-early-expedition-to-the-top-of-the-zugspitze-18": {
+        "storageRef": "partner-zones/pz-zugspitze-feukgb/history/albert-lehr-zugspitztour-1896-026901-640.jpg",
+        "imageSource": "GetArchive"
+      }
+    }
+  },
+  "quiz": {
+    "settings": {
+      "timePerQuestion": 30,
+      "passingScore": 70,
+      "randomizeQuestions": true,
+      "showExplanations": true
+    },
+    "rewards": {
+      "bronzeScore": 60,
+      "silverScore": 80,
+      "goldScore": 90,
+      "completionAchievement": ""
+    },
+    "questions": {
+      "how-long-is-the-reintal-route-from-garmisch-to-zug": {
+        "type": "multiple_choice",
+        "options": [
+          "15 km (9.3 mi)",
+          "22 km (13.7 mi)",
+          "30 km (18.6 mi)",
+          "10 km (6.2 mi)"
+        ],
+        "correctOption": 1
+      },
+      "what-is-the-total-elevation-gain-on-this-route": {
+        "type": "multiple_choice",
+        "options": [
+          "1,500 m (4,921 ft)",
+          "2,200 m (7,218 ft)",
+          "3,000 m (9,843 ft)",
+          "800 m (2,625 ft)"
+        ],
+        "correctOption": 1
+      },
+      "which-hut-lies-first-on-the-hike-after-partnach-go": {
+        "type": "multiple_choice",
+        "options": [
+          "Knorrhütte",
+          "Münchner Haus",
+          "Sonnalpin",
+          "Reintalangerhütte"
+        ],
+        "correctOption": 3
+      },
+      "at-what-time-should-you-ideally-begin-to-complete-": {
+        "type": "multiple_choice",
+        "options": [
+          "01:00 AM",
+          "03:00 AM",
+          "06:00 AM",
+          "10:00 AM"
+        ],
+        "correctOption": 2
+      },
+      "which-is-not-part-of-the-reintal-long-route": {
+        "type": "multiple_choice",
+        "options": [
+          "Partnach Gorge",
+          "Reintalangerhütte",
+          "Knorrhütte",
+          "Eibsee lakeside trail"
+        ]
+      }
+    }
+  },
+  "stats": {
+    "highest-peak": {
+      "icon": "height",
+      "value": "2962",
+      "unit": "m",
+      "secondaryValue": "9718",
+      "secondaryUnit": "ft"
+    },
+    "area-coverage": {
+      "icon": "expand",
+      "value": "8000 km²",
+      "unit": "",
+      "secondaryValue": "3089 mi²",
+      "secondaryUnit": ""
+    },
+    "glacial-lakes": {
+      "icon": "landscape",
+      "value": "400",
+      "unit": "",
+      "secondaryValue": "",
+      "secondaryUnit": ""
+    },
+    "ski-resorts": {
+      "icon": "people",
+      "value": "20+",
+      "unit": "",
+      "secondaryValue": "",
+      "secondaryUnit": ""
+    },
+    "recognized-as-biosphere-reserve": {
+      "icon": "park",
+      "value": "1990",
+      "unit": "",
+      "secondaryValue": "",
+      "secondaryUnit": ""
+    }
+  },
+  "interestingFacts": {
+    "trinational-summit-below-the-zugspitze-peak-meets-": {
+      "icon": "map",
+      "image": {
+        "storageRef": "partner-zones/pz-zugspitze-feukgb/facts/summit-of-zugspitze.jpeg",
+        "imageSource": "Wikimedia Commons"
+      }
+    },
+    "icelit-gorge-in-winter-the-partnach-gorges-icicles": {
+      "icon": "landscape",
+      "image": {
+        "storageRef": "",
+        "imageSource": ""
+      }
+    },
+    "submerged-forest-eibsee-reveals-tree-trunks-preser": {
+      "icon": "water",
+      "image": {
+        "storageRef": "",
+        "imageSource": ""
+      }
+    },
+    "salt-heritage-berchtesgadens-white-gold-mines-once": {
+      "icon": "information-circle",
+      "image": {
+        "storageRef": "",
+        "imageSource": ""
+      }
+    }
+  },
+  "news": {},
+  "pois": {
+    "zugspitze-summit": {
+      "type": "viewpoint",
+      "coords": [
+        47.4211,
+        10.9855
+      ],
+      "amenities": [
+        "benches",
+        "communication",
+        "food_service",
+        "gift_shop",
+        "lodge",
+        "restaurant",
+        "restrooms",
+        "visitor_center",
+        "wifi"
+      ],
+      "gallery": {
+        "storagePrefix": "",
+        "images": {}
+      }
+    },
+    "eibsee-lake": {
+      "type": "viewpoint",
+      "coords": [
+        47.4483,
+        10.9869
+      ],
+      "amenities": [
+        "benches"
+      ],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-zugspitze-feukgb/pois/poi-2/",
+        "images": {}
+      }
+    },
+    "partnach-gorge-partnachklamm": {
+      "type": "viewpoint",
+      "coords": [
+        47.492,
+        11.0963
+      ],
+      "amenities": [],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-zugspitze-feukgb/pois/partnach-gorge-partnachklamm/",
+        "images": {
+          "garmisch-partenkirchen-partnachklamm-01": {
+            "filename": "garmisch-partenkirchen-partnachklamm-01.jpeg",
+            "type": "secondary",
+            "imageSource": ""
+          }
+        }
+      }
+    },
+    "reintalangerhtte": {
+      "type": "picnic_area",
+      "coords": [
+        47.3943,
+        11.0603
+      ],
+      "amenities": [
+        "benches",
+        "gear_shop",
+        "guesthouse",
+        "picnic_tables",
+        "restaurant",
+        "restrooms"
+      ],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-zugspitze-feukgb/pois/poi-4/",
+        "images": {}
+      }
+    },
+    "knorrhtte": {
+      "type": "picnic_area",
+      "coords": [
+        47.4056,
+        11.0342
+      ],
+      "amenities": [
+        "lodging",
+        "restaurant",
+        "restrooms"
+      ],
+      "gallery": {
+        "storagePrefix": "",
+        "images": {}
+      }
+    }
+  },
+  "tours": {
+    "reintal-long-route-to-zugspitze": {
+      "duration": "Full day",
+      "difficulty": "Very difficult",
+      "distance": "10 miles",
+      "waypoints": {
+        "garmischpartenkirchen-station": {
+          "coords": [
+            47.49154,
+            11.09702
+          ],
+          "estimatedTime": 0,
+          "type": "start",
+          "images": []
+        },
+        "partnach-gorge": {
+          "coords": [
+            47.46917,
+            11.11861
+          ],
+          "estimatedTime": 0,
+          "type": "historic",
+          "images": []
+        },
+        "reintalangerhtte": {
+          "coords": [
+            47.40528,
+            11.03556
+          ],
+          "estimatedTime": 0,
+          "type": "rest_area",
+          "images": []
+        },
+        "knorrhtte": {
+          "coords": [
+            47.40997,
+            11.01253
+          ],
+          "estimatedTime": 0,
+          "type": "rest_area",
+          "images": []
+        },
+        "zugspitzplatt": {
+          "coords": [
+            47.41359,
+            10.98013
+          ],
+          "estimatedTime": 0,
+          "type": "viewpoint",
+          "images": []
+        },
+        "zugspitze": {
+          "coords": [
+            47.421215,
+            10.986297
+          ],
+          "estimatedTime": 0,
+          "type": "viewpoint",
+          "images": []
+        },
+        "descent": {
+          "coords": [
+            47.421215,
+            10.986297
+          ],
+          "estimatedTime": 0,
+          "type": "end",
+          "images": []
+        }
+      }
+    }
+  },
+  "translations": {
+    "en": {
+      "name": "Zugspitze - Germany's highest peak",
+      "region": "Bavaria, Germany",
+      "description": "Spanning Bavaria’s southeastern corner along the German–Austrian border, the Bavarian Alps rise into rugged limestone and dolomite ridges, dotted with crystal‑clear glacial lakes and flower‑studded alpine meadows. From the bustling ski town of Garmisch‑Partenkirchen to the snow‑capped summit of the Zugspitze, this region blends outdoor adventure, centuries‑old mountain culture and award‑winning conservation.",
+      "heroImage": {
+        "caption": "A view of the Zugspitze from Austria",
+        "alt": ""
+      },
+      "stats": {
+        "highest-peak": {
+          "label": "Highest Peak",
+          "description": "Zugspitze at 2,962 m (9,718 ft)"
+        },
+        "area-coverage": {
+          "label": "Area coverage",
+          "description": "~8,000 km² (3,089 mi²) of mountains, valleys and foothills."
+        },
+        "glacial-lakes": {
+          "label": "Glacial lakes",
+          "description": "> 400 tarns and lakes formed by Ice Age glaciers."
+        },
+        "ski-resorts": {
+          "label": "Ski resorts",
+          "description": "20+ major resorts including Garmisch‑Partenkirchen and Oberstdorf."
+        },
+        "recognized-as-biosphere-reserve": {
+          "label": "recognized as Biosphere Reserve",
+          "description": "Berchtesgadener Land (est. 1990) integrates conservation with sustainable tourism."
+        }
+      },
+      "interestingFacts": {
+        "trinational-summit-below-the-zugspitze-peak-meets-": {
+          "text": "Tri‑national summit: Below the Zugspitze peak meets Germany, Austria (Tyrol) and Italy (South Tyrol) at a single border point.",
+          "image": {
+            "caption": "The summit of the Zugspitze - a favorite place for tourists."
+          }
+        },
+        "icelit-gorge-in-winter-the-partnach-gorges-icicles": {
+          "text": "Ice‑lit gorge: In winter the Partnach Gorge’s icicles and frozen falls are illuminated for spectacular night walks.",
+          "image": {
+            "caption": ""
+          }
+        },
+        "submerged-forest-eibsee-reveals-tree-trunks-preser": {
+          "text": "Submerged forest: Eibsee reveals tree trunks preserved beneath its 35 m (115 ft)‑deep, glacier‑fed waters.",
+          "image": {
+            "caption": ""
+          }
+        },
+        "salt-heritage-berchtesgadens-white-gold-mines-once": {
+          "text": "Salt heritage: Berchtesgaden’s “white gold” mines once underpinned Bavarian ducal power and still offer guided mountain tours.",
+          "image": {
+            "caption": ""
+          }
+        }
+      },
+      "historicalInfo": {
+        "text": "The Bavarian Alps were thrust skyward around 65 million years ago during the Alpine orogeny. Successive Ice Ages carved deep U‑shaped valleys, cirque lakes (tarns) and jagged arêtes. Bronze‑Age hunters roamed its forests, but permanent settlement and alpine pastoralism flourished in the Middle Ages. Salt mining in Berchtesgaden began in the 12th century, funding local duchies; by the 19th century, Romantic painters and early alpinists like Ludwig Purtscheller drew attention to peaks such as the Zugspitze. Today, large swathes are protected as the Berchtesgadener Land UNESCO Biosphere Reserve (designated 1990), balancing nature conservation with traditional alpine agriculture and tourism.",
+        "images": {
+          "an-early-expedition-to-the-top-of-the-zugspitze-18": {
+            "caption": "An early expedition to the top of the Zugspitze (1896)",
+            "alt": ""
+          }
+        }
+      },
+      "contact": {
+        "websiteLabel": "Website",
+        "phoneLabel": "",
+        "emailLabel": "",
+        "emergencyLabel": "",
+        "address": "Olympiastraße 31, 82467 Garmisch-Partenkirchen",
+        "hours": ""
+      },
+      "news": {},
+      "pois": {
+        "zugspitze-summit": {
+          "title": "Zugspitze Summit",
+          "description": "Germany’s highest point, accessible by cable car or via multi‑day hike.",
+          "openingHours": "Sep. - Jun. 8:30 am - 4:45 pm",
+          "accessibility": "barrier-free",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": ""
+        },
+        "eibsee-lake": {
+          "title": "Eibsee Lake",
+          "description": "Glacial lake at the mountain’s foot, depth up to 35 m (115 ft), famed for water clarity.",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": ""
+        },
+        "partnach-gorge-partnachklamm": {
+          "title": "Partnach Gorge (Partnachklamm)",
+          "description": "Limestone canyon with boardwalks and waterfalls, 1.5 km (0.9 mi) from Garmisch‑Partenkirchen.",
+          "openingHours": "check online",
+          "accessibility": "Depending on weather. ",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": "",
+          "gallery": {
+            "images": {
+              "garmisch-partenkirchen-partnachklamm-01": {
+                "caption": "The Partnachklamm leads through a tight canyon."
+              }
+            }
+          }
+        },
+        "reintalangerhtte": {
+          "title": "Reintalangerhütte",
+          "description": "Rustic mountain hut (“house”) 11 km (6.8 mi) and ~1,300 m (4,265 ft) ascent from Garmisch, first overnight stop on the Reintal route.",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": ""
+        },
+        "knorrhtte": {
+          "title": "Knorrhütte ",
+          "description": "Historic Alpine refuge 15 km (9.3 mi) from Garmisch, perched at 2,052 m (6,73 ft), popular on the final approach to Zugspitzplatt.",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": ""
+        }
+      },
+      "tours": {
+        "reintal-long-route-to-zugspitze": {
+          "name": "Reintal Long Route to Zugspitze",
+          "description": "A classic one‑day (very strenuous) ascent from Garmisch‑Partenkirchen to the Zugspitze summit via the Reintal valley—approximately 22 km (13.7 mi) one‑way with 2,200 m (7,218 ft) of elevation gain.",
+          "waypoints": {
+            "garmischpartenkirchen-station": {
+              "title": "Garmisch‑Partenkirchen Station",
+              "info": "Start (06:00 AM) at Garmisch‑Partenkirchen station: follow the signposted trail into the Reintal valley."
+            },
+            "partnach-gorge": {
+              "title": "Partnach Gorge",
+              "info": "07:00 AM – Partnach Gorge (1.5 km/0.9 mi; +50 m/+164 ft): traverse boardwalks through the dramatic canyon."
+            },
+            "reintalangerhtte": {
+              "title": "Reintalangerhütte ",
+              "info": "10:30 AM – Reintalangerhütte (11 km/6.8 mi; +1,300 m/+4,265 ft): quick rest and snack."
+            },
+            "knorrhtte": {
+              "title": "Knorrhütte ",
+              "info": "01:30 PM – Pass Knorrhütte (15 km/9.3 mi; +1,950 m/+6,398 ft): last refuge before summit push."
+            },
+            "zugspitzplatt": {
+              "title": "Zugspitzplatt ",
+              "info": "03:30 PM – Arrive at Zugspitzplatt plateau; optional glacier cable car ride or continue on foot."
+            },
+            "zugspitze": {
+              "title": "Zugspitze ",
+              "info": "04:30 PM – Summit Zugspitze (2,962 m/9,718 ft): enjoy the viewing platform and café."
+            },
+            "descent": {
+              "title": "Descent",
+              "info": "05:30 PM – Descend by cable car back to Eibsee or Garmisch (highly recommended; walking down all the way adds several hours)."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Zugspitze - Quiz",
+        "description": "Test your knowledge about the famous peak.",
+        "questions": {
+          "how-long-is-the-reintal-route-from-garmisch-to-zug": {
+            "question": "How long is the Reintal route from Garmisch to Zugspitze summit (one‑way)?",
+            "explanation": {
+              "text": "The classic Reintal ascent is about 22 km one way, winding through the gorge, huts and glacier plateau.",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "15 km (9.3 mi)",
+              "22 km (13.7 mi)",
+              "30 km (18.6 mi)",
+              "10 km (6.2 mi)"
+            ]
+          },
+          "what-is-the-total-elevation-gain-on-this-route": {
+            "question": "What is the total elevation gain on this route?",
+            "explanation": {
+              "text": " From Garmisch (~720 m) to the Zugspitze summit (2,962 m) is roughly a 2,200 m ascent.",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "1,500 m (4,921 ft)",
+              "2,200 m (7,218 ft)",
+              "3,000 m (9,843 ft)",
+              "800 m (2,625 ft)"
+            ]
+          },
+          "which-hut-lies-first-on-the-hike-after-partnach-go": {
+            "question": "Which hut lies first on the hike after Partnach Gorge?",
+            "explanation": {
+              "text": "Reintalangerhütte sits about 11 km and 1,300 m ascent from the trailhead—your initial overnight (or snack) stop.",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "Knorrhütte",
+              "Münchner Haus",
+              "Sonnalpin",
+              "Reintalangerhütte"
+            ]
+          },
+          "at-what-time-should-you-ideally-begin-to-complete-": {
+            "question": "At what time should you ideally begin to complete the route in daylight?",
+            "explanation": {
+              "text": "A 6 AM start allows ~10–12 hours for the 22 km/2,200 m hike, plus breaks, to finish before dusk.",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "01:00 AM",
+              "03:00 AM",
+              "06:00 AM",
+              "10:00 AM"
+            ]
+          },
+          "which-is-not-part-of-the-reintal-long-route": {
+            "question": "Which is NOT part of the Reintal long route?",
+            "explanation": {
+              "text": "Though you begin/end near Eibsee, the lakeside trail is not on the direct Reintal ascent—it lies off to the cable‑car valley station.",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "Partnach Gorge",
+              "Reintalangerhütte",
+              "Knorrhütte",
+              "Eibsee lakeside trail"
+            ]
+          }
+        }
+      }
+    },
+    "it": {
+      "name": "Zugspitze - La vetta più alta della Germania",
+      "region": "Baviera, Germania",
+      "description": "Estendendosi nell'angolo sud-orientale della Baviera, lungo il confine austro-tedesco, le Alpi Bavaresi si ergono in aspre creste di calcare e dolomia, punteggiate da laghi glaciali cristallini e prati alpini costellati di fiori. Dalla vivace località sciistica di Garmisch-Partenkirchen alla cima innevata dello Zugspitze, questa regione unisce avventura all'aria aperta, cultura montana secolare e conservazione premiata.",
+      "heroImage": {
+        "caption": "Una vista dello Zugspitze dall'Austria"
+      },
+      "stats": {
+        "highest-peak": {
+          "label": "Vetta più alta",
+          "description": "Zugspitze a 2.962 m (9.718 piedi)"
+        },
+        "area-coverage": {
+          "label": "Copertura dell'area",
+          "description": "~8.000 km² (3.089 mi²) di montagne, valli e colline pedemontane."
+        },
+        "glacial-lakes": {
+          "label": "Laghi glaciali",
+          "description": "> 400 laghetti e laghi alpini formati dai ghiacciai dell'era glaciale."
+        },
+        "ski-resorts": {
+          "label": "Stazioni sciistiche",
+          "description": "Oltre 20 importanti resort, tra cui Garmisch-Partenkirchen e Oberstdorf."
+        },
+        "recognized-as-biosphere-reserve": {
+          "label": "riconosciuta come Riserva della Biosfera",
+          "description": "Berchtesgadener Land (istituita nel 1990) integra la conservazione con il turismo sostenibile."
+        }
+      },
+      "interestingFacts": {
+        "trinational-summit-below-the-zugspitze-peak-meets-": {
+          "text": "Vertice trinazionale: sotto la cima dello Zugspitze, Germania, Austria (Tirolo) e Italia (Alto Adige) si incontrano in un unico punto di confine.",
+          "image": {
+            "caption": "La cima dello Zugspitze: un luogo preferito dai turisti."
+          }
+        },
+        "icelit-gorge-in-winter-the-partnach-gorges-icicles": {
+          "text": "Gola illuminata dal ghiaccio: in inverno, i ghiaccioli e le cascate ghiacciate della gola del Partnach vengono illuminati per spettacolari passeggiate notturne."
+        },
+        "submerged-forest-eibsee-reveals-tree-trunks-preser": {
+          "text": "Foresta sommersa: l'Eibsee rivela tronchi d'albero conservati sotto le sue acque alimentate da ghiacciai, profonde 35 m (115 piedi)."
+        },
+        "salt-heritage-berchtesgadens-white-gold-mines-once": {
+          "text": "Patrimonio del sale: le miniere di \"oro bianco\" di Berchtesgaden un tempo sostenevano il potere ducale bavarese e offrono ancora visite guidate in montagna."
+        }
+      },
+      "historicalInfo": {
+        "text": "Le Alpi Bavaresi furono spinte verso il cielo circa 65 milioni di anni fa durante l'orogenesi alpina. Le ere glaciali successive hanno scavato profonde valli a forma di U, laghi di circo (laghetti alpini) e creste frastagliate. I cacciatori dell'età del bronzo vagavano per le sue foreste, ma l'insediamento permanente e la pastorizia alpina fiorirono nel Medioevo. L'estrazione del sale a Berchtesgaden iniziò nel XII secolo, finanziando i ducati locali; nel XIX secolo, pittori romantici e primi alpinisti come Ludwig Purtscheller attirarono l'attenzione su vette come lo Zugspitze. Oggi, ampie zone sono protette come Riserva della Biosfera dell'UNESCO di Berchtesgadener Land (designata nel 1990), bilanciando la conservazione della natura con l'agricoltura alpina tradizionale e il turismo.",
+        "images": {
+          "an-early-expedition-to-the-top-of-the-zugspitze-18": {
+            "caption": "Una delle prime spedizioni in cima allo Zugspitze (1896)"
+          }
+        }
+      },
+      "contact": {
+        "websiteLabel": "Sito web",
+        "address": "Olympiastraße 31, 82467 Garmisch-Partenkirchen"
+      },
+      "pois": {
+        "zugspitze-summit": {
+          "title": "Vetta dello Zugspitze",
+          "description": "Il punto più alto della Germania, accessibile in funivia o tramite un'escursione di più giorni.",
+          "openingHours": "settembre - giugno 8:30 - 16:45",
+          "accessibility": "senza barriere architettoniche"
+        },
+        "eibsee-lake": {
+          "title": "Lago Eibsee",
+          "description": "Lago glaciale ai piedi della montagna, profondo fino a 35 m (115 piedi), famoso per la limpidezza dell'acqua."
+        },
+        "partnach-gorge-partnachklamm": {
+          "title": "Gola del Partnach (Partnachklamm)",
+          "description": "Canyon calcareo con passerelle e cascate, a 1,5 km (0,9 mi) da Garmisch-Partenkirchen.",
+          "openingHours": "controllare online",
+          "accessibility": "A seconda del tempo.",
+          "gallery": {
+            "images": {
+              "garmisch-partenkirchen-partnachklamm-01": {
+                "caption": "La Partnachklamm attraversa uno stretto canyon."
+              }
+            }
+          }
+        },
+        "reintalangerhtte": {
+          "title": "Reintalangerhütte",
+          "description": "Rifugio di montagna rustico a 11 km (6,8 mi) e ~1.300 m (4.265 piedi) di dislivello da Garmisch, prima tappa notturna sul percorso Reintal."
+        },
+        "knorrhtte": {
+          "title": "Knorrhütte",
+          "description": "Storico rifugio alpino a 15 km (9,3 mi) da Garmisch, arroccato a 2.052 m (6.732 piedi), popolare nell'avvicinamento finale allo Zugspitzplatt."
+        }
+      },
+      "tours": {
+        "reintal-long-route-to-zugspitze": {
+          "name": "Lungo percorso Reintal per lo Zugspitze",
+          "description": "Una classica salita di un giorno (molto faticosa) da Garmisch-Partenkirchen alla vetta dello Zugspitze attraverso la valle Reintal, circa 22 km (13,7 mi) solo andata con 2.200 m (7.218 piedi) di dislivello.",
+          "waypoints": {
+            "garmischpartenkirchen-station": {
+              "title": "Stazione di Garmisch-Partenkirchen",
+              "info": "Partenza (06:00) dalla stazione di Garmisch-Partenkirchen: seguire il sentiero segnalato nella valle Reintal."
+            },
+            "partnach-gorge": {
+              "title": "Gola del Partnach",
+              "info": "07:00 – Gola del Partnach (1,5 km/0,9 mi; +50 m/+164 piedi): attraversare le passerelle attraverso il suggestivo canyon."
+            },
+            "reintalangerhtte": {
+              "title": "Reintalangerhütte",
+              "info": "10:30 – Reintalangerhütte (11 km/6,8 mi; +1.300 m/+4.265 piedi): breve riposo e spuntino."
+            },
+            "knorrhtte": {
+              "title": "Knorrhütte",
+              "info": "13:30 – Passaggio per la Knorrhütte (15 km/9,3 mi; +1.950 m/+6.398 piedi): ultimo rifugio prima della spinta finale verso la vetta."
+            },
+            "zugspitzplatt": {
+              "title": "Zugspitzplatt",
+              "info": "15:30 – Arrivo all'altopiano dello Zugspitzplatt; giro facoltativo in funivia del ghiacciaio o proseguire a piedi."
+            },
+            "zugspitze": {
+              "title": "Zugspitze",
+              "info": "16:30 – Vetta dello Zugspitze (2.962 m/9.718 piedi): godetevi la piattaforma panoramica e il caffè."
+            },
+            "descent": {
+              "title": "Discesa",
+              "info": "17:30 – Discesa in funivia verso l'Eibsee o Garmisch (altamente raccomandato; scendere a piedi per tutto il tragitto aggiunge diverse ore)."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Zugspitze - Quiz",
+        "description": "Metti alla prova la tua conoscenza sulla famosa vetta.",
+        "questions": {
+          "how-long-is-the-reintal-route-from-garmisch-to-zug": {
+            "question": "Quanto è lungo il percorso Reintal da Garmisch alla vetta dello Zugspitze (solo andata)?",
+            "options": [
+              "15 km (9,3 mi)",
+              "22 km (13,7 mi)",
+              "30 km (18,6 mi)",
+              "10 km (6,2 mi)"
+            ],
+            "explanation": {
+              "text": "La classica salita Reintal è di circa 22 km solo andata, snodandosi attraverso la gola, i rifugi e l'altopiano del ghiacciaio."
+            }
+          },
+          "what-is-the-total-elevation-gain-on-this-route": {
+            "question": "Qual è il dislivello totale su questo percorso?",
+            "options": [
+              "1.500 m (4.921 piedi)",
+              "2.200 m (7.218 piedi)",
+              "3.000 m (9.843 piedi)",
+              "800 m (2.625 piedi)"
+            ],
+            "explanation": {
+              "text": "Da Garmisch (~720 m) alla vetta dello Zugspitze (2.962 m) c'è una salita di circa 2.200 m."
+            }
+          },
+          "which-hut-lies-first-on-the-hike-after-partnach-go": {
+            "question": "Quale rifugio si incontra per primo durante l'escursione dopo la gola del Partnach?",
+            "options": [
+              "Knorrhütte",
+              "Münchner Haus",
+              "Sonnalpin",
+              "Reintalangerhütte"
+            ],
+            "explanation": {
+              "text": "La Reintalangerhütte si trova a circa 11 km e 1.300 m di dislivello dal punto di partenza del sentiero: la tua prima tappa per la notte (o per uno spuntino)."
+            }
+          },
+          "at-what-time-should-you-ideally-begin-to-complete-": {
+            "question": "A che ora dovresti idealmente iniziare per completare il percorso con la luce del giorno?",
+            "options": [
+              "01:00",
+              "03:00",
+              "06:00",
+              "10:00"
+            ],
+            "explanation": {
+              "text": "Una partenza alle 6 del mattino consente circa 10-12 ore per l'escursione di 22 km/2.200 m, più le pause, per finire prima del crepuscolo."
+            }
+          },
+          "which-is-not-part-of-the-reintal-long-route": {
+            "question": "Cosa NON fa parte del lungo percorso Reintal?",
+            "options": [
+              "Gola del Partnach",
+              "Reintalangerhütte",
+              "Knorrhütte",
+              "Sentiero lungo il lago Eibsee"
+            ],
+            "explanation": {
+              "text": "Anche se si inizia/finisce vicino all'Eibsee, il sentiero lungo il lago non si trova sulla salita diretta del Reintal, ma è fuori percorso verso la stazione a valle della funivia."
+            }
+          }
+        }
+      }
+    },
+    "de": {
+      "name": "Zugspitze – Deutschlands höchster Gipfel",
+      "region": "Bayern, Deutschland",
+      "description": "Die Bayerischen Alpen erstrecken sich über die südöstliche Ecke Bayerns entlang der deutsch-österreichischen Grenze und erheben sich zu schroffen Kalk- und Dolomitkämmen, gespickt mit kristallklaren Gletscherseen und blumenübersäten Almwiesen. Von der belebten Skistadt Garmisch-Partenkirchen bis zum schneebedeckten Gipfel der Zugspitze verbindet diese Region Outdoor-Abenteuer, jahrhundertealte Bergkultur und preisgekrönten Naturschutz.",
+      "heroImage": {
+        "caption": "Blick auf die Zugspitze von Österreich aus"
+      },
+      "stats": {
+        "highest-peak": {
+          "label": "Höchster Gipfel",
+          "description": "Zugspitze mit 2.962 m (9.718 ft)"
+        },
+        "area-coverage": {
+          "label": "Flächenabdeckung",
+          "description": "~8.000 km² (3.089 mi²) Berge, Täler und Voralpenland."
+        },
+        "glacial-lakes": {
+          "label": "Gletscherseen",
+          "description": "> 400 Kare und Seen, die von Gletschern der Eiszeit gebildet wurden."
+        },
+        "ski-resorts": {
+          "label": "Skigebiete",
+          "description": "Über 20 große Skigebiete, darunter Garmisch-Partenkirchen und Oberstdorf."
+        },
+        "recognized-as-biosphere-reserve": {
+          "label": "als Biosphärenreservat anerkannt",
+          "description": "Das Berchtesgadener Land (gegr. 1990) verbindet Naturschutz mit nachhaltigem Tourismus."
+        }
+      },
+      "interestingFacts": {
+        "trinational-summit-below-the-zugspitze-peak-meets-": {
+          "text": "Drei-Nationen-Gipfel: Unterhalb des Zugspitzgipfels treffen Deutschland, Österreich (Tirol) und Italien (Südtirol) an einem einzigen Grenzpunkt aufeinander.",
+          "image": {
+            "caption": "Der Gipfel der Zugspitze – ein beliebter Ort für Touristen."
+          }
+        },
+        "icelit-gorge-in-winter-the-partnach-gorges-icicles": {
+          "text": "Eis-beleuchtete Klamm: Im Winter werden die Eiszapfen und gefrorenen Wasserfälle der Partnachklamm für spektakuläre Nachtwanderungen beleuchtet."
+        },
+        "submerged-forest-eibsee-reveals-tree-trunks-preser": {
+          "text": "Versunkener Wald: Der Eibsee gibt Baumstämme frei, die unter seinem 35 m (115 ft) tiefen, von Gletschern gespeisten Wasser konserviert sind."
+        },
+        "salt-heritage-berchtesgadens-white-gold-mines-once": {
+          "text": "Salzerbe: Die „Weißes Gold“-Minen von Berchtesgaden untermauerten einst die bayerische Herzogsmacht und bieten noch heute geführte Bergwerkstouren an."
+        }
+      },
+      "historicalInfo": {
+        "text": "Die Bayerischen Alpen wurden vor etwa 65 Millionen Jahren während der alpidischen Gebirgsbildung in den Himmel gehoben. Aufeinanderfolgende Eiszeiten formten tiefe U-förmige Täler, Karseen und schroffe Grate. Jäger der Bronzezeit durchstreiften die Wälder, aber dauerhafte Besiedlung und alpine Weidewirtschaft blühten im Mittelalter auf. Der Salzabbau in Berchtesgaden begann im 12. Jahrhundert und finanzierte lokale Herzogtümer; im 19. Jahrhundert machten romantische Maler und frühe Alpinisten wie Ludwig Purtscheller auf Gipfel wie die Zugspitze aufmerksam. Heute sind große Teile als UNESCO-Biosphärenreservat Berchtesgadener Land (ausgewiesen 1990) geschützt, das Naturschutz mit traditioneller Almwirtschaft und Tourismus in Einklang bringt.",
+        "images": {
+          "an-early-expedition-to-the-top-of-the-zugspitze-18": {
+            "caption": "Eine frühe Expedition auf die Zugspitze (1896)"
+          }
+        }
+      },
+      "contact": {
+        "websiteLabel": "Webseite",
+        "address": "Olympiastraße 31, 82467 Garmisch-Partenkirchen"
+      },
+      "pois": {
+        "zugspitze-summit": {
+          "title": "Zugspitzgipfel",
+          "description": "Deutschlands höchster Punkt, erreichbar mit der Seilbahn oder über eine mehrtägige Wanderung.",
+          "openingHours": "Sep. - Jun. 8:30 - 16:45 Uhr",
+          "accessibility": "barrierefrei"
+        },
+        "eibsee-lake": {
+          "title": "Eibsee",
+          "description": "Gletschersee am Fuße des Berges, bis zu 35 m (115 ft) tief, berühmt für seine Wasserklarheit."
+        },
+        "partnach-gorge-partnachklamm": {
+          "title": "Partnachklamm",
+          "description": "Kalksteinschlucht mit Stegen und Wasserfällen, 1,5 km (0,9 mi) von Garmisch-Partenkirchen entfernt.",
+          "openingHours": "online prüfen",
+          "accessibility": "Je nach Wetterlage.",
+          "gallery": {
+            "images": {
+              "garmisch-partenkirchen-partnachklamm-01": {
+                "caption": "Die Partnachklamm führt durch eine enge Schlucht."
+              }
+            }
+          }
+        },
+        "reintalangerhtte": {
+          "title": "Reintalangerhütte",
+          "description": "Rustikale Berghütte, 11 km (6,8 mi) und ~1.300 m (4.265 ft) Aufstieg von Garmisch, erste Übernachtungsstation auf der Reintal-Route."
+        },
+        "knorrhtte": {
+          "title": "Knorrhütte",
+          "description": "Historische Alpenhütte, 15 km (9,3 mi) von Garmisch entfernt, auf 2.052 m (6.732 ft) gelegen, beliebt auf dem letzten Anstieg zum Zugspitzplatt."
+        }
+      },
+      "tours": {
+        "reintal-long-route-to-zugspitze": {
+          "name": "Lange Reintal-Route zur Zugspitze",
+          "description": "Ein klassischer Eintagesaufstieg (sehr anstrengend) von Garmisch-Partenkirchen zum Zugspitzgipfel durch das Reintal – ca. 22 km (13,7 mi) einfache Strecke mit 2.200 m (7.218 ft) Höhenunterschied.",
+          "waypoints": {
+            "garmischpartenkirchen-station": {
+              "title": "Bahnhof Garmisch-Partenkirchen",
+              "info": "Start (06:00 Uhr) am Bahnhof Garmisch-Partenkirchen: Folgen Sie dem ausgeschilderten Weg ins Reintal."
+            },
+            "partnach-gorge": {
+              "title": "Partnachklamm",
+              "info": "07:00 Uhr – Partnachklamm (1,5 km/0,9 mi; +50 m/+164 ft): Überqueren Sie Stege durch die dramatische Schlucht."
+            },
+            "reintalangerhtte": {
+              "title": "Reintalangerhütte",
+              "info": "10:30 Uhr – Reintalangerhütte (11 km/6,8 mi; +1.300 m/+4.265 ft): kurze Rast und Snack."
+            },
+            "knorrhtte": {
+              "title": "Knorrhütte",
+              "info": "13:30 Uhr – Vorbei an der Knorrhütte (15 km/9,3 mi; +1.950 m/+6.398 ft): letzte Hütte vor dem Gipfelsturm."
+            },
+            "zugspitzplatt": {
+              "title": "Zugspitzplatt",
+              "info": "15:30 Uhr – Ankunft am Zugspitzplatt; optionale Fahrt mit der Gletscher-Seilbahn oder zu Fuß weiter."
+            },
+            "zugspitze": {
+              "title": "Zugspitze",
+              "info": "16:30 Uhr – Gipfel der Zugspitze (2.962 m/9.718 ft): Genießen Sie die Aussichtsplattform und das Café."
+            },
+            "descent": {
+              "title": "Abstieg",
+              "info": "17:30 Uhr – Abstieg mit der Seilbahn zurück zum Eibsee oder nach Garmisch (dringend empfohlen; der vollständige Abstieg zu Fuß dauert mehrere Stunden)."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Zugspitze - Quiz",
+        "description": "Testen Sie Ihr Wissen über den berühmten Gipfel.",
+        "questions": {
+          "how-long-is-the-reintal-route-from-garmisch-to-zug": {
+            "question": "Wie lang ist die Reintal-Route von Garmisch zum Zugspitzgipfel (einfache Strecke)?",
+            "options": [
+              "15 km (9,3 mi)",
+              "22 km (13,7 mi)",
+              "30 km (18,6 mi)",
+              "10 km (6,2 mi)"
+            ],
+            "explanation": {
+              "text": "Der klassische Reintal-Aufstieg ist etwa 22 km lang und schlängelt sich durch die Klamm, an Hütten vorbei und über das Gletscherplateau."
+            }
+          },
+          "what-is-the-total-elevation-gain-on-this-route": {
+            "question": "Was ist der gesamte Höhenunterschied auf dieser Route?",
+            "options": [
+              "1.500 m (4.921 ft)",
+              "2.200 m (7.218 ft)",
+              "3.000 m (9.843 ft)",
+              "800 m (2.625 ft)"
+            ],
+            "explanation": {
+              "text": "Von Garmisch (~720 m) zum Zugspitzgipfel (2.962 m) beträgt der Aufstieg rund 2.200 m."
+            }
+          },
+          "which-hut-lies-first-on-the-hike-after-partnach-go": {
+            "question": "Welche Hütte liegt als erstes auf der Wanderung nach der Partnachklamm?",
+            "options": [
+              "Knorrhütte",
+              "Münchner Haus",
+              "Sonnalpin",
+              "Reintalangerhütte"
+            ],
+            "explanation": {
+              "text": "Die Reintalangerhütte liegt etwa 11 km und 1.300 m Aufstieg vom Ausgangspunkt entfernt – Ihr erster Übernachtungs- (oder Snack-) Stopp."
+            }
+          },
+          "at-what-time-should-you-ideally-begin-to-complete-": {
+            "question": "Um welche Zeit sollten Sie idealerweise starten, um die Route bei Tageslicht zu bewältigen?",
+            "options": [
+              "01:00 Uhr",
+              "03:00 Uhr",
+              "06:00 Uhr",
+              "10:00 Uhr"
+            ],
+            "explanation": {
+              "text": "Ein Start um 6 Uhr morgens ermöglicht ca. 10–12 Stunden für die 22 km/2.200 m Wanderung, plus Pausen, um vor Einbruch der Dunkelheit fertig zu sein."
+            }
+          },
+          "which-is-not-part-of-the-reintal-long-route": {
+            "question": "Was ist NICHT Teil der langen Reintal-Route?",
+            "options": [
+              "Partnachklamm",
+              "Reintalangerhütte",
+              "Knorrhütte",
+              "Eibsee-Uferweg"
+            ],
+            "explanation": {
+              "text": "Obwohl Sie in der Nähe des Eibsees starten/enden, liegt der Uferweg nicht auf dem direkten Reintal-Aufstieg – er befindet sich abseits zur Talstation der Seilbahn."
+            }
+          }
+        }
+      }
+    },
+    "es": {
+      "name": "Zugspitze: el pico más alto de Alemania",
+      "region": "Baviera, Alemania",
+      "description": "Abarcando el rincón sudeste de Baviera a lo largo de la frontera germano-austriaca, los Alpes bávaros se elevan en escarpadas crestas de piedra caliza y dolomita, salpicadas de lagos glaciares de aguas cristalinas y prados alpinos repletos de flores. Desde la bulliciosa ciudad de esquí de Garmisch-Partenkirchen hasta la cumbre nevada del Zugspitze, esta región combina la aventura al aire libre, una cultura montañesa centenaria y una conservación galardonada.",
+      "heroImage": {
+        "caption": "Una vista del Zugspitze desde Austria"
+      },
+      "stats": {
+        "highest-peak": {
+          "label": "Pico más alto",
+          "description": "Zugspitze a 2.962 m (9.718 pies)"
+        },
+        "area-coverage": {
+          "label": "Superficie cubierta",
+          "description": "~8.000 km² (3.089 mi²) de montañas, valles y estribaciones."
+        },
+        "glacial-lakes": {
+          "label": "Lagos glaciares",
+          "description": "> 400 lagos y lagunas formados por glaciares de la Edad de Hielo."
+        },
+        "ski-resorts": {
+          "label": "Estaciones de esquí",
+          "description": "Más de 20 estaciones importantes, incluyendo Garmisch-Partenkirchen y Oberstdorf."
+        },
+        "recognized-as-biosphere-reserve": {
+          "label": "reconocida como Reserva de la Biosfera",
+          "description": "Berchtesgadener Land (establecida en 1990) integra la conservación con el turismo sostenible."
+        }
+      },
+      "interestingFacts": {
+        "trinational-summit-below-the-zugspitze-peak-meets-": {
+          "text": "Cumbre trinacional: bajo el pico del Zugspitze se encuentran Alemania, Austria (Tirol) e Italia (Tirol del Sur) en un único punto fronterizo.",
+          "image": {
+            "caption": "La cumbre del Zugspitze: un lugar favorito para los turistas."
+          }
+        },
+        "icelit-gorge-in-winter-the-partnach-gorges-icicles": {
+          "text": "Desfiladero iluminado por el hielo: en invierno, los carámbanos y las cascadas heladas del desfiladero de Partnach se iluminan para espectaculares paseos nocturnos."
+        },
+        "submerged-forest-eibsee-reveals-tree-trunks-preser": {
+          "text": "Bosque sumergido: el Eibsee revela troncos de árboles conservados bajo sus aguas de origen glaciar de 35 m (115 pies) de profundidad."
+        },
+        "salt-heritage-berchtesgadens-white-gold-mines-once": {
+          "text": "Patrimonio de la sal: las minas de \"oro blanco\" de Berchtesgaden sustentaron en su día el poder ducal bávaro y todavía ofrecen visitas guiadas a la montaña."
+        }
+      },
+      "historicalInfo": {
+        "text": "Los Alpes bávaros se elevaron hacia el cielo hace unos 65 millones de años durante la orogenia alpina. Las sucesivas Edades de Hielo tallaron profundos valles en forma de U, lagos de circo (ibones) y crestas dentadas. Los cazadores de la Edad del Bronce recorrían sus bosques, pero el asentamiento permanente y el pastoreo alpino florecieron en la Edad Media. La minería de sal en Berchtesgaden comenzó en el siglo XII, financiando los ducados locales; en el siglo XIX, los pintores románticos y los primeros alpinistas como Ludwig Purtscheller llamaron la atención sobre picos como el Zugspitze. Hoy en día, grandes extensiones están protegidas como Reserva de la Biosfera de la UNESCO de Berchtesgadener Land (designada en 1990), equilibrando la conservación de la naturaleza con la agricultura alpina tradicional y el turismo.",
+        "images": {
+          "an-early-expedition-to-the-top-of-the-zugspitze-18": {
+            "caption": "Una de las primeras expediciones a la cima del Zugspitze (1896)"
+          }
+        }
+      },
+      "contact": {
+        "websiteLabel": "Sitio web",
+        "address": "Olympiastraße 31, 82467 Garmisch-Partenkirchen"
+      },
+      "pois": {
+        "zugspitze-summit": {
+          "title": "Cima del Zugspitze",
+          "description": "El punto más alto de Alemania, accesible en teleférico o mediante una caminata de varios días.",
+          "openingHours": "sept. - jun. 8:30 - 16:45",
+          "accessibility": "sin barreras"
+        },
+        "eibsee-lake": {
+          "title": "Lago Eibsee",
+          "description": "Lago glaciar al pie de la montaña, con una profundidad de hasta 35 m (115 pies), famoso por la claridad de sus aguas."
+        },
+        "partnach-gorge-partnachklamm": {
+          "title": "Desfiladero de Partnach (Partnachklamm)",
+          "description": "Cañón de piedra caliza con pasarelas y cascadas, a 1,5 km (0,9 mi) de Garmisch-Partenkirchen.",
+          "openingHours": "consultar en línea",
+          "accessibility": "Dependiendo del tiempo.",
+          "gallery": {
+            "images": {
+              "garmisch-partenkirchen-partnachklamm-01": {
+                "caption": "El Partnachklamm atraviesa un estrecho cañón."
+              }
+            }
+          }
+        },
+        "reintalangerhtte": {
+          "title": "Reintalangerhütte",
+          "description": "Refugio de montaña rústico a 11 km (6,8 mi) y ~1.300 m (4.265 pies) de ascenso desde Garmisch, primera parada para pernoctar en la ruta de Reintal."
+        },
+        "knorrhtte": {
+          "title": "Knorrhütte",
+          "description": "Refugio alpino histórico a 15 km (9,3 mi) de Garmisch, situado a 2.052 m (6.732 pies), popular en la aproximación final a Zugspitzplatt."
+        }
+      },
+      "tours": {
+        "reintal-long-route-to-zugspitze": {
+          "name": "Ruta larga de Reintal al Zugspitze",
+          "description": "Una ascensión clásica de un día (muy extenuante) desde Garmisch-Partenkirchen hasta la cima del Zugspitze a través del valle de Reintal: aproximadamente 22 km (13,7 mi) de ida con 2.200 m (7.218 pies) de desnivel positivo.",
+          "waypoints": {
+            "garmischpartenkirchen-station": {
+              "title": "Estación de Garmisch-Partenkirchen",
+              "info": "Inicio (06:00) en la estación de Garmisch-Partenkirchen: siga el sendero señalizado hacia el valle de Reintal."
+            },
+            "partnach-gorge": {
+              "title": "Desfiladero de Partnach",
+              "info": "07:00 – Desfiladero de Partnach (1,5 km/0,9 mi; +50 m/+164 pies): atraviese pasarelas por el espectacular cañón."
+            },
+            "reintalangerhtte": {
+              "title": "Reintalangerhütte",
+              "info": "10:30 – Reintalangerhütte (11 km/6,8 mi; +1.300 m/+4.265 pies): breve descanso y tentempié."
+            },
+            "knorrhtte": {
+              "title": "Knorrhütte",
+              "info": "13:30 – Pase Knorrhütte (15 km/9,3 mi; +1.950 m/+6.398 pies): último refugio antes del ataque a la cumbre."
+            },
+            "zugspitzplatt": {
+              "title": "Zugspitzplatt",
+              "info": "15:30 – Llegada a la meseta de Zugspitzplatt; paseo opcional en teleférico por el glaciar o continuar a pie."
+            },
+            "zugspitze": {
+              "title": "Zugspitze",
+              "info": "16:30 – Cima del Zugspitze (2.962 m/9.718 pies): disfrute del mirador y la cafetería."
+            },
+            "descent": {
+              "title": "Descenso",
+              "info": "17:30 – Descenso en teleférico de vuelta a Eibsee o Garmisch (muy recomendable; bajar todo el camino a pie añade varias horas)."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Zugspitze - Cuestionario",
+        "description": "Pon a prueba tus conocimientos sobre el famoso pico.",
+        "questions": {
+          "how-long-is-the-reintal-route-from-garmisch-to-zug": {
+            "question": "¿Qué longitud tiene la ruta de Reintal desde Garmisch hasta la cima del Zugspitze (solo ida)?",
+            "options": [
+              "15 km (9,3 mi)",
+              "22 km (13,7 mi)",
+              "30 km (18,6 mi)",
+              "10 km (6,2 mi)"
+            ],
+            "explanation": {
+              "text": "La ascensión clásica de Reintal es de unos 22 km de ida, serpenteando a través del desfiladero, los refugios y la meseta glaciar."
+            }
+          },
+          "what-is-the-total-elevation-gain-on-this-route": {
+            "question": "¿Cuál es el desnivel total en esta ruta?",
+            "options": [
+              "1.500 m (4.921 pies)",
+              "2.200 m (7.218 pies)",
+              "3.000 m (9.843 pies)",
+              "800 m (2.625 pies)"
+            ],
+            "explanation": {
+              "text": "Desde Garmisch (~720 m) hasta la cima del Zugspitze (2.962 m) hay un ascenso de aproximadamente 2.200 m."
+            }
+          },
+          "which-hut-lies-first-on-the-hike-after-partnach-go": {
+            "question": "¿Qué refugio se encuentra primero en la caminata después del desfiladero de Partnach?",
+            "options": [
+              "Knorrhütte",
+              "Münchner Haus",
+              "Sonnalpin",
+              "Reintalangerhütte"
+            ],
+            "explanation": {
+              "text": "El Reintalangerhütte se encuentra a unos 11 km y 1.300 m de ascenso desde el inicio del sendero: su primera parada para pasar la noche (o tomar un tentempié)."
+            }
+          },
+          "at-what-time-should-you-ideally-begin-to-complete-": {
+            "question": "¿A qué hora debería empezar idealmente para completar la ruta con luz diurna?",
+            "options": [
+              "01:00",
+              "03:00",
+              "06:00",
+              "10:00"
+            ],
+            "explanation": {
+              "text": "Un comienzo a las 6 de la mañana permite unas 10-12 horas para la caminata de 22 km/2.200 m, más los descansos, para terminar antes del anochecer."
+            }
+          },
+          "which-is-not-part-of-the-reintal-long-route": {
+            "question": "¿Cuál NO forma parte de la ruta larga de Reintal?",
+            "options": [
+              "Desfiladero de Partnach",
+              "Reintalangerhütte",
+              "Knorrhütte",
+              "Sendero junto al lago Eibsee"
+            ],
+            "explanation": {
+              "text": "Aunque se empieza/termina cerca del Eibsee, el sendero junto al lago no está en la ascensión directa de Reintal, sino que se desvía hacia la estación del valle del teleférico."
+            }
+          }
+        }
+      }
+    },
+    "pt": {
+      "name": "Zugspitze - O pico mais alto da Alemanha",
+      "region": "Baviera, Alemanha",
+      "description": "Abrangendo o canto sudeste da Baviera, ao longo da fronteira germano-austríaca, os Alpes Bávaros elevam-se em cumes acidentados de calcário e dolomita, pontilhados por lagos glaciais de águas cristalinas e prados alpinos repletos de flores. Da movimentada cidade de esqui de Garmisch-Partenkirchen ao cume coberto de neve do Zugspitze, esta região combina aventura ao ar livre, cultura montanhosa secular e conservação premiada.",
+      "heroImage": {
+        "caption": "Uma vista do Zugspitze a partir da Áustria"
+      },
+      "stats": {
+        "highest-peak": {
+          "label": "Pico mais alto",
+          "description": "Zugspitze a 2.962 m (9.718 pés)"
+        },
+        "area-coverage": {
+          "label": "Área de cobertura",
+          "description": "~8.000 km² (3.089 mi²) de montanhas, vales e sopés."
+        },
+        "glacial-lakes": {
+          "label": "Lagos glaciais",
+          "description": "> 400 lagos e lagoas formados por glaciares da Idade do Gelo."
+        },
+        "ski-resorts": {
+          "label": "Estâncias de esqui",
+          "description": "Mais de 20 grandes estâncias, incluindo Garmisch-Partenkirchen e Oberstdorf."
+        },
+        "recognized-as-biosphere-reserve": {
+          "label": "reconhecida como Reserva da Biosfera",
+          "description": "Berchtesgadener Land (est. 1990) integra a conservação com o turismo sustentável."
+        }
+      },
+      "interestingFacts": {
+        "trinational-summit-below-the-zugspitze-peak-meets-": {
+          "text": "Cume trinacional: abaixo do pico do Zugspitze, encontram-se Alemanha, Áustria (Tirol) e Itália (Tirol do Sul) num único ponto de fronteira.",
+          "image": {
+            "caption": "O cume do Zugspitze - um lugar favorito dos turistas."
+          }
+        },
+        "icelit-gorge-in-winter-the-partnach-gorges-icicles": {
+          "text": "Desfiladeiro iluminado por gelo: no inverno, os pingentes de gelo e as quedas de água congeladas do Desfiladeiro de Partnach são iluminados para espetaculares caminhadas noturnas."
+        },
+        "submerged-forest-eibsee-reveals-tree-trunks-preser": {
+          "text": "Floresta submersa: o Eibsee revela troncos de árvores preservados sob as suas águas alimentadas por glaciares, com 35 m (115 pés) de profundidade."
+        },
+        "salt-heritage-berchtesgadens-white-gold-mines-once": {
+          "text": "Herança do sal: as minas de \"ouro branco\" de Berchtesgaden sustentaram outrora o poder ducal da Baviera e ainda oferecem visitas guiadas à montanha."
+        }
+      },
+      "historicalInfo": {
+        "text": "Os Alpes Bávaros foram erguidos há cerca de 65 milhões de anos durante a orogenia alpina. Sucessivas Eras Glaciais esculpiram vales profundos em forma de U, lagos de circo (lagoas) e arestas irregulares. Caçadores da Idade do Bronze percorriam as suas florestas, mas o povoamento permanente e o pastoreio alpino floresceram na Idade Média. A extração de sal em Berchtesgaden começou no século XII, financiando ducados locais; no século XIX, pintores românticos e alpinistas pioneiros como Ludwig Purtscheller chamaram a atenção para picos como o Zugspitze. Hoje, grandes áreas estão protegidas como Reserva da Biosfera da UNESCO de Berchtesgadener Land (designada em 1990), equilibrando a conservação da natureza com a agricultura alpina tradicional e o turismo.",
+        "images": {
+          "an-early-expedition-to-the-top-of-the-zugspitze-18": {
+            "caption": "Uma das primeiras expedições ao topo do Zugspitze (1896)"
+          }
+        }
+      },
+      "contact": {
+        "websiteLabel": "Website",
+        "address": "Olympiastraße 31, 82467 Garmisch-Partenkirchen"
+      },
+      "pois": {
+        "zugspitze-summit": {
+          "title": "Cume do Zugspitze",
+          "description": "O ponto mais alto da Alemanha, acessível por teleférico ou através de uma caminhada de vários dias.",
+          "openingHours": "set. - jun. 8:30 - 16:45",
+          "accessibility": "sem barreiras"
+        },
+        "eibsee-lake": {
+          "title": "Lago Eibsee",
+          "description": "Lago glacial no sopé da montanha, com profundidade de até 35 m (115 pés), famoso pela clareza da água."
+        },
+        "partnach-gorge-partnachklamm": {
+          "title": "Desfiladeiro de Partnach (Partnachklamm)",
+          "description": "Cânion de calcário com passadiços e cascatas, a 1,5 km (0,9 mi) de Garmisch-Partenkirchen.",
+          "openingHours": "verificar online",
+          "accessibility": "Dependendo do tempo.",
+          "gallery": {
+            "images": {
+              "garmisch-partenkirchen-partnachklamm-01": {
+                "caption": "O Partnachklamm atravessa um cânion estreito."
+              }
+            }
+          }
+        },
+        "reintalangerhtte": {
+          "title": "Reintalangerhütte",
+          "description": "Cabana de montanha rústica a 11 km (6,8 mi) e ~1.300 m (4.265 pés) de subida a partir de Garmisch, primeira paragem para pernoitar na rota de Reintal."
+        },
+        "knorrhtte": {
+          "title": "Knorrhütte",
+          "description": "Refúgio alpino histórico a 15 km (9,3 mi) de Garmisch, situado a 2.052 m (6.732 pés), popular na aproximação final ao Zugspitzplatt."
+        }
+      },
+      "tours": {
+        "reintal-long-route-to-zugspitze": {
+          "name": "Rota Longa de Reintal para o Zugspitze",
+          "description": "Uma subida clássica de um dia (muito extenuante) de Garmisch-Partenkirchen ao cume do Zugspitze pelo vale de Reintal — aproximadamente 22 km (13,7 mi) de ida com 2.200 m (7.218 pés) de ganho de elevação.",
+          "waypoints": {
+            "garmischpartenkirchen-station": {
+              "title": "Estação de Garmisch-Partenkirchen",
+              "info": "Início (06:00) na estação de Garmisch-Partenkirchen: siga o trilho sinalizado para o vale de Reintal."
+            },
+            "partnach-gorge": {
+              "title": "Desfiladeiro de Partnach",
+              "info": "07:00 – Desfiladeiro de Partnach (1,5 km/0,9 mi; +50 m/+164 pés): atravesse passadiços pelo desfiladeiro dramático."
+            },
+            "reintalangerhtte": {
+              "title": "Reintalangerhütte",
+              "info": "10:30 – Reintalangerhütte (11 km/6,8 mi; +1.300 m/+4.265 pés): descanso rápido e lanche."
+            },
+            "knorrhtte": {
+              "title": "Knorrhütte",
+              "info": "13:30 – Passe pela Knorrhütte (15 km/9,3 mi; +1.950 m/+6.398 pés): último refúgio antes do ataque ao cume."
+            },
+            "zugspitzplatt": {
+              "title": "Zugspitzplatt",
+              "info": "15:30 – Chegada ao planalto de Zugspitzplatt; passeio opcional no teleférico do glaciar ou continue a pé."
+            },
+            "zugspitze": {
+              "title": "Zugspitze",
+              "info": "16:30 – Cume do Zugspitze (2.962 m/9.718 pés): desfrute da plataforma de observação и do café."
+            },
+            "descent": {
+              "title": "Descida",
+              "info": "17:30 – Desça de teleférico de volta para Eibsee ou Garmisch (altamente recomendado; descer todo o caminho a pé acrescenta várias horas)."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Zugspitze - Questionário",
+        "description": "Teste os seus conhecimentos sobre o famoso pico.",
+        "questions": {
+          "how-long-is-the-reintal-route-from-garmisch-to-zug": {
+            "question": "Qual é o comprimento da rota Reintal de Garmisch até o cume do Zugspitze (só ida)?",
+            "options": [
+              "15 km (9,3 mi)",
+              "22 km (13,7 mi)",
+              "30 km (18,6 mi)",
+              "10 km (6,2 mi)"
+            ],
+            "explanation": {
+              "text": "A subida clássica de Reintal tem cerca de 22 km de ida, serpenteando pelo desfiladeiro, cabanas e planalto glaciar."
+            }
+          },
+          "what-is-the-total-elevation-gain-on-this-route": {
+            "question": "Qual é o ganho total de elevação nesta rota?",
+            "options": [
+              "1.500 m (4.921 pés)",
+              "2.200 m (7.218 pés)",
+              "3.000 m (9.843 pés)",
+              "800 m (2.625 pés)"
+            ],
+            "explanation": {
+              "text": "De Garmisch (~720 m) ao cume do Zugspitze (2.962 m) é uma subida de aproximadamente 2.200 m."
+            }
+          },
+          "which-hut-lies-first-on-the-hike-after-partnach-go": {
+            "question": "Qual cabana fica primeiro na caminhada depois do Desfiladeiro de Partnach?",
+            "options": [
+              "Knorrhütte",
+              "Münchner Haus",
+              "Sonnalpin",
+              "Reintalangerhütte"
+            ],
+            "explanation": {
+              "text": "A Reintalangerhütte fica a cerca de 11 km e 1.300 m de subida do início do trilho — a sua paragem inicial para pernoitar (ou lanchar)."
+            }
+          },
+          "at-what-time-should-you-ideally-begin-to-complete-": {
+            "question": "A que horas deve idealmente começar para completar a rota à luz do dia?",
+            "options": [
+              "01:00",
+              "03:00",
+              "06:00",
+              "10:00"
+            ],
+            "explanation": {
+              "text": "Um início às 6 da manhã permite cerca de 10 a 12 horas para a caminhada de 22 km/2.200 m, mais pausas, para terminar antes do anoitecer."
+            }
+          },
+          "which-is-not-part-of-the-reintal-long-route": {
+            "question": "O que NÃO faz parte da rota longa de Reintal?",
+            "options": [
+              "Desfiladeiro de Partnach",
+              "Reintalangerhütte",
+              "Knorrhütte",
+              "Trilho à beira do lago Eibsee"
+            ],
+            "explanation": {
+              "text": "Embora comece/termine perto do Eibsee, o trilho à beira do lago não está na subida direta de Reintal — fica fora do caminho, em direção à estação do vale do teleférico."
+            }
+          }
+        }
+      }
+    },
+    "ja": {
+      "name": "ツークシュピッツェ - ドイツ最高峰",
+      "region": "バイエルン州、ドイツ",
+      "description": "ドイツとオーストリアの国境に沿ってバイエルン州の南東の角に広がるバイエルンアルプスは、ごつごつした石灰岩やドロマイトの尾根がそびえ立ち、透き通った氷河湖や花が咲き乱れる高山植物の草原が点在しています。活気あるスキーの町ガルミッシュ・パルテンキルヘンから雪を頂いたツークシュピッツェの山頂まで、この地域はアウトドアアドベンチャー、何世紀にもわたる山の文化、そして受賞歴のある自然保護が融合しています。",
+      "heroImage": {
+        "caption": "オーストリアから見たツークシュピッツェの眺め"
+      },
+      "stats": {
+        "highest-peak": {
+          "label": "最高峰",
+          "description": "ツークシュピッツェ 2,962 m (9,718フィート)"
+        },
+        "area-coverage": {
+          "label": "面積",
+          "description": "山、谷、丘陵地帯を含む約8,000 km² (3,089 mi²)。"
+        },
+        "glacial-lakes": {
+          "label": "氷河湖",
+          "description": "> 氷河期に形成された400以上の小湖沼。"
+        },
+        "ski-resorts": {
+          "label": "スキーリゾート",
+          "description": "ガルミッシュ・パルテンキルヘンやオーベルストドルフを含む20以上の主要リゾート。"
+        },
+        "recognized-as-biosphere-reserve": {
+          "label": "生物圏保存地域として認定",
+          "description": "ベルヒテスガーデン国立公園（1990年設立）は、保護と持続可能な観光を統合しています。"
+        }
+      },
+      "interestingFacts": {
+        "trinational-summit-below-the-zugspitze-peak-meets-": {
+          "text": "三国国境の山頂：ツークシュピッツェの山頂の下には、ドイツ、オーストリア（チロル州）、イタリア（南チロル州）が一つの国境点で接しています。",
+          "image": {
+            "caption": "ツークシュピッツェの山頂 - 観光客に人気の場所。"
+          }
+        },
+        "icelit-gorge-in-winter-the-partnach-gorges-icicles": {
+          "text": "氷に照らされた峡谷：冬には、パルトナッハ渓谷のつららや凍った滝がライトアップされ、壮観な夜の散策が楽しめます。"
+        },
+        "submerged-forest-eibsee-reveals-tree-trunks-preser": {
+          "text": "水没した森：アイプ湖の深さ35m（115フィート）の氷河水の下には、保存された木の幹が現れます。"
+        },
+        "salt-heritage-berchtesgadens-white-gold-mines-once": {
+          "text": "塩の遺産：ベルヒテスガーデンの「白い金」の鉱山は、かつてバイエルン公国の権力を支え、現在もガイド付きの山岳ツアーを提供しています。"
+        }
+      },
+      "historicalInfo": {
+        "text": "バイエルンアルプスは、約6500万年前のアルプス造山運動で隆起しました。度重なる氷河期によって、深いU字谷、圏谷湖（カール）、そしてギザギザの尾根が刻まれました。青銅器時代の狩人たちがその森を歩き回っていましたが、中世には定住と高山牧畜が盛んになりました。ベルヒテスガーデンでの塩の採掘は12世紀に始まり、地元の公国に資金を提供しました。19世紀になると、ロマン派の画家やルートヴィヒ・プルチェラーのような初期の登山家がツークシュピッツェなどの山々に注目を集めました。今日、広大な地域がユネスコ生物圏保存地域ベルヒテスガーデン国立公園（1990年指定）として保護されており、自然保護と伝統的な高山農業や観光のバランスが図られています。",
+        "images": {
+          "an-early-expedition-to-the-top-of-the-zugspitze-18": {
+            "caption": "ツークシュピッツェ山頂への初期の遠征（1896年）"
+          }
+        }
+      },
+      "contact": {
+        "websiteLabel": "ウェブサイト",
+        "address": "Olympiastraße 31, 82467 Garmisch-Partenkirchen"
+      },
+      "pois": {
+        "zugspitze-summit": {
+          "title": "ツークシュピッツェ山頂",
+          "description": "ドイツ最高峰。ケーブルカーまたは数日間のハイキングでアクセス可能。",
+          "openingHours": "9月～6月 8:30～16:45",
+          "accessibility": "バリアフリー"
+        },
+        "eibsee-lake": {
+          "title": "アイプ湖",
+          "description": "山の麓にある氷河湖。水深は最大35m（115フィート）で、水の透明度で有名。"
+        },
+        "partnach-gorge-partnachklamm": {
+          "title": "パルトナッハ渓谷（Partnachklamm）",
+          "description": "ガルミッシュ・パルテンキルヘンから1.5km（0.9mi）の場所にある、遊歩道と滝がある石灰岩の峡谷。",
+          "openingHours": "オンラインで確認",
+          "accessibility": "天候によります。",
+          "gallery": {
+            "images": {
+              "garmisch-partenkirchen-partnachklamm-01": {
+                "caption": "パルトナッハ渓谷は狭い峡谷を通っています。"
+              }
+            }
+          }
+        },
+        "reintalangerhtte": {
+          "title": "ラインタールアンガーヒュッテ",
+          "description": "ガルミッシュから11km（6.8mi）、標高差約1,300m（4,265フィート）の素朴な山小屋。ラインタールルートでの最初の宿泊地。"
+        },
+        "knorrhtte": {
+          "title": "クノールヒュッテ",
+          "description": "ガルミッシュから15km（9.3mi）、標高2,052m（6,732フィート）に建つ歴史ある山小屋。ツークシュピッツプラットへの最終アプローチで人気。"
+        }
+      },
+      "tours": {
+        "reintal-long-route-to-zugspitze": {
+          "name": "ラインタール・ツークシュピッツェ長距離ルート",
+          "description": "ガルミッシュ・パルテンキルヘンからラインタール渓谷を経由してツークシュピッツェ山頂を目指す、クラシックな1日（非常に過酷な）登山ルート。片道約22km（13.7mi）、標高差2,200m（7,218フィート）。",
+          "waypoints": {
+            "garmischpartenkirchen-station": {
+              "title": "ガルミッシュ・パルテンキルヘン駅",
+              "info": "ガルミッシュ・パルテンキルヘン駅をスタート（午前6:00）：標識に従ってラインタール渓谷へ。"
+            },
+            "partnach-gorge": {
+              "title": "パルトナッハ渓谷",
+              "info": "午前7:00 – パルトナッハ渓谷（1.5km/0.9mi; +50m/+164ft）：壮大な峡谷の遊歩道を横断。"
+            },
+            "reintalangerhtte": {
+              "title": "ラインタールアンガーヒュッテ",
+              "info": "午前10:30 – ラインタールアンガーヒュッテ（11km/6.8mi; +1,300m/+4,265ft）：短い休憩と軽食。"
+            },
+            "knorrhtte": {
+              "title": "クノールヒュッテ",
+              "info": "午後1:30 – クノールヒュッテ通過（15km/9.3mi; +1,950m/+6,398ft）：山頂アタック前の最後の山小屋。"
+            },
+            "zugspitzplatt": {
+              "title": "ツークシュピッツプラット",
+              "info": "午後3:30 – ツークシュピッツプラット台地に到着。オプションで氷河ケーブルカーに乗るか、徒歩で続行。"
+            },
+            "zugspitze": {
+              "title": "ツークシュピッツェ",
+              "info": "午後4:30 – ツークシュピッツェ山頂（2,962m/9,718ft）：展望台とカフェを楽しむ。"
+            },
+            "descent": {
+              "title": "下山",
+              "info": "午後5:30 – ケーブルカーでアイプ湖またはガルミッシュへ下山（強く推奨。全行程を歩いて下ると数時間追加されます）。"
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "ツークシュピッツェ - クイズ",
+        "description": "有名な山頂についての知識を試してみましょう。",
+        "questions": {
+          "how-long-is-the-reintal-route-from-garmisch-to-zug": {
+            "question": "ガルミッシュからツークシュピッツェ山頂までのラインタールルートの距離（片道）はどのくらいですか？",
+            "options": [
+              "15 km (9.3 mi)",
+              "22 km (13.7 mi)",
+              "30 km (18.6 mi)",
+              "10 km (6.2 mi)"
+            ],
+            "explanation": {
+              "text": "クラシックなラインタール登山ルートは片道約22kmで、峡谷、山小屋、氷河台地を蛇行します。"
+            }
+          },
+          "what-is-the-total-elevation-gain-on-this-route": {
+            "question": "このルートの総標高差はどのくらいですか？",
+            "options": [
+              "1,500 m (4,921 ft)",
+              "2,200 m (7,218 ft)",
+              "3,000 m (9,843 ft)",
+              "800 m (2,625 ft)"
+            ],
+            "explanation": {
+              "text": "ガルミッシュ（約720m）からツークシュピッツェ山頂（2,962m）までの標高差は約2,200mです。"
+            }
+          },
+          "which-hut-lies-first-on-the-hike-after-partnach-go": {
+            "question": "パルトナッハ渓谷を過ぎて、ハイキングで最初に現れる山小屋はどれですか？",
+            "options": [
+              "クノールヒュッテ",
+              "ミュンヘナー・ハウス",
+              "ゾンアルピン",
+              "ラインタールアンガーヒュッテ"
+            ],
+            "explanation": {
+              "text": "ラインタールアンガーヒュッテは、登山口から約11km、標高差1,300mの場所にあり、最初の宿泊（または軽食）地点です。"
+            }
+          },
+          "at-what-time-should-you-ideally-begin-to-complete-": {
+            "question": "日中にルートを完歩するためには、理想的には何時に出発すべきですか？",
+            "options": [
+              "午前1時",
+              "午前3時",
+              "午前6時",
+              "午前10時"
+            ],
+            "explanation": {
+              "text": "午前6時に出発すれば、22km/2,200mのハイキングに約10～12時間（休憩含む）を確保でき、日没前に終えることができます。"
+            }
+          },
+          "which-is-not-part-of-the-reintal-long-route": {
+            "question": "ラインタール長距離ルートに含まれないものはどれですか？",
+            "options": [
+              "パルトナッハ渓谷",
+              "ラインタールアンガーヒュッテ",
+              "クノールヒュッテ",
+              "アイプ湖畔のトレイル"
+            ],
+            "explanation": {
+              "text": "アイプ湖の近くで開始・終了しますが、湖畔のトレイルは直接のラインタール登山ルート上にはなく、ケーブルカーの谷駅の方に外れています。"
+            }
+          }
+        }
+      }
+    },
+    "fr": {
+      "name": "Zugspitze - Le plus haut sommet d'Allemagne",
+      "region": "Bavière, Allemagne",
+      "description": "S'étendant dans le coin sud-est de la Bavière, le long de la frontière germano-autrichienne, les Alpes bavaroises s'élèvent en crêtes escarpées de calcaire et de dolomie, parsemées de lacs glaciaires aux eaux cristallines et de prairies alpines fleuries. De la ville de ski animée de Garmisch-Partenkirchen au sommet enneigé de la Zugspitze, cette région mêle aventure en plein air, culture montagnarde séculaire et conservation primée.",
+      "heroImage": {
+        "caption": "Vue sur la Zugspitze depuis l'Autriche"
+      },
+      "stats": {
+        "highest-peak": {
+          "label": "Plus haut sommet",
+          "description": "Zugspitze à 2 962 m (9 718 pi)"
+        },
+        "area-coverage": {
+          "label": "Superficie",
+          "description": "~8 000 km² (3 089 mi²) de montagnes, de vallées et de contreforts."
+        },
+        "glacial-lakes": {
+          "label": "Lacs glaciaires",
+          "description": "> 400 lacs et étangs formés par les glaciers de l'ère glaciaire."
+        },
+        "ski-resorts": {
+          "label": "Stations de ski",
+          "description": "Plus de 20 grandes stations, dont Garmisch-Partenkirchen et Oberstdorf."
+        },
+        "recognized-as-biosphere-reserve": {
+          "label": "reconnue comme réserve de biosphère",
+          "description": "Le Pays de Berchtesgaden (créé en 1990) intègre la conservation et le tourisme durable."
+        }
+      },
+      "interestingFacts": {
+        "trinational-summit-below-the-zugspitze-peak-meets-": {
+          "text": "Sommet trinational : sous le pic de la Zugspitze se rejoignent l'Allemagne, l'Autriche (Tyrol) et l'Italie (Tyrol du Sud) en un seul point frontalier.",
+          "image": {
+            "caption": "Le sommet de la Zugspitze - un lieu de prédilection pour les touristes."
+          }
+        },
+        "icelit-gorge-in-winter-the-partnach-gorges-icicles": {
+          "text": "Gorge illuminée de glace : en hiver, les stalactites et les chutes gelées des gorges de la Partnach sont illuminées pour des promenades nocturnes spectaculaires."
+        },
+        "submerged-forest-eibsee-reveals-tree-trunks-preser": {
+          "text": "Forêt submergée : l'Eibsee révèle des troncs d'arbres conservés sous ses eaux glaciaires profondes de 35 m (115 pi)."
+        },
+        "salt-heritage-berchtesgadens-white-gold-mines-once": {
+          "text": "Patrimoine du sel : les mines d'« or blanc » de Berchtesgaden ont autrefois soutenu le pouvoir ducal bavarois et proposent encore aujourd'hui des visites guidées de la montagne."
+        }
+      },
+      "historicalInfo": {
+        "text": "Les Alpes bavaroises ont été projetées vers le ciel il y a environ 65 millions d'années lors de l'orogenèse alpine. Les ères glaciaires successives ont sculpté de profondes vallées en U, des lacs de cirque (tarns) et des arêtes déchiquetées. Les chasseurs de l'âge du bronze parcouraient ses forêts, mais l'établissement permanent et le pastoralisme alpin ont prospéré au Moyen Âge. L'exploitation du sel à Berchtesgaden a commencé au XIIe siècle, finançant les duchés locaux ; au XIXe siècle, des peintres romantiques et des premiers alpinistes comme Ludwig Purtscheller ont attiré l'attention sur des sommets tels que la Zugspitze. Aujourd'hui, de vastes étendues sont protégées en tant que réserve de biosphère de l'UNESCO du Pays de Berchtesgaden (désignée en 1990), équilibrant la conservation de la nature avec l'agriculture alpine traditionnelle et le tourisme.",
+        "images": {
+          "an-early-expedition-to-the-top-of-the-zugspitze-18": {
+            "caption": "Une des premières expéditions au sommet de la Zugspitze (1896)"
+          }
+        }
+      },
+      "contact": {
+        "websiteLabel": "Site web",
+        "address": "Olympiastraße 31, 82467 Garmisch-Partenkirchen"
+      },
+      "pois": {
+        "zugspitze-summit": {
+          "title": "Sommet de la Zugspitze",
+          "description": "Le point culminant de l'Allemagne, accessible par téléphérique ou par une randonnée de plusieurs jours.",
+          "openingHours": "sept. - juin 8h30 - 16h45",
+          "accessibility": "accessible aux personnes à mobilité réduite"
+        },
+        "eibsee-lake": {
+          "title": "Lac Eibsee",
+          "description": "Lac glaciaire au pied de la montagne, d'une profondeur allant jusqu'à 35 m (115 pi), réputé pour la clarté de son eau."
+        },
+        "partnach-gorge-partnachklamm": {
+          "title": "Gorges de la Partnach (Partnachklamm)",
+          "description": "Canyon de calcaire avec passerelles et cascades, à 1,5 km (0,9 mi) de Garmisch-Partenkirchen.",
+          "openingHours": "vérifier en ligne",
+          "accessibility": "Selon la météo.",
+          "gallery": {
+            "images": {
+              "garmisch-partenkirchen-partnachklamm-01": {
+                "caption": "La Partnachklamm traverse un canyon étroit."
+              }
+            }
+          }
+        },
+        "reintalangerhtte": {
+          "title": "Reintalangerhütte",
+          "description": "Refuge de montagne rustique (« maison ») à 11 km (6,8 mi) et à ~1 300 m (4 265 pi) d'ascension de Garmisch, premier arrêt pour la nuit sur la route de Reintal."
+        },
+        "knorrhtte": {
+          "title": "Knorrhütte",
+          "description": "Refuge alpin historique à 15 km (9,3 mi) de Garmisch, perché à 2 052 m (6 732 pi), populaire lors de l'approche finale de la Zugspitzplatt."
+        }
+      },
+      "tours": {
+        "reintal-long-route-to-zugspitze": {
+          "name": "Longue route de Reintal vers la Zugspitze",
+          "description": "Une ascension classique d'une journée (très ardue) de Garmisch-Partenkirchen au sommet de la Zugspitze via la vallée de Reintal — environ 22 km (13,7 mi) aller simple avec 2 200 m (7 218 pi) de dénivelé positif.",
+          "waypoints": {
+            "garmischpartenkirchen-station": {
+              "title": "Gare de Garmisch-Partenkirchen",
+              "info": "Départ (06h00) à la gare de Garmisch-Partenkirchen : suivre le sentier balisé dans la vallée de Reintal."
+            },
+            "partnach-gorge": {
+              "title": "Gorges de la Partnach",
+              "info": "07h00 – Gorges de la Partnach (1,5 km/0,9 mi ; +50 m/+164 pi) : traversez les passerelles à travers le canyon spectaculaire."
+            },
+            "reintalangerhtte": {
+              "title": "Reintalangerhütte",
+              "info": "10h30 – Reintalangerhütte (11 km/6,8 mi ; +1 300 m/+4 265 pi) : repos rapide et collation."
+            },
+            "knorrhtte": {
+              "title": "Knorrhütte",
+              "info": "13h30 – Passez la Knorrhütte (15 km/9,3 mi ; +1 950 m/+6 398 pi) : dernier refuge avant la poussée vers le sommet."
+            },
+            "zugspitzplatt": {
+              "title": "Zugspitzplatt",
+              "info": "15h30 – Arrivée au plateau de la Zugspitzplatt ; trajet facultatif en téléphérique du glacier ou continuer à pied."
+            },
+            "zugspitze": {
+              "title": "Zugspitze",
+              "info": "16h30 – Sommet de la Zugspitze (2 962 m/9 718 pi) : profitez de la plateforme d'observation et du café."
+            },
+            "descent": {
+              "title": "Descente",
+              "info": "17h30 – Descente en téléphérique jusqu'à Eibsee ou Garmisch (fortement recommandé ; descendre tout le chemin à pied ajoute plusieurs heures)."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Zugspitze - Quiz",
+        "description": "Testez vos connaissances sur le célèbre sommet.",
+        "questions": {
+          "how-long-is-the-reintal-route-from-garmisch-to-zug": {
+            "question": "Quelle est la longueur de l'itinéraire de Reintal de Garmisch au sommet de la Zugspitze (aller simple) ?",
+            "options": [
+              "15 km (9,3 mi)",
+              "22 km (13,7 mi)",
+              "30 km (18,6 mi)",
+              "10 km (6,2 mi)"
+            ],
+            "explanation": {
+              "text": "L'ascension classique de Reintal fait environ 22 km aller simple, serpentant à travers la gorge, les refuges et le plateau glaciaire."
+            }
+          },
+          "what-is-the-total-elevation-gain-on-this-route": {
+            "question": "Quel est le dénivelé total sur cet itinéraire ?",
+            "options": [
+              "1 500 m (4 921 pi)",
+              "2 200 m (7 218 pi)",
+              "3 000 m (9 843 pi)",
+              "800 m (2 625 pi)"
+            ],
+            "explanation": {
+              "text": "De Garmisch (~720 m) au sommet de la Zugspitze (2 962 m), l'ascension est d'environ 2 200 m."
+            }
+          },
+          "which-hut-lies-first-on-the-hike-after-partnach-go": {
+            "question": "Quel refuge se trouve en premier sur la randonnée après les gorges de la Partnach ?",
+            "options": [
+              "Knorrhütte",
+              "Münchner Haus",
+              "Sonnalpin",
+              "Reintalangerhütte"
+            ],
+            "explanation": {
+              "text": "La Reintalangerhütte se trouve à environ 11 km et 1 300 m d'ascension du début du sentier — votre premier arrêt pour la nuit (ou une collation)."
+            }
+          },
+          "at-what-time-should-you-ideally-begin-to-complete-": {
+            "question": "À quelle heure devriez-vous idéalement commencer pour terminer l'itinéraire de jour ?",
+            "options": [
+              "01h00",
+              "03h00",
+              "06h00",
+              "10h00"
+            ],
+            "explanation": {
+              "text": "Un départ à 6h du matin permet environ 10 à 12 heures pour la randonnée de 22 km/2 200 m, plus les pauses, pour finir avant la tombée de la nuit."
+            }
+          },
+          "which-is-not-part-of-the-reintal-long-route": {
+            "question": "Qu'est-ce qui ne fait PAS partie de la longue route de Reintal ?",
+            "options": [
+              "Gorges de la Partnach",
+              "Reintalangerhütte",
+              "Knorrhütte",
+              "Sentier au bord du lac Eibsee"
+            ],
+            "explanation": {
+              "text": "Bien que vous commenciez/terminiez près de l'Eibsee, le sentier au bord du lac n'est pas sur l'ascension directe de Reintal — il se trouve à l'écart, vers la station inférieure du téléphérique."
+            }
+          }
+        }
+      }
+    }
+  }
+}

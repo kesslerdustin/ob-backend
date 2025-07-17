@@ -1,0 +1,1663 @@
+{
+  "likes": [],
+  "id": "pz-eifel-m51wz0",
+  "author": "Wildscope",
+  "priority": 1,
+  "official": true,
+  "active": true,
+  "searchRadius": 50,
+  "center": [
+    50.195074,
+    6.841391
+  ],
+  "areaPolygon": [],
+  "customStyle": {
+    "color": "#30bb32",
+    "icon": "tree-outline"
+  },
+  "heroImage": {
+    "storageRef": "partner-zones/pz-eifel-m51wz0/hero/vulkaneifel-felsmassiv.jpg",
+    "priority": "high",
+    "imageSource": "Wikimedia Commons"
+  },
+  "contact": {
+    "website": "https://www.eifel.info/",
+    "phone": "+49 6551 96560",
+    "email": "info@eifel.info",
+    "emergencyPhone": ""
+  },
+  "historicalInfo": {
+    "icon": "history",
+    "images": {}
+  },
+  "quiz": {
+    "settings": {
+      "timePerQuestion": 30,
+      "passingScore": 70,
+      "randomizeQuestions": true,
+      "showExplanations": true
+    },
+    "rewards": {
+      "bronzeScore": 60,
+      "silverScore": 80,
+      "goldScore": 90,
+      "completionAchievement": ""
+    },
+    "questions": {
+      "when-was-eifel-national-park-officially-establishe": {
+        "type": "multiple_choice",
+        "options": [
+          "1960",
+          "1985",
+          "2004",
+          "2010"
+        ],
+        "correctOption": 2
+      },
+      "approximately-how-large-is-the-park": {
+        "type": "multiple_choice",
+        "options": [
+          "5,000 ha",
+          "10,000 ha",
+          "15,000 ha",
+          "20,000 ha"
+        ],
+        "correctOption": 1
+      },
+      "which-species-is-not-commonly-associated-with-the-": {
+        "type": "multiple_choice",
+        "options": [
+          "European wildcat",
+          "Black stork",
+          "Middle spotted woodpecker",
+          "Brown bear"
+        ],
+        "correctOption": 3
+      },
+      "what-percentage-of-the-park-is-intended-to-develop": {
+        "type": "multiple_choice",
+        "options": [
+          "50%",
+          "75%",
+          "90%",
+          "100%"
+        ],
+        "correctOption": 1
+      },
+      "the-wildnis-trail-spans-roughly-how-many-kilometre": {
+        "type": "multiple_choice",
+        "options": [
+          "25 km",
+          "55 km",
+          "85 km",
+          "120 km"
+        ]
+      }
+    }
+  },
+  "stats": {
+    "hectares": {
+      "icon": "expand",
+      "value": "10700",
+      "unit": "",
+      "secondaryValue": "",
+      "secondaryUnit": ""
+    },
+    "established": {
+      "icon": "calendar",
+      "value": "2004",
+      "unit": "",
+      "secondaryValue": "",
+      "secondaryUnit": ""
+    },
+    "species": {
+      "icon": "paw",
+      "value": "7100",
+      "unit": "",
+      "secondaryValue": "",
+      "secondaryUnit": ""
+    },
+    "threatened-species": {
+      "icon": "warning",
+      "value": "1800",
+      "unit": "",
+      "secondaryValue": "",
+      "secondaryUnit": ""
+    },
+    "trail-network": {
+      "icon": "hiking",
+      "value": "240",
+      "unit": "km",
+      "secondaryValue": "170",
+      "secondaryUnit": "miles"
+    }
+  },
+  "interestingFacts": {
+    "first-fourteenth-though-germanys-14th-national-par": {
+      "icon": "trophy-outline",
+      "image": {
+        "storageRef": "",
+        "imageSource": ""
+      }
+    },
+    "military-to-wilderness-the-dreiborn-plateau-once-s": {
+      "icon": "shield-outline",
+      "image": {
+        "storageRef": "",
+        "imageSource": ""
+      }
+    },
+    "rare-residents-it-shelters-elusive-species-like-th": {
+      "icon": "paw",
+      "image": {
+        "storageRef": "partner-zones/pz-eifel-m51wz0/facts/luchs-portrait.jpg",
+        "imageSource": "Wikimedia Commons"
+      }
+    },
+    "crossborder-context-as-part-of-the-high-fens-eifel": {
+      "icon": "map",
+      "image": {
+        "storageRef": "",
+        "imageSource": ""
+      }
+    }
+  },
+  "news": {},
+  "pois": {
+    "kermeter-ridge": {
+      "type": "trailhead",
+      "coords": [
+        50.6079,
+        6.42928
+      ],
+      "amenities": [],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-eifel-m51wz0/pois/kermeter-ridge/",
+        "images": {
+          "images-7": {
+            "filename": "images-7.jpeg",
+            "type": "secondary",
+            "imageSource": ""
+          }
+        }
+      }
+    },
+    "vogelsang-ip-documentation-centre": {
+      "type": "historic_site",
+      "coords": [
+        50.585752,
+        6.448006
+      ],
+      "amenities": [
+        "accessibility",
+        "benches",
+        "educational_programs",
+        "guided_tours",
+        "museum"
+      ],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-eifel-m51wz0/pois/vogelsang-ip-documentation-centre/",
+        "images": {
+          "2006-04-05-ordensburg-vogelsang-kameradschaftsh-us": {
+            "filename": "2006-04-05-ordensburg-vogelsang-kameradschaftsh-us.jpeg",
+            "type": "secondary",
+            "imageSource": ""
+          }
+        }
+      }
+    },
+    "red-deer-observation-gallery": {
+      "type": "viewpoint",
+      "coords": [
+        50.548066,
+        6.405632
+      ],
+      "amenities": [
+        "benches"
+      ],
+      "gallery": {
+        "storagePrefix": "",
+        "images": {}
+      }
+    },
+    "wildnis-wilderness-trail": {
+      "type": "trailhead",
+      "coords": [
+        50.6913,
+        6.454561
+      ],
+      "amenities": [],
+      "gallery": {
+        "storagePrefix": "",
+        "images": {}
+      }
+    },
+    "rur-and-urft-reservoirs": {
+      "type": "viewpoint",
+      "coords": [
+        50.63711,
+        6.441791
+      ],
+      "amenities": [
+        "parking",
+        "pet_friendly",
+        "picnic_tables"
+      ],
+      "gallery": {
+        "storagePrefix": "",
+        "images": {}
+      }
+    }
+  },
+  "tours": {
+    "from-fortresses-to-forests": {
+      "duration": "6-8 hours",
+      "difficulty": "Moderate",
+      "distance": "10 miles",
+      "waypoints": {
+        "begin-at-vogelsang-ip": {
+          "coords": [
+            50.585752,
+            6.448006
+          ],
+          "estimatedTime": 0,
+          "type": "start",
+          "images": []
+        },
+        "urft-overlook": {
+          "coords": [
+            50.63711,
+            6.441791
+          ],
+          "estimatedTime": 0,
+          "type": "viewpoint",
+          "images": []
+        },
+        "exploring-nature": {
+          "coords": [
+            50.6911,
+            6.96454145
+          ],
+          "estimatedTime": 0,
+          "type": "trail",
+          "images": []
+        },
+        "finishing-the-day": {
+          "coords": [
+            50.634545,
+            6.476367
+          ],
+          "estimatedTime": 0,
+          "type": "restaurant",
+          "images": []
+        }
+      }
+    }
+  },
+  "translations": {
+    "en": {
+      "name": "Eifel National Park: Germany’s Wild Heart",
+      "region": "Western Germany",
+      "description": "Nestled in the North Eifel region of North Rhine-Westphalia, Eifel National Park spans ancient woodlands, serene reservoirs, and open grasslands. As Germany’s 14th national park and the first in its state, it offers visitors a front‑row seat to nature’s ongoing revival—where beech forests reclaim former spruce plantations, and rare wildlife thrives under a conservation philosophy of “letting nature be nature.”",
+      "heroImage": {
+        "caption": "The thick forest of the Eifel National Park",
+        "alt": ""
+      },
+      "stats": {
+        "hectares": {
+          "label": "Hectares",
+          "description": "Total area: Eifel National Park encompasses 10,700 hectares of diverse landscapes—ancient beech forests, open grasslands, and tranquil reservoirs."
+        },
+        "established": {
+          "label": "Established",
+          "description": "The park officially opened its gates on 1 January 2004, becoming North Rhine‑Westphalia’s first national park."
+        },
+        "species": {
+          "label": "Species",
+          "description": "Over 7,100 species of plants and animals have been recorded within its boundaries."
+        },
+        "threatened-species": {
+          "label": "Threatened Species",
+          "description": "Conservation focus: Some 1,800 of these species are listed as threatened on North Rhine‑Westphalia’s Red List."
+        },
+        "trail-network": {
+          "label": "Trail network",
+          "description": "Visitors can explore 240 km of hiking paths, 104 km of cycling routes, and 65 km of bridleways."
+        }
+      },
+      "interestingFacts": {
+        "first-fourteenth-though-germanys-14th-national-par": {
+          "text": "First & Fourteenth: Though Germany’s 14th national park overall, it was the first to be designated in North Rhine‑Westphalia.",
+          "image": {
+            "caption": ""
+          }
+        },
+        "military-to-wilderness-the-dreiborn-plateau-once-s": {
+          "text": "Military to Wilderness: The Dreiborn Plateau once served as a Belgian/NATO training ground; its conversion to parkland in 2006 is a flagship example of forest regeneration.",
+          "image": {
+            "caption": ""
+          }
+        },
+        "rare-residents-it-shelters-elusive-species-like-th": {
+          "text": "Rare Residents: It shelters elusive species like the European wildcat, black stork, middle spotted woodpecker, and the wall lizard—rare in this part of Germany.",
+          "image": {
+            "caption": "The lynx is rarely found nowadays."
+          }
+        },
+        "crossborder-context-as-part-of-the-high-fens-eifel": {
+          "text": "Cross‑Border Context: As part of the High Fens – Eifel Nature Park, it forms a continuous ecological corridor extending into Belgium.",
+          "image": {
+            "caption": ""
+          }
+        }
+      },
+      "historicalInfo": {
+        "text": "Geological Origins:\nThe park’s bedrock dates back 550–400 million years to the Cambrian and Ordovician periods, shaped by marine sedimentation and the Caledonian orogeny. Fossils of primitive brachiopods and cryptogams occasionally surface in riverbeds. \n\nHuman & Conservation Timeline:\n1960: High Fens – Eifel Nature Park established as a cross‑border (Germany–Belgium) protected area. \n1 January 2004: Eifel National Park officially founded (IUCN Category II), covering 10,700 ha of forest, lakes, and grassland.\n1 January 2006: Dreiborn Plateau (3,300 ha former NATO training ground) opened to the public, accelerating natural forest development. \nBy 2034: Target of non‑intervention (letting natural processes prevail) is set at 75% of park area; as of 2014, 58% had already been realized. ",
+        "images": {}
+      },
+      "contact": {
+        "websiteLabel": "Eifel Info",
+        "phoneLabel": "Phone Number",
+        "emailLabel": "E-Mail",
+        "emergencyLabel": "",
+        "address": "Kalvarienbergstraße 1, 54595 Prüm",
+        "hours": "8:30am - 5pm"
+      },
+      "news": {},
+      "pois": {
+        "kermeter-ridge": {
+          "title": "Kermeter Ridge",
+          "description": "A vast beech‑dominated forest with panoramic viewpoints over the Urft Reservoir.",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": "",
+          "gallery": {
+            "images": {
+              "images-7": {
+                "caption": "Kermeter Dam - Wikimedia Commons"
+              }
+            }
+          }
+        },
+        "vogelsang-ip-documentation-centre": {
+          "title": "Vogelsang IP Documentation Centre",
+          "description": "Housed in a former Nazi educational complex, it presents forest history and human‑nature interactions.",
+          "openingHours": "10am - 5pm",
+          "accessibility": "accessible",
+          "bestTimeToVisit": "",
+          "address": "Vogelsang 70, 53937 Schleiden",
+          "phone": "02444915790",
+          "gallery": {
+            "images": {
+              "2006-04-05-ordensburg-vogelsang-kameradschaftsh-us": {
+                "caption": "Ordensburg Vogelsang - Wikimedia Commons"
+              }
+            }
+          }
+        },
+        "red-deer-observation-gallery": {
+          "title": "Red Deer Observation Gallery",
+          "description": "A barrier‑free platform on the Dreiborn Plateau offering up‑close rutting‑season views (Sept–Oct).",
+          "openingHours": "",
+          "accessibility": "barrier-free",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": ""
+        },
+        "wildnis-wilderness-trail": {
+          "title": "Wildnis (Wilderness) Trail",
+          "description": "An 85 km long‑distance path traversing all park zones, usually tackled in four stages.",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": ""
+        },
+        "rur-and-urft-reservoirs": {
+          "title": "Rur and Urft Reservoirs",
+          "description": "Scenic lakes framing the park’s northwest and southwest borders, ideal for kayak or shoreline hikes.",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": ""
+        }
+      },
+      "tours": {
+        "from-fortresses-to-forests": {
+          "name": "From Fortresses to Forests",
+          "description": "This is a one day tour by car, with varying stops to enjoy history, nature and food. \n\nNearby Attractions:\nHistoric Monschau: A half‑hour drive west, this timber‑framed town charms with cobbled streets and a medieval castle. \nHigh Fens (Hautes Fagnes): Cross into Belgium to wander its peat bogs and moorland trails, only 30 km south.",
+          "waypoints": {
+            "begin-at-vogelsang-ip": {
+              "title": "Begin at Vogelsang IP",
+              "info": "explore the documentation centre and surrounding historical bunkers."
+            },
+            "urft-overlook": {
+              "title": "Urft Overlook",
+              "info": "Drive to the Kermeter viewpoint; picnic overlooking the Urft Reservoir."
+            },
+            "exploring-nature": {
+              "title": "Exploring nature",
+              "info": "Hike a 5 km loop of the Wildnis Trail stage near Einruhr."
+            },
+            "finishing-the-day": {
+              "title": "Finishing the day",
+              "info": "Return via Heimbach for dinner at a local tavern."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Eifel Quiz",
+        "description": "Test your knowledge about the Eifel with this 5-question quiz.",
+        "questions": {
+          "when-was-eifel-national-park-officially-establishe": {
+            "question": "When was Eifel National Park officially established?",
+            "explanation": {
+              "text": "The park was established on January 1st, 2004. ",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "1960",
+              "1985",
+              "2004",
+              "2010"
+            ]
+          },
+          "approximately-how-large-is-the-park": {
+            "question": "Approximately how large is the park?",
+            "explanation": {
+              "text": "The park has an area of 10,700 hectares.",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "5,000 ha",
+              "10,000 ha",
+              "15,000 ha",
+              "20,000 ha"
+            ]
+          },
+          "which-species-is-not-commonly-associated-with-the-": {
+            "question": "Which species is NOT commonly associated with the park?",
+            "explanation": {
+              "text": "While bears were common around central europe, they are now only seen in eastern european regions.",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "European wildcat",
+              "Black stork",
+              "Middle spotted woodpecker",
+              "Brown bear"
+            ]
+          },
+          "what-percentage-of-the-park-is-intended-to-develop": {
+            "question": "What percentage of the park is intended to develop naturally by 2034?",
+            "explanation": {
+              "text": "The correct answer is 75%.",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "50%",
+              "75%",
+              "90%",
+              "100%"
+            ]
+          },
+          "the-wildnis-trail-spans-roughly-how-many-kilometre": {
+            "question": "The Wildnis Trail spans roughly how many kilometres?",
+            "explanation": {
+              "text": "The wildnis trail is roughly 85 km long.",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "25 km",
+              "55 km",
+              "85 km",
+              "120 km"
+            ]
+          }
+        }
+      }
+    },
+    "it": {
+      "name": "Parco Nazionale dell'Eifel: Il Cuore Selvaggio della Germania",
+      "region": "Germania Occidentale",
+      "description": "Situato nella regione del Nord Eifel, nella Renania Settentrionale-Vestfalia, il Parco Nazionale dell'Eifel si estende su antiche foreste, sereni bacini idrici e praterie aperte. Essendo il 14° parco nazionale della Germania e il primo del suo stato, offre ai visitatori un posto in prima fila per assistere alla rinascita continua della natura, dove le faggete riconquistano le ex piantagioni di abete rosso e la fauna selvatica rara prospera secondo la filosofia di conservazione \"lasciare che la natura sia natura\".",
+      "heroImage": {
+        "caption": "La fitta foresta del Parco Nazionale dell'Eifel"
+      },
+      "stats": {
+        "hectares": {
+          "label": "Ettari",
+          "description": "Area totale: il Parco Nazionale dell'Eifel comprende 10.700 ettari di paesaggi diversi: antiche faggete, praterie aperte e tranquilli bacini idrici."
+        },
+        "established": {
+          "label": "Istituito",
+          "description": "Il parco ha aperto ufficialmente i suoi cancelli il 1° gennaio 2004, diventando il primo parco nazionale della Renania Settentrionale-Vestfalia."
+        },
+        "species": {
+          "label": "Specie",
+          "description": "Entro i suoi confini sono state registrate oltre 7.100 specie di piante e animali."
+        },
+        "threatened-species": {
+          "label": "Specie Minacciate",
+          "description": "Focus sulla conservazione: circa 1.800 di queste specie sono elencate come minacciate nella Lista Rossa della Renania Settentrionale-Vestfalia."
+        },
+        "trail-network": {
+          "label": "Rete di sentieri",
+          "description": "I visitatori possono esplorare 240 km di sentieri escursionistici, 104 km di piste ciclabili e 65 km di ippovie."
+        }
+      },
+      "interestingFacts": {
+        "first-fourteenth-though-germanys-14th-national-par": {
+          "text": "Primo e quattordicesimo: sebbene sia il 14° parco nazionale della Germania in assoluto, è stato il primo a essere designato nella Renania Settentrionale-Vestfalia."
+        },
+        "military-to-wilderness-the-dreiborn-plateau-once-s": {
+          "text": "Da area militare a natura selvaggia: l'altopiano di Dreiborn un tempo fungeva da campo di addestramento belga/NATO; la sua conversione in parco nel 2006 è un esempio emblematico di rigenerazione forestale."
+        },
+        "rare-residents-it-shelters-elusive-species-like-th": {
+          "text": "Abitanti rari: ospita specie elusive come il gatto selvatico europeo, la cicogna nera, il picchio rosso mezzano e la lucertola muraiola, rari in questa parte della Germania.",
+          "image": {
+            "caption": "La lince si trova raramente al giorno d'oggi."
+          }
+        },
+        "crossborder-context-as-part-of-the-high-fens-eifel": {
+          "text": "Contesto transfrontaliero: come parte del Parco Naturale High Fens – Eifel, forma un corridoio ecologico continuo che si estende fino in Belgio."
+        }
+      },
+      "historicalInfo": {
+        "text": "Origini geologiche:\nIl substrato roccioso del parco risale a 550-400 milioni di anni fa, ai periodi Cambriano e Ordoviciano, modellato dalla sedimentazione marina e dall'orogenesi caledoniana. Fossili di brachiopodi primitivi e crittogame affiorano occasionalmente nei letti dei fiumi.\n\nCronologia umana e di conservazione:\n1960: Istituzione del Parco Naturale High Fens – Eifel come area protetta transfrontaliera (Germania-Belgio).\n1° gennaio 2004: Fondazione ufficiale del Parco Nazionale dell'Eifel (Categoria IUCN II), che copre 10.700 ha di foreste, laghi e praterie.\n1° gennaio 2006: Apertura al pubblico dell'altopiano di Dreiborn (ex campo di addestramento NATO di 3.300 ha), che accelera lo sviluppo naturale della foresta.\nEntro il 2034: L'obiettivo di non intervento (lasciare che i processi naturali prevalgano) è fissato al 75% dell'area del parco; al 2014, era già stato realizzato il 58%."
+      },
+      "contact": {
+        "websiteLabel": "Info Eifel",
+        "phoneLabel": "Numero di telefono",
+        "emailLabel": "E-mail",
+        "address": "Kalvarienbergstraße 1, 54595 Prüm",
+        "hours": "8:30 - 17:00"
+      },
+      "pois": {
+        "kermeter-ridge": {
+          "title": "Cresta di Kermeter",
+          "description": "Una vasta foresta dominata da faggi con punti panoramici sul bacino dell'Urft.",
+          "gallery": {
+            "images": {
+              "images-7": {
+                "caption": "Diga di Kermeter - Wikimedia Commons"
+              }
+            }
+          }
+        },
+        "vogelsang-ip-documentation-centre": {
+          "title": "Centro di documentazione Vogelsang IP",
+          "description": "Ospitato in un ex complesso educativo nazista, presenta la storia della foresta e le interazioni uomo-natura.",
+          "openingHours": "10:00 - 17:00",
+          "accessibility": "accessibile",
+          "address": "Vogelsang 70, 53937 Schleiden",
+          "phone": "02444915790",
+          "gallery": {
+            "images": {
+              "2006-04-05-ordensburg-vogelsang-kameradschaftsh-us": {
+                "caption": "Ordensburg Vogelsang - Wikimedia Commons"
+              }
+            }
+          }
+        },
+        "red-deer-observation-gallery": {
+          "title": "Galleria di osservazione dei cervi nobili",
+          "description": "Una piattaforma senza barriere architettoniche sull'altopiano di Dreiborn che offre una vista ravvicinata durante la stagione degli amori (settembre-ottobre).",
+          "accessibility": "senza barriere architettoniche"
+        },
+        "wildnis-wilderness-trail": {
+          "title": "Sentiero Wildnis (Natura Selvaggia)",
+          "description": "Un sentiero di lunga percorrenza di 85 km che attraversa tutte le zone del parco, solitamente affrontato in quattro tappe."
+        },
+        "rur-and-urft-reservoirs": {
+          "title": "Bacini della Rur e dell'Urft",
+          "description": "Laghi panoramici che incorniciano i confini nord-ovest e sud-ovest del parco, ideali per escursioni in kayak o lungo la riva."
+        }
+      },
+      "tours": {
+        "from-fortresses-to-forests": {
+          "name": "Dalle fortezze alle foreste",
+          "description": "Questo è un tour di un giorno in auto, con varie tappe per godersi storia, natura e cibo.\n\nAttrazioni nelle vicinanze:\nMonschau storica: a mezz'ora di auto a ovest, questa città con case a graticcio incanta con le sue strade acciottolate e un castello medievale.\nHigh Fens (Hautes Fagnes): attraversate il confine con il Belgio per passeggiare tra le sue torbiere e i sentieri di brughiera, a soli 30 km a sud.",
+          "waypoints": {
+            "begin-at-vogelsang-ip": {
+              "title": "Inizio a Vogelsang IP",
+              "info": "esplora il centro di documentazione e i bunker storici circostanti."
+            },
+            "urft-overlook": {
+              "title": "Punto panoramico sull'Urft",
+              "info": "Guida fino al punto panoramico di Kermeter; picnic con vista sul bacino dell'Urft."
+            },
+            "exploring-nature": {
+              "title": "Esplorando la natura",
+              "info": "Fai un'escursione di 5 km su un anello del sentiero Wildnis vicino a Einruhr."
+            },
+            "finishing-the-day": {
+              "title": "Fine della giornata",
+              "info": "Ritorna via Heimbach per cenare in una taverna locale."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Quiz sull'Eifel",
+        "description": "Metti alla prova le tue conoscenze sull'Eifel con questo quiz di 5 domande.",
+        "questions": {
+          "when-was-eifel-national-park-officially-establishe": {
+            "question": "Quando è stato istituito ufficialmente il Parco Nazionale dell'Eifel?",
+            "options": [
+              "1960",
+              "1985",
+              "2004",
+              "2010"
+            ],
+            "explanation": {
+              "text": "Il parco è stato istituito il 1° gennaio 2004."
+            }
+          },
+          "approximately-how-large-is-the-park": {
+            "question": "Quanto è grande approssimativamente il parco?",
+            "options": [
+              "5.000 ha",
+              "10.000 ha",
+              "15.000 ha",
+              "20.000 ha"
+            ],
+            "explanation": {
+              "text": "Il parco ha un'area di 10.700 ettari."
+            }
+          },
+          "which-species-is-not-commonly-associated-with-the-": {
+            "question": "Quale specie NON è comunemente associata al parco?",
+            "options": [
+              "Gatto selvatico europeo",
+              "Cicogna nera",
+              "Picchio rosso mezzano",
+              "Orso bruno"
+            ],
+            "explanation": {
+              "text": "Sebbene gli orsi fossero comuni in Europa centrale, ora si vedono solo nelle regioni dell'Europa orientale."
+            }
+          },
+          "what-percentage-of-the-park-is-intended-to-develop": {
+            "question": "Quale percentuale del parco è destinata a svilupparsi naturalmente entro il 2034?",
+            "options": [
+              "50%",
+              "75%",
+              "90%",
+              "100%"
+            ],
+            "explanation": {
+              "text": "La risposta corretta è 75%."
+            }
+          },
+          "the-wildnis-trail-spans-roughly-how-many-kilometre": {
+            "question": "Il sentiero Wildnis si estende per circa quanti chilometri?",
+            "options": [
+              "25 km",
+              "55 km",
+              "85 km",
+              "120 km"
+            ],
+            "explanation": {
+              "text": "Il sentiero Wildnis è lungo circa 85 km."
+            }
+          }
+        }
+      }
+    },
+    "de": {
+      "name": "Nationalpark Eifel: Das wilde Herz Deutschlands",
+      "region": "Westdeutschland",
+      "description": "Eingebettet in der Nordeifel in Nordrhein-Westfalen, erstreckt sich der Nationalpark Eifel über uralte Wälder, ruhige Stauseen und offene Graslandschaften. Als 14. Nationalpark Deutschlands und erster in seinem Bundesland bietet er Besuchern einen Logenplatz bei der fortschreitenden Wiederbelebung der Natur – wo Buchenwälder ehemalige Fichtenplantagen zurückerobern und seltene Wildtiere unter der Schutzphilosophie „Natur Natur sein lassen“ gedeihen.",
+      "heroImage": {
+        "caption": "Der dichte Wald des Nationalparks Eifel"
+      },
+      "stats": {
+        "hectares": {
+          "label": "Hektar",
+          "description": "Gesamtfläche: Der Nationalpark Eifel umfasst 10.700 Hektar vielfältiger Landschaften – alte Buchenwälder, offenes Grasland und ruhige Stauseen."
+        },
+        "established": {
+          "label": "Gegründet",
+          "description": "Der Park öffnete seine Tore offiziell am 1. Januar 2004 und wurde damit der erste Nationalpark in Nordrhein-Westfalen."
+        },
+        "species": {
+          "label": "Arten",
+          "description": "Über 7.100 Pflanzen- und Tierarten wurden innerhalb seiner Grenzen nachgewiesen."
+        },
+        "threatened-species": {
+          "label": "Gefährdete Arten",
+          "description": "Schutzfokus: Etwa 1.800 dieser Arten stehen auf der Roten Liste von Nordrhein-Westfalen als gefährdet."
+        },
+        "trail-network": {
+          "label": "Wegenetz",
+          "description": "Besucher können 240 km Wanderwege, 104 km Radwege und 65 km Reitwege erkunden."
+        }
+      },
+      "interestingFacts": {
+        "first-fourteenth-though-germanys-14th-national-par": {
+          "text": "Erster & Vierzehnter: Obwohl er insgesamt der 14. Nationalpark Deutschlands ist, war er der erste, der in Nordrhein-Westfalen ausgewiesen wurde."
+        },
+        "military-to-wilderness-the-dreiborn-plateau-once-s": {
+          "text": "Vom Militär zur Wildnis: Die Dreiborner Hochfläche diente einst als belgischer/NATO-Truppenübungsplatz; ihre Umwandlung in Parklandschaft im Jahr 2006 ist ein Paradebeispiel für die Waldregeneration."
+        },
+        "rare-residents-it-shelters-elusive-species-like-th": {
+          "text": "Seltene Bewohner: Er beherbergt schwer zu fassende Arten wie die Europäische Wildkatze, den Schwarzstorch, den Mittelspecht und die Mauereidechse – selten in diesem Teil Deutschlands.",
+          "image": {
+            "caption": "Der Luchs ist heutzutage selten zu finden."
+          }
+        },
+        "crossborder-context-as-part-of-the-high-fens-eifel": {
+          "text": "Grenzüberschreitender Kontext: Als Teil des Naturparks Hohes Venn – Eifel bildet er einen durchgehenden ökologischen Korridor, der bis nach Belgien reicht."
+        }
+      },
+      "historicalInfo": {
+        "text": "Geologische Ursprünge:\nDas Grundgestein des Parks stammt aus der Zeit vor 550–400 Millionen Jahren aus dem Kambrium und Ordovizium und wurde durch marine Sedimentation und die kaledonische Orogenese geformt. Fossilien von primitiven Brachiopoden und Kryptogamen tauchen gelegentlich in Flussbetten auf.\n\nMensch & Schutz-Zeittafel:\n1960: Gründung des Naturparks Hohes Venn – Eifel als grenzüberschreitendes (Deutschland–Belgien) Schutzgebiet.\n1. Januar 2004: Offizielle Gründung des Nationalparks Eifel (IUCN-Kategorie II) mit einer Fläche von 10.700 ha Wald, Seen und Grasland.\n1. Januar 2006: Die Dreiborner Hochfläche (3.300 ha ehemaliger NATO-Truppenübungsplatz) wird für die Öffentlichkeit zugänglich gemacht, was die natürliche Waldentwicklung beschleunigt.\nBis 2034: Das Ziel der Nichteinmischung (die natürlichen Prozesse sollen vorherrschen) ist auf 75 % der Parkfläche festgelegt; bis 2014 waren bereits 58 % realisiert."
+      },
+      "contact": {
+        "websiteLabel": "Eifel Info",
+        "phoneLabel": "Telefonnummer",
+        "emailLabel": "E-Mail",
+        "address": "Kalvarienbergstraße 1, 54595 Prüm",
+        "hours": "8:30 - 17:00 Uhr"
+      },
+      "pois": {
+        "kermeter-ridge": {
+          "title": "Höhenzug Kermeter",
+          "description": "Ein riesiger, von Buchen dominierter Wald mit Panoramablick auf den Urftstausee.",
+          "gallery": {
+            "images": {
+              "images-7": {
+                "caption": "Kermeter-Staudamm - Wikimedia Commons"
+              }
+            }
+          }
+        },
+        "vogelsang-ip-documentation-centre": {
+          "title": "Dokumentationszentrum Vogelsang IP",
+          "description": "Untergebracht in einem ehemaligen NS-Schulungskomplex, präsentiert es die Waldgeschichte und die Interaktionen zwischen Mensch und Natur.",
+          "openingHours": "10:00 - 17:00 Uhr",
+          "accessibility": "barrierefrei zugänglich",
+          "address": "Vogelsang 70, 53937 Schleiden",
+          "phone": "02444915790",
+          "gallery": {
+            "images": {
+              "2006-04-05-ordensburg-vogelsang-kameradschaftsh-us": {
+                "caption": "Ordensburg Vogelsang - Wikimedia Commons"
+              }
+            }
+          }
+        },
+        "red-deer-observation-gallery": {
+          "title": "Beobachtungsgalerie für Rothirsche",
+          "description": "Eine barrierefreie Plattform auf der Dreiborner Hochfläche, die hautnahe Einblicke in die Brunftzeit (Sept.–Okt.) bietet.",
+          "accessibility": "barrierefrei"
+        },
+        "wildnis-wilderness-trail": {
+          "title": "Wildnis-Trail",
+          "description": "Ein 85 km langer Fernwanderweg, der alle Parkzonen durchquert und in der Regel in vier Etappen bewältigt wird."
+        },
+        "rur-and-urft-reservoirs": {
+          "title": "Rur- und Urftstauseen",
+          "description": "Malerische Seen, die die Nordwest- und Südwestgrenzen des Parks bilden, ideal für Kajak- oder Uferwanderungen."
+        }
+      },
+      "tours": {
+        "from-fortresses-to-forests": {
+          "name": "Von Festungen zu Wäldern",
+          "description": "Dies ist eine eintägige Autotour mit verschiedenen Stopps, um Geschichte, Natur und Essen zu genießen.\n\nNahegelegene Attraktionen:\nHistorisches Monschau: Eine halbe Autostunde westlich bezaubert diese Fachwerkstadt mit Kopfsteinpflasterstraßen und einer mittelalterlichen Burg.\nHohes Venn (Hautes Fagnes): Fahren Sie über die Grenze nach Belgien, um durch die Torfmoore und Heidelandschaften zu wandern, nur 30 km südlich.",
+          "waypoints": {
+            "begin-at-vogelsang-ip": {
+              "title": "Beginn bei Vogelsang IP",
+              "info": "erkunden Sie das Dokumentationszentrum und die umliegenden historischen Bunker."
+            },
+            "urft-overlook": {
+              "title": "Aussichtspunkt Urft",
+              "info": "Fahren Sie zum Aussichtspunkt Kermeter; Picknick mit Blick auf den Urftstausee."
+            },
+            "exploring-nature": {
+              "title": "Natur erkunden",
+              "info": "Wandern Sie eine 5 km lange Schleife des Wildnis-Trails in der Nähe von Einruhr."
+            },
+            "finishing-the-day": {
+              "title": "Ausklang des Tages",
+              "info": "Rückkehr über Heimbach zum Abendessen in einer lokalen Taverne."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Eifel-Quiz",
+        "description": "Testen Sie Ihr Wissen über die Eifel mit diesem 5-Fragen-Quiz.",
+        "questions": {
+          "when-was-eifel-national-park-officially-establishe": {
+            "question": "Wann wurde der Nationalpark Eifel offiziell gegründet?",
+            "options": [
+              "1960",
+              "1985",
+              "2004",
+              "2010"
+            ],
+            "explanation": {
+              "text": "Der Park wurde am 1. Januar 2004 gegründet."
+            }
+          },
+          "approximately-how-large-is-the-park": {
+            "question": "Wie groß ist der Park ungefähr?",
+            "options": [
+              "5.000 ha",
+              "10.000 ha",
+              "15.000 ha",
+              "20.000 ha"
+            ],
+            "explanation": {
+              "text": "Der Park hat eine Fläche von 10.700 Hektar."
+            }
+          },
+          "which-species-is-not-commonly-associated-with-the-": {
+            "question": "Welche Art wird NICHT häufig mit dem Park in Verbindung gebracht?",
+            "options": [
+              "Europäische Wildkatze",
+              "Schwarzstorch",
+              "Mittelspecht",
+              "Braunbär"
+            ],
+            "explanation": {
+              "text": "Obwohl Bären in Mitteleuropa verbreitet waren, sind sie heute nur noch in osteuropäischen Regionen anzutreffen."
+            }
+          },
+          "what-percentage-of-the-park-is-intended-to-develop": {
+            "question": "Wie viel Prozent der Parkfläche sollen sich bis 2034 natürlich entwickeln?",
+            "options": [
+              "50%",
+              "75%",
+              "90%",
+              "100%"
+            ],
+            "explanation": {
+              "text": "Die richtige Antwort ist 75 %."
+            }
+          },
+          "the-wildnis-trail-spans-roughly-how-many-kilometre": {
+            "question": "Über wie viele Kilometer erstreckt sich der Wildnis-Trail ungefähr?",
+            "options": [
+              "25 km",
+              "55 km",
+              "85 km",
+              "120 km"
+            ],
+            "explanation": {
+              "text": "Der Wildnis-Trail ist ungefähr 85 km lang."
+            }
+          }
+        }
+      }
+    },
+    "es": {
+      "name": "Parque Nacional de Eifel: El Corazón Salvaje de Alemania",
+      "region": "Oeste de Alemania",
+      "description": "Enclavado en la región de Eifel Norte de Renania del Norte-Westfalia, el Parque Nacional de Eifel abarca bosques ancestrales, serenos embalses y praderas abiertas. Como el 14º parque nacional de Alemania y el primero de su estado, ofrece a los visitantes un asiento de primera fila para la continua revitalización de la naturaleza, donde los hayedos recuperan antiguas plantaciones de piceas y la fauna rara prospera bajo la filosofía de conservación de \"dejar que la naturaleza sea naturaleza\".",
+      "heroImage": {
+        "caption": "El espeso bosque del Parque Nacional de Eifel"
+      },
+      "stats": {
+        "hectares": {
+          "label": "Hectáreas",
+          "description": "Área total: El Parque Nacional de Eifel abarca 10.700 hectáreas de paisajes diversos: bosques de hayas ancestrales, praderas abiertas y tranquilos embalses."
+        },
+        "established": {
+          "label": "Establecido",
+          "description": "El parque abrió oficialmente sus puertas el 1 de enero de 2004, convirtiéndose en el primer parque nacional de Renania del Norte-Westfalia."
+        },
+        "species": {
+          "label": "Especies",
+          "description": "Se han registrado más de 7.100 especies de plantas y animales dentro de sus límites."
+        },
+        "threatened-species": {
+          "label": "Especies Amenazadas",
+          "description": "Foco de conservación: Unas 1.800 de estas especies figuran como amenazadas en la Lista Roja de Renania del Norte-Westfalia."
+        },
+        "trail-network": {
+          "label": "Red de senderos",
+          "description": "Los visitantes pueden explorar 240 km de rutas de senderismo, 104 km de rutas ciclistas y 65 km de caminos para caballos."
+        }
+      },
+      "interestingFacts": {
+        "first-fourteenth-though-germanys-14th-national-par": {
+          "text": "Primero y decimocuarto: Aunque es el 14º parque nacional de Alemania en general, fue el primero en ser designado en Renania del Norte-Westfalia."
+        },
+        "military-to-wilderness-the-dreiborn-plateau-once-s": {
+          "text": "De militar a salvaje: La meseta de Dreiborn sirvió en su día como campo de entrenamiento belga/OTAN; su conversión en parque en 2006 es un ejemplo emblemático de regeneración forestal."
+        },
+        "rare-residents-it-shelters-elusive-species-like-th": {
+          "text": "Residentes raros: Alberga especies esquivas como el gato montés europeo, la cigüeña negra, el pico mediano y la lagartija roquera, raras en esta parte de Alemania.",
+          "image": {
+            "caption": "El lince se encuentra raramente hoy en día."
+          }
+        },
+        "crossborder-context-as-part-of-the-high-fens-eifel": {
+          "text": "Contexto transfronterizo: Como parte del Parque Natural de Hohes Venn-Eifel, forma un corredor ecológico continuo que se extiende hasta Bélgica."
+        }
+      },
+      "historicalInfo": {
+        "text": "Orígenes geológicos:\nEl lecho rocoso del parque data de hace 550-400 millones de años, de los períodos Cámbrico y Ordovícico, formado por la sedimentación marina y la orogenia caledoniana. Ocasionalmente aparecen en los lechos de los ríos fósiles de braquiópodos primitivos y criptógamas.\n\nCronología humana y de conservación:\n1960: Se establece el Parque Natural de Hohes Venn-Eifel como área protegida transfronteriza (Alemania-Bélgica).\n1 de enero de 2004: Se funda oficialmente el Parque Nacional de Eifel (Categoría II de la UICN), que abarca 10.700 ha de bosques, lagos y praderas.\n1 de enero de 2006: Se abre al público la meseta de Dreiborn (3.300 ha de antiguo campo de entrenamiento de la OTAN), acelerando el desarrollo forestal natural.\nPara 2034: El objetivo de no intervención (dejar que prevalezcan los procesos naturales) se fija en el 75% del área del parque; en 2014, ya se había alcanzado el 58%."
+      },
+      "contact": {
+        "websiteLabel": "Información de Eifel",
+        "phoneLabel": "Número de teléfono",
+        "emailLabel": "Correo electrónico",
+        "address": "Kalvarienbergstraße 1, 54595 Prüm",
+        "hours": "8:30 - 17:00"
+      },
+      "pois": {
+        "kermeter-ridge": {
+          "title": "Cresta de Kermeter",
+          "description": "Un vasto bosque dominado por hayas con vistas panorámicas sobre el embalse del Urft.",
+          "gallery": {
+            "images": {
+              "images-7": {
+                "caption": "Presa de Kermeter - Wikimedia Commons"
+              }
+            }
+          }
+        },
+        "vogelsang-ip-documentation-centre": {
+          "title": "Centro de Documentación Vogelsang IP",
+          "description": "Ubicado en un antiguo complejo educativo nazi, presenta la historia del bosque y las interacciones entre el ser humano y la naturaleza.",
+          "openingHours": "10:00 - 17:00",
+          "accessibility": "accesible",
+          "address": "Vogelsang 70, 53937 Schleiden",
+          "phone": "02444915790",
+          "gallery": {
+            "images": {
+              "2006-04-05-ordensburg-vogelsang-kameradschaftsh-us": {
+                "caption": "Ordensburg Vogelsang - Wikimedia Commons"
+              }
+            }
+          }
+        },
+        "red-deer-observation-gallery": {
+          "title": "Galería de observación de ciervos rojos",
+          "description": "Una plataforma sin barreras en la meseta de Dreiborn que ofrece vistas de cerca durante la temporada de berrea (septiembre-octubre).",
+          "accessibility": "sin barreras"
+        },
+        "wildnis-wilderness-trail": {
+          "title": "Sendero Wildnis (Salvaje)",
+          "description": "Un sendero de larga distancia de 85 km que atraviesa todas las zonas del parque, normalmente recorrido en cuatro etapas."
+        },
+        "rur-and-urft-reservoirs": {
+          "title": "Embalses de Rur y Urft",
+          "description": "Lagos pintorescos que enmarcan las fronteras noroeste y suroeste del parque, ideales para excursiones en kayak o a pie por la orilla."
+        }
+      },
+      "tours": {
+        "from-fortresses-to-forests": {
+          "name": "De fortalezas a bosques",
+          "description": "Este es un recorrido de un día en coche, con varias paradas para disfrutar de la historia, la naturaleza y la comida.\n\nAtracciones cercanas:\nMonschau histórico: A media hora en coche hacia el oeste, esta ciudad de entramado de madera encanta con sus calles empedradas y un castillo medieval.\nAltas Fagnes (Hautes Fagnes): Cruce a Bélgica para pasear por sus turberas y senderos de páramos, a solo 30 km al sur.",
+          "waypoints": {
+            "begin-at-vogelsang-ip": {
+              "title": "Comienzo en Vogelsang IP",
+              "info": "explore el centro de documentación y los búnkeres históricos circundantes."
+            },
+            "urft-overlook": {
+              "title": "Mirador del Urft",
+              "info": "Conduzca hasta el mirador de Kermeter; picnic con vistas al embalse del Urft."
+            },
+            "exploring-nature": {
+              "title": "Explorando la naturaleza",
+              "info": "Camine un bucle de 5 km del sendero Wildnis cerca de Einruhr."
+            },
+            "finishing-the-day": {
+              "title": "Final del día",
+              "info": "Regrese por Heimbach para cenar en una taberna local."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Cuestionario de Eifel",
+        "description": "Pon a prueba tus conocimientos sobre Eifel con este cuestionario de 5 preguntas.",
+        "questions": {
+          "when-was-eifel-national-park-officially-establishe": {
+            "question": "¿Cuándo se estableció oficialmente el Parque Nacional de Eifel?",
+            "options": [
+              "1960",
+              "1985",
+              "2004",
+              "2010"
+            ],
+            "explanation": {
+              "text": "El parque se estableció el 1 de enero de 2004."
+            }
+          },
+          "approximately-how-large-is-the-park": {
+            "question": "¿Qué tamaño tiene aproximadamente el parque?",
+            "options": [
+              "5.000 ha",
+              "10.000 ha",
+              "15.000 ha",
+              "20.000 ha"
+            ],
+            "explanation": {
+              "text": "El parque tiene una superficie de 10.700 hectáreas."
+            }
+          },
+          "which-species-is-not-commonly-associated-with-the-": {
+            "question": "¿Qué especie NO se asocia comúnmente con el parque?",
+            "options": [
+              "Gato montés europeo",
+              "Cigüeña negra",
+              "Pico mediano",
+              "Oso pardo"
+            ],
+            "explanation": {
+              "text": "Aunque los osos eran comunes en Europa central, ahora solo se ven en regiones de Europa del Este."
+            }
+          },
+          "what-percentage-of-the-park-is-intended-to-develop": {
+            "question": "¿Qué porcentaje del parque se pretende que se desarrolle de forma natural para 2034?",
+            "options": [
+              "50%",
+              "75%",
+              "90%",
+              "100%"
+            ],
+            "explanation": {
+              "text": "La respuesta correcta es 75%."
+            }
+          },
+          "the-wildnis-trail-spans-roughly-how-many-kilometre": {
+            "question": "¿El sendero Wildnis abarca aproximadamente cuántos kilómetros?",
+            "options": [
+              "25 km",
+              "55 km",
+              "85 km",
+              "120 km"
+            ],
+            "explanation": {
+              "text": "El sendero Wildnis tiene una longitud aproximada de 85 km."
+            }
+          }
+        }
+      }
+    },
+    "pt": {
+      "name": "Parque Nacional de Eifel: O Coração Selvagem da Alemanha",
+      "region": "Oeste da Alemanha",
+      "description": "Aninhado na região de Eifel do Norte, na Renânia do Norte-Vestfália, o Parque Nacional de Eifel abrange florestas antigas, reservatórios serenos e pastagens abertas. Sendo o 14º parque nacional da Alemanha e o primeiro no seu estado, oferece aos visitantes um lugar na primeira fila para o renascimento contínuo da natureza — onde as florestas de faias recuperam antigas plantações de abetos e a vida selvagem rara prospera sob uma filosofia de conservação de \"deixar a natureza ser natureza\".",
+      "heroImage": {
+        "caption": "A densa floresta do Parque Nacional de Eifel"
+      },
+      "stats": {
+        "hectares": {
+          "label": "Hectares",
+          "description": "Área total: O Parque Nacional de Eifel engloba 10.700 hectares de paisagens diversas — antigas florestas de faias, pastagens abertas e reservatórios tranquilos."
+        },
+        "established": {
+          "label": "Estabelecido",
+          "description": "O parque abriu oficialmente as suas portas a 1 de janeiro de 2004, tornando-se o primeiro parque nacional da Renânia do Norte-Vestfália."
+        },
+        "species": {
+          "label": "Espécies",
+          "description": "Mais de 7.100 espécies de plantas e animais foram registadas dentro dos seus limites."
+        },
+        "threatened-species": {
+          "label": "Espécies Ameaçadas",
+          "description": "Foco de conservação: Cerca de 1.800 destas espécies estão listadas como ameaçadas na Lista Vermelha da Renânia do Norte-Vestfália."
+        },
+        "trail-network": {
+          "label": "Rede de trilhas",
+          "description": "Os visitantes podem explorar 240 km de trilhas para caminhadas, 104 km de ciclovias e 65 km de trilhas para cavalos."
+        }
+      },
+      "interestingFacts": {
+        "first-fourteenth-though-germanys-14th-national-par": {
+          "text": "Primeiro e Décimo Quarto: Embora seja o 14º parque nacional da Alemanha no geral, foi o primeiro a ser designado na Renânia do Norte-Vestfália."
+        },
+        "military-to-wilderness-the-dreiborn-plateau-once-s": {
+          "text": "De Militar a Selvagem: O Planalto de Dreiborn serviu outrora como campo de treino belga/NATO; a sua conversão em parque em 2006 é um exemplo emblemático de regeneração florestal."
+        },
+        "rare-residents-it-shelters-elusive-species-like-th": {
+          "text": "Residentes Raros: Abriga espécies esquivas como o gato-bravo-europeu, a cegonha-preta, o pica-pau-malhado-médio e a lagartixa-dos-muros — raras nesta parte da Alemanha.",
+          "image": {
+            "caption": "O lince é raramente encontrado hoje em dia."
+          }
+        },
+        "crossborder-context-as-part-of-the-high-fens-eifel": {
+          "text": "Contexto Transfronteiriço: Como parte do Parque Natural High Fens – Eifel, forma um corredor ecológico contínuo que se estende até à Bélgica."
+        }
+      },
+      "historicalInfo": {
+        "text": "Origens Geológicas:\nA base rochosa do parque remonta a 550–400 milhões de anos, aos períodos Câmbrico e Ordovícico, moldada por sedimentação marinha e pela orogenia Caledoniana. Fósseis de braquiópodes primitivos e criptógamas surgem ocasionalmente nos leitos dos rios.\n\nCronologia Humana e de Conservação:\n1960: Estabelecimento do Parque Natural High Fens – Eifel como uma área protegida transfronteiriça (Alemanha-Bélgica).\n1 de janeiro de 2004: Fundação oficial do Parque Nacional de Eifel (Categoria II da UICN), cobrindo 10.700 ha de floresta, lagos e pastagens.\n1 de janeiro de 2006: Abertura ao público do Planalto de Dreiborn (antigo campo de treino da NATO com 3.300 ha), acelerando o desenvolvimento florestal natural.\nAté 2034: A meta de não intervenção (deixar prevalecer os processos naturais) está fixada em 75% da área do parque; em 2014, 58% já tinham sido realizados."
+      },
+      "contact": {
+        "websiteLabel": "Informações Eifel",
+        "phoneLabel": "Número de telefone",
+        "emailLabel": "E-mail",
+        "address": "Kalvarienbergstraße 1, 54595 Prüm",
+        "hours": "8:30h - 17:00h"
+      },
+      "pois": {
+        "kermeter-ridge": {
+          "title": "Cumeada de Kermeter",
+          "description": "Uma vasta floresta dominada por faias com miradouros panorâmicos sobre o Reservatório de Urft.",
+          "gallery": {
+            "images": {
+              "images-7": {
+                "caption": "Barragem de Kermeter - Wikimedia Commons"
+              }
+            }
+          }
+        },
+        "vogelsang-ip-documentation-centre": {
+          "title": "Centro de Documentação Vogelsang IP",
+          "description": "Instalado num antigo complexo educacional nazi, apresenta a história da floresta e as interações homem-natureza.",
+          "openingHours": "10:00h - 17:00h",
+          "accessibility": "acessível",
+          "address": "Vogelsang 70, 53937 Schleiden",
+          "phone": "02444915790",
+          "gallery": {
+            "images": {
+              "2006-04-05-ordensburg-vogelsang-kameradschaftsh-us": {
+                "caption": "Ordensburg Vogelsang - Wikimedia Commons"
+              }
+            }
+          }
+        },
+        "red-deer-observation-gallery": {
+          "title": "Galeria de Observação de Veados-Vermelhos",
+          "description": "Uma plataforma sem barreiras no Planalto de Dreiborn que oferece vistas de perto durante a época da brama (setembro-outubro).",
+          "accessibility": "sem barreiras"
+        },
+        "wildnis-wilderness-trail": {
+          "title": "Trilha Wildnis (Selvagem)",
+          "description": "Um percurso de longa distância de 85 km que atravessa todas as zonas do parque, geralmente percorrido em quatro etapas."
+        },
+        "rur-and-urft-reservoirs": {
+          "title": "Reservatórios de Rur e Urft",
+          "description": "Lagos cénicos que enquadram as fronteiras noroeste e sudoeste do parque, ideais para passeios de caiaque ou caminhadas na margem."
+        }
+      },
+      "tours": {
+        "from-fortresses-to-forests": {
+          "name": "De Fortalezas a Florestas",
+          "description": "Este é um passeio de um dia de carro, com várias paragens para desfrutar de história, natureza e comida.\n\nAtrações Próximas:\nMonschau Histórica: A meia hora de carro a oeste, esta cidade de enxaimel encanta com ruas de calçada e um castelo medieval.\nHigh Fens (Hautes Fagnes): Atravesse para a Bélgica para passear pelas suas turfeiras e trilhas de charneca, a apenas 30 km a sul.",
+          "waypoints": {
+            "begin-at-vogelsang-ip": {
+              "title": "Comece em Vogelsang IP",
+              "info": "explore o centro de documentação e os bunkers históricos circundantes."
+            },
+            "urft-overlook": {
+              "title": "Miradouro de Urft",
+              "info": "Conduza até ao miradouro de Kermeter; piquenique com vista para o Reservatório de Urft."
+            },
+            "exploring-nature": {
+              "title": "A explorar a natureza",
+              "info": "Caminhe um circuito de 5 km da etapa da Trilha Wildnis perto de Einruhr."
+            },
+            "finishing-the-day": {
+              "title": "A terminar o dia",
+              "info": "Regresse via Heimbach para jantar numa taberna local."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Quiz do Eifel",
+        "description": "Teste os seus conhecimentos sobre o Eifel com este quiz de 5 perguntas.",
+        "questions": {
+          "when-was-eifel-national-park-officially-establishe": {
+            "question": "Quando foi oficialmente estabelecido o Parque Nacional de Eifel?",
+            "options": [
+              "1960",
+              "1985",
+              "2004",
+              "2010"
+            ],
+            "explanation": {
+              "text": "O parque foi estabelecido a 1 de janeiro de 2004."
+            }
+          },
+          "approximately-how-large-is-the-park": {
+            "question": "Qual é o tamanho aproximado do parque?",
+            "options": [
+              "5.000 ha",
+              "10.000 ha",
+              "15.000 ha",
+              "20.000 ha"
+            ],
+            "explanation": {
+              "text": "O parque tem uma área de 10.700 hectares."
+            }
+          },
+          "which-species-is-not-commonly-associated-with-the-": {
+            "question": "Que espécie NÃO é comummente associada ao parque?",
+            "options": [
+              "Gato-bravo-europeu",
+              "Cegonha-preta",
+              "Pica-pau-malhado-médio",
+              "Urso-pardo"
+            ],
+            "explanation": {
+              "text": "Embora os ursos fossem comuns na Europa Central, hoje em dia só são vistos em regiões da Europa de Leste."
+            }
+          },
+          "what-percentage-of-the-park-is-intended-to-develop": {
+            "question": "Que percentagem do parque se destina a desenvolver naturalmente até 2034?",
+            "options": [
+              "50%",
+              "75%",
+              "90%",
+              "100%"
+            ],
+            "explanation": {
+              "text": "A resposta correta é 75%."
+            }
+          },
+          "the-wildnis-trail-spans-roughly-how-many-kilometre": {
+            "question": "A Trilha Wildnis abrange aproximadamente quantos quilómetros?",
+            "options": [
+              "25 km",
+              "55 km",
+              "85 km",
+              "120 km"
+            ],
+            "explanation": {
+              "text": "A Trilha Wildnis tem aproximadamente 85 km de comprimento."
+            }
+          }
+        }
+      }
+    },
+    "ja": {
+      "name": "アイフェル国立公園：ドイツの野生の中心",
+      "region": "西ドイツ",
+      "description": "ノルトライン＝ヴェストファーレン州の北アイフェル地方に位置するアイフェル国立公園は、古代の森林、静かな貯水池、広大な草原にまたがっています。ドイツで14番目の国立公園であり、同州では初となるこの公園は、ブナ林がかつてのスプルース（トウヒ）の植林地を取り戻し、希少な野生生物が「自然を自然のままに」という保護哲学の下で繁栄する、自然の継続的な再生を間近で見ることができる場所です。",
+      "heroImage": {
+        "caption": "アイフェル国立公園の深い森"
+      },
+      "stats": {
+        "hectares": {
+          "label": "ヘクタール",
+          "description": "総面積：アイフェル国立公園は、古代のブナ林、広大な草原、静かな貯水池など、10,700ヘクタールの多様な景観を包括しています。"
+        },
+        "established": {
+          "label": "設立",
+          "description": "この公園は2004年1月1日に正式に開園し、ノルトライン＝ヴェストファーレン州初の国立公園となりました。"
+        },
+        "species": {
+          "label": "種",
+          "description": "その境界内では、7,100種以上の動植物が記録されています。"
+        },
+        "threatened-species": {
+          "label": "絶滅危惧種",
+          "description": "保護の焦点：これらの種のうち約1,800種が、ノルトライン＝ヴェストファーレン州のレッドリストに絶滅危惧種として記載されています。"
+        },
+        "trail-network": {
+          "label": "トレイル網",
+          "description": "訪問者は240kmのハイキングコース、104kmのサイクリングルート、65kmの乗馬道を探索できます。"
+        }
+      },
+      "interestingFacts": {
+        "first-fourteenth-though-germanys-14th-national-par": {
+          "text": "1番目と14番目：ドイツ全体では14番目の国立公園ですが、ノルトライン＝ヴェストファーレン州で指定されたのは初めてでした。"
+        },
+        "military-to-wilderness-the-dreiborn-plateau-once-s": {
+          "text": "軍用地から原生地域へ：ドライボルン高原はかつてベルギー/NATOの訓練場として使用されていました。2006年の公園への転換は、森林再生の代表的な例です。"
+        },
+        "rare-residents-it-shelters-elusive-species-like-th": {
+          "text": "希少な住人：ヨーロッパヤマネコ、ナベコウ、チュウアカゲラ、カベカナヘビなど、ドイツのこの地域では珍しい、なかなか見られない種を保護しています。",
+          "image": {
+            "caption": "オオヤマネコは今日ではめったに見られません。"
+          }
+        },
+        "crossborder-context-as-part-of-the-high-fens-eifel": {
+          "text": "国境を越えた文脈：ホーエス・フェン – アイフェル自然公園の一部として、ベルギーまで続く連続した生態学的回廊を形成しています。"
+        }
+      },
+      "historicalInfo": {
+        "text": "地質学的起源：\n公園の基盤岩は、カンブリア紀およびオルドビス紀の5億5千万～4億年前にさかのぼり、海洋堆積作用とカレドニア造山運動によって形成されました。原始的な腕足類や隠花植物の化石が川床で時折見つかります。\n\n人間と保護の年表：\n1960年：ホーエス・フェン – アイフェル自然公園が国境を越えた（ドイツ-ベルギー）保護地域として設立。\n2004年1月1日：アイフェル国立公園が正式に設立（IUCNカテゴリーII）、10,700ヘクタールの森林、湖、草原をカバー。\n2006年1月1日：ドライボルン高原（元NATO訓練場の3,300ヘクタール）が一般公開され、自然な森林の発達を加速。\n2034年まで：非介入（自然のプロセスに任せる）の目標が公園面積の75%に設定。2014年時点で、58%がすでに実現。"
+      },
+      "contact": {
+        "websiteLabel": "アイフェル情報",
+        "phoneLabel": "電話番号",
+        "emailLabel": "Eメール",
+        "address": "Kalvarienbergstraße 1, 54595 Prüm",
+        "hours": "午前8:30 - 午後5:00"
+      },
+      "pois": {
+        "kermeter-ridge": {
+          "title": "ケルメーター尾根",
+          "description": "ウーフト貯水池を見渡せるパノラマビューを持つ、広大なブナ主体の森。",
+          "gallery": {
+            "images": {
+              "images-7": {
+                "caption": "ケルメーターダム - ウィキメディア・コモンズ"
+              }
+            }
+          }
+        },
+        "vogelsang-ip-documentation-centre": {
+          "title": "フォーゲルザングIPドキュメンテーションセンター",
+          "description": "元ナチスの教育施設に収容されており、森林の歴史と人間と自然の相互作用を展示しています。",
+          "openingHours": "午前10時 - 午後5時",
+          "accessibility": "バリアフリー対応",
+          "address": "Vogelsang 70, 53937 Schleiden",
+          "phone": "02444915790",
+          "gallery": {
+            "images": {
+              "2006-04-05-ordensburg-vogelsang-kameradschaftsh-us": {
+                "caption": "オルデンブルク・フォーゲルザング - ウィキメディア・コモンズ"
+              }
+            }
+          }
+        },
+        "red-deer-observation-gallery": {
+          "title": "アカシカ観察ギャラリー",
+          "description": "ドライボルン高原にあるバリアフリーのプラットフォームで、繁殖期（9月～10月）の様子を間近で見ることができます。",
+          "accessibility": "バリアフリー"
+        },
+        "wildnis-wilderness-trail": {
+          "title": "ヴィルトニス（原生）トレイル",
+          "description": "公園の全ゾーンを横断する85kmの長距離コースで、通常は4つのステージに分けて挑戦します。"
+        },
+        "rur-and-urft-reservoirs": {
+          "title": "ルール川とウーフト川の貯水池",
+          "description": "公園の北西と南西の境界を縁取る風光明媚な湖で、カヤックや岸辺のハイキングに最適です。"
+        }
+      },
+      "tours": {
+        "from-fortresses-to-forests": {
+          "name": "要塞から森へ",
+          "description": "これは車での1日ツアーで、歴史、自然、食事を楽しむための様々な立ち寄りスポットがあります。\n\n近隣のアトラクション：\n歴史的なモンシャウ：西へ車で30分、この木組みの町は石畳の通りと中世の城で魅了します。\nホーエス・フェン（Hautes Fagnes）：国境を越えてベルギーに入り、わずか30km南にある泥炭湿地とムーアランドのトレイルを散策しましょう。",
+          "waypoints": {
+            "begin-at-vogelsang-ip": {
+              "title": "フォーゲルザングIPから開始",
+              "info": "ドキュメンテーションセンターと周辺の歴史的なバンカーを探索します。"
+            },
+            "urft-overlook": {
+              "title": "ウーフト展望台",
+              "info": "ケルメーター展望台までドライブし、ウーフト貯水池を見下ろしながらピクニックをします。"
+            },
+            "exploring-nature": {
+              "title": "自然探検",
+              "info": "アインルール近くのヴィルトニス・トレイルのステージの5kmループをハイキングします。"
+            },
+            "finishing-the-day": {
+              "title": "一日の終わり",
+              "info": "ハイムバッハ経由で戻り、地元の居酒屋で夕食をとります。"
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "アイフェルクイズ",
+        "description": "この5問のクイズでアイフェルについての知識を試してみましょう。",
+        "questions": {
+          "when-was-eifel-national-park-officially-establishe": {
+            "question": "アイフェル国立公園が正式に設立されたのはいつですか？",
+            "options": [
+              "1960",
+              "1985",
+              "2004",
+              "2010"
+            ],
+            "explanation": {
+              "text": "公園は2004年1月1日に設立されました。"
+            }
+          },
+          "approximately-how-large-is-the-park": {
+            "question": "公園の広さは約どのくらいですか？",
+            "options": [
+              "5,000 ha",
+              "10,000 ha",
+              "15,000 ha",
+              "20,000 ha"
+            ],
+            "explanation": {
+              "text": "公園の面積は10,700ヘクタールです。"
+            }
+          },
+          "which-species-is-not-commonly-associated-with-the-": {
+            "question": "公園に一般的に関連付けられていない種はどれですか？",
+            "options": [
+              "ヨーロッパヤマネコ",
+              "ナベコウ",
+              "チュウアカゲラ",
+              "ヒグマ"
+            ],
+            "explanation": {
+              "text": "クマは中央ヨーロッパ周辺で一般的でしたが、現在は東ヨーロッパ地域でしか見られません。"
+            }
+          },
+          "what-percentage-of-the-park-is-intended-to-develop": {
+            "question": "2034年までに公園の何パーセントが自然に発展することが意図されていますか？",
+            "options": [
+              "50%",
+              "75%",
+              "90%",
+              "100%"
+            ],
+            "explanation": {
+              "text": "正解は75%です。"
+            }
+          },
+          "the-wildnis-trail-spans-roughly-how-many-kilometre": {
+            "question": "ヴィルトニス・トレイルの長さはだいたい何キロメートルですか？",
+            "options": [
+              "25 km",
+              "55 km",
+              "85 km",
+              "120 km"
+            ],
+            "explanation": {
+              "text": "ヴィルトニス・トレイルの長さは約85kmです。"
+            }
+          }
+        }
+      }
+    },
+    "fr": {
+      "name": "Parc national de l'Eifel : le cœur sauvage de l'Allemagne",
+      "region": "Allemagne de l'Ouest",
+      "description": "Niché dans la région de l'Eifel du Nord, en Rhénanie-du-Nord-Westphalie, le parc national de l'Eifel s'étend sur d'anciennes forêts, des réservoirs sereins et de vastes prairies. 14e parc national d'Allemagne et premier de son État, il offre aux visiteurs un aperçu privilégié de la renaissance continue de la nature, où les hêtraies reprennent le dessus sur les anciennes plantations d'épicéas et où la faune rare prospère selon la philosophie de conservation consistant à « laisser la nature être la nature ».",
+      "heroImage": {
+        "caption": "L'épaisse forêt du parc national de l'Eifel"
+      },
+      "stats": {
+        "hectares": {
+          "label": "Hectares",
+          "description": "Superficie totale : Le parc national de l'Eifel s'étend sur 10 700 hectares de paysages variés : anciennes hêtraies, prairies ouvertes et réservoirs tranquilles."
+        },
+        "established": {
+          "label": "Création",
+          "description": "Le parc a officiellement ouvert ses portes le 1er janvier 2004, devenant ainsi le premier parc national de Rhénanie-du-Nord-Westphalie."
+        },
+        "species": {
+          "label": "Espèces",
+          "description": "Plus de 7 100 espèces de plantes et d'animaux ont été recensées dans ses limites."
+        },
+        "threatened-species": {
+          "label": "Espèces menacées",
+          "description": "Priorité de conservation : Quelque 1 800 de ces espèces sont inscrites comme menacées sur la Liste rouge de Rhénanie-du-Nord-Westphalie."
+        },
+        "trail-network": {
+          "label": "Réseau de sentiers",
+          "description": "Les visiteurs peuvent explorer 240 km de sentiers de randonnée, 104 km de pistes cyclables et 65 km de pistes cavalières."
+        }
+      },
+      "interestingFacts": {
+        "first-fourteenth-though-germanys-14th-national-par": {
+          "text": "Premier et quatorzième : Bien qu'il s'agisse du 14e parc national d'Allemagne, il a été le premier à être désigné en Rhénanie-du-Nord-Westphalie."
+        },
+        "military-to-wilderness-the-dreiborn-plateau-once-s": {
+          "text": "De militaire à sauvage : Le plateau de Dreiborn a servi de terrain d'entraînement belge/OTAN ; sa conversion en parc en 2006 est un exemple phare de régénération forestière."
+        },
+        "rare-residents-it-shelters-elusive-species-like-th": {
+          "text": "Habitants rares : Il abrite des espèces discrètes comme le chat sauvage d'Europe, la cigogne noire, le pic mar et le lézard des murailles, rares dans cette partie de l'Allemagne.",
+          "image": {
+            "caption": "Le lynx est rarement observé de nos jours."
+          }
+        },
+        "crossborder-context-as-part-of-the-high-fens-eifel": {
+          "text": "Contexte transfrontalier : Faisant partie du parc naturel des Hautes Fagnes-Eifel, il forme un corridor écologique continu qui s'étend jusqu'en Belgique."
+        }
+      },
+      "historicalInfo": {
+        "text": "Origines géologiques :\nLe socle rocheux du parc remonte à 550-400 millions d'années, aux périodes du Cambrien et de l'Ordovicien, façonné par la sédimentation marine et l'orogenèse calédonienne. Des fossiles de brachiopodes primitifs et de cryptogames font parfois surface dans les lits des rivières.\n\nChronologie humaine et de conservation :\n1960 : Création du parc naturel des Hautes Fagnes-Eifel en tant que zone protégée transfrontalière (Allemagne-Belgique).\n1er janvier 2004 : Fondation officielle du parc national de l'Eifel (catégorie II de l'UICN), couvrant 10 700 ha de forêts, de lacs et de prairies.\n1er janvier 2006 : Ouverture au public du plateau de Dreiborn (ancien terrain d'entraînement de l'OTAN de 3 300 ha), accélérant le développement naturel de la forêt.\nD'ici 2034 : L'objectif de non-intervention (laisser les processus naturels prévaloir) est fixé à 75 % de la superficie du parc ; en 2014, 58 % avaient déjà été atteints."
+      },
+      "contact": {
+        "websiteLabel": "Info Eifel",
+        "phoneLabel": "Numéro de téléphone",
+        "emailLabel": "E-mail",
+        "address": "Kalvarienbergstraße 1, 54595 Prüm",
+        "hours": "8h30 - 17h00"
+      },
+      "pois": {
+        "kermeter-ridge": {
+          "title": "Crête de Kermeter",
+          "description": "Une vaste forêt dominée par les hêtres avec des points de vue panoramiques sur le réservoir de l'Urft.",
+          "gallery": {
+            "images": {
+              "images-7": {
+                "caption": "Barrage de Kermeter - Wikimedia Commons"
+              }
+            }
+          }
+        },
+        "vogelsang-ip-documentation-centre": {
+          "title": "Centre de documentation Vogelsang IP",
+          "description": "Installé dans un ancien complexe éducatif nazi, il présente l'histoire de la forêt et les interactions entre l'homme et la nature.",
+          "openingHours": "10h00 - 17h00",
+          "accessibility": "accessible",
+          "address": "Vogelsang 70, 53937 Schleiden",
+          "phone": "02444915790",
+          "gallery": {
+            "images": {
+              "2006-04-05-ordensburg-vogelsang-kameradschaftsh-us": {
+                "caption": "Ordensburg Vogelsang - Wikimedia Commons"
+              }
+            }
+          }
+        },
+        "red-deer-observation-gallery": {
+          "title": "Galerie d'observation des cerfs élaphes",
+          "description": "Une plateforme accessible sur le plateau de Dreiborn offrant des vues rapprochées pendant la saison du brame (septembre-octobre).",
+          "accessibility": "accessible aux personnes à mobilité réduite"
+        },
+        "wildnis-wilderness-trail": {
+          "title": "Sentier Wildnis (Sauvage)",
+          "description": "Un sentier de grande randonnée de 85 km traversant toutes les zones du parc, généralement parcouru en quatre étapes."
+        },
+        "rur-and-urft-reservoirs": {
+          "title": "Réservoirs de la Rur et de l'Urft",
+          "description": "Des lacs pittoresques encadrant les frontières nord-ouest et sud-ouest du parc, idéaux pour le kayak ou les randonnées sur les rives."
+        }
+      },
+      "tours": {
+        "from-fortresses-to-forests": {
+          "name": "Des forteresses aux forêts",
+          "description": "Il s'agit d'une excursion d'une journée en voiture, avec divers arrêts pour profiter de l'histoire, de la nature et de la gastronomie.\n\nAttractions à proximité :\nMonschau historique : À une demi-heure de route à l'ouest, cette ville à colombages charme par ses rues pavées et son château médiéval.\nHautes Fagnes : Traversez la frontière belge pour vous promener dans ses tourbières et ses sentiers de landes, à seulement 30 km au sud.",
+          "waypoints": {
+            "begin-at-vogelsang-ip": {
+              "title": "Départ à Vogelsang IP",
+              "info": "explorez le centre de documentation et les bunkers historiques environnants."
+            },
+            "urft-overlook": {
+              "title": "Belvédère de l'Urft",
+              "info": "Conduisez jusqu'au point de vue de Kermeter ; pique-nique avec vue sur le réservoir de l'Urft."
+            },
+            "exploring-nature": {
+              "title": "Explorer la nature",
+              "info": "Randonnée sur une boucle de 5 km du sentier Wildnis près d'Einruhr."
+            },
+            "finishing-the-day": {
+              "title": "Fin de la journée",
+              "info": "Retour via Heimbach pour dîner dans une taverne locale."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Quiz de l'Eifel",
+        "description": "Testez vos connaissances sur l'Eifel avec ce quiz de 5 questions.",
+        "questions": {
+          "when-was-eifel-national-park-officially-establishe": {
+            "question": "Quand le parc national de l'Eifel a-t-il été officiellement créé ?",
+            "options": [
+              "1960",
+              "1985",
+              "2004",
+              "2010"
+            ],
+            "explanation": {
+              "text": "Le parc a été créé le 1er janvier 2004."
+            }
+          },
+          "approximately-how-large-is-the-park": {
+            "question": "Quelle est la superficie approximative du parc ?",
+            "options": [
+              "5 000 ha",
+              "10 000 ha",
+              "15 000 ha",
+              "20 000 ha"
+            ],
+            "explanation": {
+              "text": "Le parc a une superficie de 10 700 hectares."
+            }
+          },
+          "which-species-is-not-commonly-associated-with-the-": {
+            "question": "Quelle espèce n'est PAS couramment associée au parc ?",
+            "options": [
+              "Chat sauvage d'Europe",
+              "Cigogne noire",
+              "Pic mar",
+              "Ours brun"
+            ],
+            "explanation": {
+              "text": "Bien que les ours aient été courants en Europe centrale, ils ne sont aujourd'hui visibles que dans les régions d'Europe de l'Est."
+            }
+          },
+          "what-percentage-of-the-park-is-intended-to-develop": {
+            "question": "Quel pourcentage du parc est destiné à se développer naturellement d'ici 2034 ?",
+            "options": [
+              "50%",
+              "75%",
+              "90%",
+              "100%"
+            ],
+            "explanation": {
+              "text": "La bonne réponse est 75 %."
+            }
+          },
+          "the-wildnis-trail-spans-roughly-how-many-kilometre": {
+            "question": "Le sentier Wildnis s'étend sur environ combien de kilomètres ?",
+            "options": [
+              "25 km",
+              "55 km",
+              "85 km",
+              "120 km"
+            ],
+            "explanation": {
+              "text": "Le sentier Wildnis mesure environ 85 km de long."
+            }
+          }
+        }
+      }
+    }
+  }
+}

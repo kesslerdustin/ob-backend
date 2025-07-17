@@ -1,0 +1,1763 @@
+{
+  "likes": [],
+  "id": "pz-blackforest-2dt366",
+  "author": "Wildscope",
+  "priority": 1,
+  "official": true,
+  "active": true,
+  "searchRadius": 50,
+  "center": [
+    48.571627,
+    8.323565
+  ],
+  "areaPolygon": [],
+  "customStyle": {
+    "color": "#4a90e2",
+    "icon": "leaf"
+  },
+  "heroImage": {
+    "storageRef": "partner-zones/pz-blackforest-2dt366/hero/48886286798-063cf0af08-b.jpg",
+    "priority": "high",
+    "imageSource": "Alexander Glintschert"
+  },
+  "contact": {
+    "website": "https://www.schwarzwald-tourismus.info/",
+    "phone": "+49 761 896460",
+    "email": "mail@schwarzwald-tourismus.info",
+    "emergencyPhone": ""
+  },
+  "historicalInfo": {
+    "icon": "history_edu",
+    "images": {
+      "monastery-st-georgen-in-the-black-forest-around-18": {
+        "storageRef": "partner-zones/pz-blackforest-2dt366/history/kloster-st-georgen-im-schwarzwald-um-1824.jpg",
+        "imageSource": "Wikimedia Commons"
+      }
+    }
+  },
+  "quiz": {
+    "settings": {
+      "timePerQuestion": 30,
+      "passingScore": 70,
+      "randomizeQuestions": true,
+      "showExplanations": true
+    },
+    "rewards": {
+      "bronzeScore": 60,
+      "silverScore": 80,
+      "goldScore": 90,
+      "completionAchievement": ""
+    },
+    "questions": {
+      "what-is-the-highest-peak-in-the-black-forest": {
+        "type": "multiple_choice",
+        "options": [
+          "Hornisgrinde",
+          "Feldberg",
+          "Mehliskopf",
+          "Schauinsland"
+        ],
+        "correctOption": 1
+      },
+      "lake-titisee-is-best-known-for": {
+        "type": "multiple_choice",
+        "options": [
+          "Thermal baths",
+          "Paddle‑boat rentals and clear glacial waters",
+          "Medieval fortress ruins",
+          "Alpine ski jumping"
+        ],
+        "correctOption": 1
+      },
+      "the-black-forest-was-designated-a-unesco-biosphere": {
+        "type": "multiple_choice",
+        "options": [
+          "2005",
+          "2010",
+          "2017",
+          "2022"
+        ],
+        "correctOption": 2
+      },
+      "triberg-waterfalls-drop-a-total-of": {
+        "type": "multiple_choice",
+        "options": [
+          "112 m",
+          "134 m",
+          "163 m",
+          "179 m"
+        ],
+        "correctOption": 2
+      },
+      "which-road-is-called-the-high-road-through-the-bla": {
+        "type": "multiple_choice",
+        "options": [
+          " B31 (Schwarzwaldhochstraße)",
+          "A5 Autobahn",
+          "B500 (Schwarzwaldhochstraße)",
+          "A81 Autobahn"
+        ],
+        "correctOption": 2
+      }
+    }
+  },
+  "stats": {
+    "total-area": {
+      "icon": "expand",
+      "value": "6000 km²",
+      "unit": "",
+      "secondaryValue": "3800 mi²",
+      "secondaryUnit": ""
+    },
+    "length": {
+      "icon": "resize",
+      "value": "160",
+      "unit": "km",
+      "secondaryValue": "100",
+      "secondaryUnit": "miles"
+    },
+    "width": {
+      "icon": "resize",
+      "value": "60",
+      "unit": "km",
+      "secondaryValue": "38",
+      "secondaryUnit": "miles"
+    },
+    "highest-point": {
+      "icon": "mountain",
+      "value": "1493",
+      "unit": "m",
+      "secondaryValue": "4500",
+      "secondaryUnit": "ft"
+    },
+    "unesco-biosphere": {
+      "icon": "shield-outline",
+      "value": "2017",
+      "unit": "",
+      "secondaryValue": "",
+      "secondaryUnit": ""
+    }
+  },
+  "interestingFacts": {
+    "cuckooclock-origin-the-worlds-first-cuckoo-clocks-": {
+      "icon": "time",
+      "image": {
+        "storageRef": "partner-zones/pz-blackforest-2dt366/facts/cuckoo.jpg",
+        "imageSource": "Wikimedia Commons"
+      }
+    },
+    "floating-islands-lake-titisee-once-hosted-buoyant-": {
+      "icon": "water",
+      "image": {
+        "storageRef": "partner-zones/pz-blackforest-2dt366/facts/9-of-10-lake-titisee-black-forest-germany.jpg",
+        "imageSource": "Wikimedia Commons"
+      }
+    },
+    "black-name-early-travelers-saw-the-dense-spruce-st": {
+      "icon": "info",
+      "image": {
+        "storageRef": "",
+        "imageSource": ""
+      }
+    },
+    "thermal-springs-over-350-springs-emerge-here-baden": {
+      "icon": "water",
+      "image": {
+        "storageRef": "",
+        "imageSource": ""
+      }
+    }
+  },
+  "news": {},
+  "pois": {
+    "feldberg-summit": {
+      "type": "viewpoint",
+      "coords": [
+        47.8786,
+        8.0111
+      ],
+      "amenities": [
+        "benches"
+      ],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-blackforest-2dt366/pois/feldberg-summit/",
+        "images": {
+          "reiselfingen-feldberg": {
+            "filename": "reiselfingen-feldberg.jpeg",
+            "type": "secondary",
+            "imageSource": ""
+          }
+        }
+      }
+    },
+    "lake-titisee": {
+      "type": "overlook",
+      "coords": [
+        47.90911,
+        8.12852
+      ],
+      "amenities": [
+        "benches",
+        "parking"
+      ],
+      "gallery": {
+        "storagePrefix": "",
+        "images": {}
+      }
+    },
+    "triberg-waterfalls": {
+      "type": "waterfall",
+      "coords": [
+        47.9406,
+        8.2242
+      ],
+      "amenities": [],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-blackforest-2dt366/pois/triberg-waterfalls/",
+        "images": {
+          "triberger-wasserfall-im-naturpark-schwarzwald-mitt": {
+            "filename": "triberger-wasserfall-im-naturpark-schwarzwald-mitt.jpg",
+            "type": "secondary",
+            "imageSource": ""
+          }
+        }
+      }
+    },
+    "vogtsbauernhof-openair-museum": {
+      "type": "museum",
+      "coords": [
+        48.2639,
+        8.17698
+      ],
+      "amenities": [
+        "accessibility",
+        "benches",
+        "parking",
+        "restaurant"
+      ],
+      "gallery": {
+        "storagePrefix": "",
+        "images": {}
+      }
+    },
+    "schwarzwaldhochstrae-ruhestein": {
+      "type": "viewpoint",
+      "coords": [
+        0,
+        0
+      ],
+      "amenities": [],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-blackforest-2dt366/pois/schwarzwaldhochstrae-ruhestein/",
+        "images": {
+          "schwarzwaldhochstrasse-mummelsee": {
+            "filename": "schwarzwaldhochstrasse-mummelsee.jpeg",
+            "type": "secondary",
+            "imageSource": ""
+          }
+        }
+      }
+    }
+  },
+  "tours": {
+    "day-tour-titiseefeldberg-circuit": {
+      "duration": "6-8 hours",
+      "difficulty": "Easy",
+      "distance": "20+ miles",
+      "waypoints": {
+        "start-at-lake-titisee": {
+          "coords": [
+            47.90911,
+            8.12852
+          ],
+          "estimatedTime": 120,
+          "type": "start",
+          "images": []
+        },
+        "drive-to-the-feldberg": {
+          "coords": [
+            47.87861,
+            8.01111
+          ],
+          "estimatedTime": 120,
+          "type": "viewpoint",
+          "images": []
+        },
+        "sidetrip-to-todtnau-wasserfall": {
+          "coords": [
+            47.88,
+            7.903
+          ],
+          "estimatedTime": 120,
+          "type": "water",
+          "images": []
+        },
+        "return-via-the-schwarzwaldhochstrae": {
+          "coords": [
+            48.57687,
+            8.35522
+          ],
+          "estimatedTime": 0,
+          "type": "end",
+          "images": []
+        }
+      }
+    }
+  },
+  "translations": {
+    "en": {
+      "name": "The Black Forest (Schwarzwald)",
+      "region": "Southern Germany",
+      "description": "Stretching roughly 160 km from Pforzheim in the north to Waldshut in the south—and up to 60 km wide—the Black Forest is a densely wooded low‑mountain range in southwest Germany. Renowned for its towering firs, deep valleys, cuckoo‑clock villages and mineral springs, it blends rich folklore with vibrant outdoor life.",
+      "heroImage": {
+        "caption": "View of Lake Titi in the black forest",
+        "alt": ""
+      },
+      "stats": {
+        "total-area": {
+          "label": "Total area",
+          "description": "About 6,000 km² of rolling hills, steep slopes and plateaus."
+        },
+        "length": {
+          "label": "Length",
+          "description": "Roughly 160 km north–south from Pforzheim to Waldshut."
+        },
+        "width": {
+          "label": "Width",
+          "description": "Up to 60 km east–west between Freudenstadt and the Rhine valley."
+        },
+        "highest-point": {
+          "label": "Highest point",
+          "description": "Feldberg peak at 1,493 m above sea level"
+        },
+        "unesco-biosphere": {
+          "label": "UNESCO Biosphere",
+          "description": "Designated in 2017 to balance conservation with sustainable tourism and forestry."
+        }
+      },
+      "interestingFacts": {
+        "cuckooclock-origin-the-worlds-first-cuckoo-clocks-": {
+          "text": "Cuckoo‑clock origin: The world’s first cuckoo clocks were crafted here in the early 18th century, inspired by deep‑forest birdcalls.",
+          "image": {
+            "caption": "The worlds biggest Cuckoo Clock"
+          }
+        },
+        "floating-islands-lake-titisee-once-hosted-buoyant-": {
+          "text": "Floating islands: Lake Titisee once hosted buoyant mats of peat and moss so thick you could walk on them at the shoreline.",
+          "image": {
+            "caption": "Lake Titi in the black forest"
+          }
+        },
+        "black-name-early-travelers-saw-the-dense-spruce-st": {
+          "text": "“Black” name: Early travelers saw the dense spruce stands as an impenetrable dark mass—hence “Schwarzwald.”",
+          "image": {
+            "caption": ""
+          }
+        },
+        "thermal-springs-over-350-springs-emerge-here-baden": {
+          "text": "Thermal springs: Over 350 springs emerge here; Baden‑Baden’s Roman baths have drawn visitors for nearly 2,000 years.",
+          "image": {
+            "caption": ""
+          }
+        }
+      },
+      "historicalInfo": {
+        "text": "Formed over 300 million years ago during the Variscan orogeny, the Black Forest’s bedrock of gneiss and granite was sculpted by later glacial activity into cirque lakes and steep valleys. Beech and fir originally dominated its woodlands until medieval logging shifted much of the forest to spruce monocultures. Romans built forts and roads along its eastern edge (the “Upper Germanic‑Rhaetian Limes”) from the 1st to 3rd centuries AD, and from the 11th century onward silver, tin and iron mining fueled local economies around Schiltach and Baden‑Baden. By the 19th century, the Romantic movement and the opening of the Schwarzwaldhochstraße scenic road (1930s) transformed villages like Triberg and Titisee into sought‑after spa and leisure destinations. Today, conservation efforts aim to restore mixed native woodlands while balancing sustainable tourism under its UNESCO Biosphere Reserve status (designated 2017).",
+        "images": {
+          "monastery-st-georgen-in-the-black-forest-around-18": {
+            "caption": "Monastery St. Georgen in the black forest around 1824",
+            "alt": ""
+          }
+        }
+      },
+      "contact": {
+        "websiteLabel": "Website",
+        "phoneLabel": "Phone",
+        "emailLabel": "E-Mail",
+        "emergencyLabel": "",
+        "address": "Wiesentalstraße 5, 79115 Freiburg",
+        "hours": ""
+      },
+      "news": {},
+      "pois": {
+        "feldberg-summit": {
+          "title": "Feldberg Summit",
+          "description": "Germany’s highest Black Forest peak, offering panoramic Alpine vistas and alpine botanical gardens.",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": "",
+          "gallery": {
+            "images": {
+              "reiselfingen-feldberg": {
+                "caption": "The Feldberg"
+              }
+            }
+          }
+        },
+        "lake-titisee": {
+          "title": "Lake Titisee",
+          "description": "A glacial lake famed for clear waters, lakeside promenades and paddle‑boat rentals.",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": ""
+        },
+        "triberg-waterfalls": {
+          "title": "Triberg Waterfalls",
+          "description": "Among Germany’s highest waterfalls, cascading 163 m through a lush gorge.",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": "",
+          "gallery": {
+            "images": {
+              "triberger-wasserfall-im-naturpark-schwarzwald-mitt": {
+                "caption": "Image taken by Jürgen Vogt"
+              }
+            }
+          }
+        },
+        "vogtsbauernhof-openair-museum": {
+          "title": "Vogtsbauernhof Open‑Air Museum",
+          "description": "A living‑history museum showcasing traditional farmhouses, craft demonstrations and heritage breeds.",
+          "openingHours": "9am - 6pm",
+          "accessibility": "barrier-free",
+          "bestTimeToVisit": "",
+          "address": "Vogtsbauernhof 1, 77793 Gutach",
+          "phone": "07831 46793500"
+        },
+        "schwarzwaldhochstrae-ruhestein": {
+          "title": "Schwarzwaldhochstraße (Ruhestein)",
+          "description": "Scenic “High Road” near Ruhestein visitor centre, winding through heathlands and spruce woods.",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": "",
+          "gallery": {
+            "images": {
+              "schwarzwaldhochstrasse-mummelsee": {
+                "caption": "Wikimedia Commons"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "day-tour-titiseefeldberg-circuit": {
+          "name": "Day Tour: “Titisee–Feldberg Circuit”",
+          "description": "This is a day tour best taken by car. ",
+          "waypoints": {
+            "start-at-lake-titisee": {
+              "title": "Start at Lake Titisee",
+              "info": "rent a paddle boat or stroll the lakeside."
+            },
+            "drive-to-the-feldberg": {
+              "title": " Drive to the Feldberg",
+              "info": "Drive to the Feldberg summit parking, then hike to the peak."
+            },
+            "sidetrip-to-todtnau-wasserfall": {
+              "title": "Side‑trip to Todtnau Wasserfall",
+              "info": "A 15 min drive for a quick waterfall walk."
+            },
+            "return-via-the-schwarzwaldhochstrae": {
+              "title": "Return via the Schwarzwaldhochstraße",
+              "info": "Pausing at Ruhestein viewpoint for sunset."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Black Forest Quiz",
+        "description": "Test your knowledge about this historic region in the heart of Europe.",
+        "questions": {
+          "what-is-the-highest-peak-in-the-black-forest": {
+            "question": "What is the highest peak in the Black Forest?",
+            "explanation": {
+              "text": "The Feldberg is the highest point in the area.",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "Hornisgrinde",
+              "Feldberg",
+              "Mehliskopf",
+              "Schauinsland"
+            ]
+          },
+          "lake-titisee-is-best-known-for": {
+            "question": "Lake Titisee is best known for:",
+            "explanation": {
+              "text": "Try it out yourself, it is worth the time!",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "Thermal baths",
+              "Paddle‑boat rentals and clear glacial waters",
+              "Medieval fortress ruins",
+              "Alpine ski jumping"
+            ]
+          },
+          "the-black-forest-was-designated-a-unesco-biosphere": {
+            "question": "The Black Forest was designated a UNESCO Biosphere Reserve in:",
+            "explanation": {
+              "text": "It has only been designated a UNESCO Biosphere Reserve in 2017.",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "2005",
+              "2010",
+              "2017",
+              "2022"
+            ]
+          },
+          "triberg-waterfalls-drop-a-total-of": {
+            "question": "Triberg Waterfalls drop a total of:",
+            "explanation": {
+              "text": "It is one of the highest waterfalls in Germany.",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "112 m",
+              "134 m",
+              "163 m",
+              "179 m"
+            ]
+          },
+          "which-road-is-called-the-high-road-through-the-bla": {
+            "question": "Which road is called the “High Road” through the Black Forest?",
+            "explanation": {
+              "text": "You wont regret it.",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              " B31 (Schwarzwaldhochstraße)",
+              "A5 Autobahn",
+              "B500 (Schwarzwaldhochstraße)",
+              "A81 Autobahn"
+            ]
+          }
+        }
+      }
+    },
+    "it": {
+      "name": "La Foresta Nera (Schwarzwald)",
+      "region": "Germania meridionale",
+      "description": "Estendendosi per circa 160 km da Pforzheim a nord a Waldshut a sud, e larga fino a 60 km, la Foresta Nera è una catena montuosa bassa e fittamente boscosa nel sud-ovest della Germania. Rinomata per i suoi abeti imponenti, le valli profonde, i villaggi con gli orologi a cucù e le sorgenti minerali, unisce un ricco folklore a una vivace vita all'aria aperta.",
+      "heroImage": {
+        "caption": "Vista del lago Titisee nella Foresta Nera"
+      },
+      "stats": {
+        "total-area": {
+          "label": "Superficie totale",
+          "description": "Circa 6.000 km² di dolci colline, pendii ripidi e altopiani."
+        },
+        "length": {
+          "label": "Lunghezza",
+          "description": "Circa 160 km da nord a sud, da Pforzheim a Waldshut."
+        },
+        "width": {
+          "label": "Larghezza",
+          "description": "Fino a 60 km da est a ovest tra Freudenstadt e la valle del Reno."
+        },
+        "highest-point": {
+          "label": "Punto più alto",
+          "description": "Cima del Feldberg a 1.493 m sul livello del mare"
+        },
+        "unesco-biosphere": {
+          "label": "Biosfera UNESCO",
+          "description": "Designata nel 2017 per bilanciare la conservazione con il turismo sostenibile e la silvicoltura."
+        }
+      },
+      "interestingFacts": {
+        "cuckooclock-origin-the-worlds-first-cuckoo-clocks-": {
+          "text": "Origine dell'orologio a cucù: i primi orologi a cucù del mondo furono realizzati qui all'inizio del XVIII secolo, ispirati ai canti degli uccelli della foresta profonda.",
+          "image": {
+            "caption": "L'orologio a cucù più grande del mondo"
+          }
+        },
+        "floating-islands-lake-titisee-once-hosted-buoyant-": {
+          "text": "Isole galleggianti: il lago Titisee un tempo ospitava tappeti galleggianti di torba e muschio così spessi che si poteva camminare su di essi sulla riva.",
+          "image": {
+            "caption": "Lago Titisee nella Foresta Nera"
+          }
+        },
+        "black-name-early-travelers-saw-the-dense-spruce-st": {
+          "text": "Il nome \"Nera\": i primi viaggiatori vedevano le fitte abetaie come una massa scura e impenetrabile, da cui \"Schwarzwald\" (Foresta Nera)."
+        },
+        "thermal-springs-over-350-springs-emerge-here-baden": {
+          "text": "Sorgenti termali: qui sgorgano oltre 350 sorgenti; le terme romane di Baden-Baden attirano visitatori da quasi 2.000 anni."
+        }
+      },
+      "historicalInfo": {
+        "text": "Formatasi oltre 300 milioni di anni fa durante l'orogenesi varisica, la base rocciosa di gneiss e granito della Foresta Nera è stata modellata dalla successiva attività glaciale in laghi di circo e valli scoscese. In origine, faggi e abeti dominavano i suoi boschi, finché il disboscamento medievale non trasformò gran parte della foresta in monocolture di abete rosso. I Romani costruirono forti e strade lungo il suo margine orientale (il \"Limes germanico-retico superiore\") dal I al III secolo d.C., e dall'XI secolo in poi l'estrazione di argento, stagno e ferro alimentò le economie locali intorno a Schiltach e Baden-Baden. Nel XIX secolo, il movimento romantico e l'apertura della strada panoramica Schwarzwaldhochstraße (anni '30) trasformarono villaggi come Triberg e Titisee in ambite destinazioni termali e di svago. Oggi, gli sforzi di conservazione mirano a ripristinare i boschi nativi misti, bilanciando il turismo sostenibile sotto il suo status di Riserva della Biosfera UNESCO (designata nel 2017).",
+        "images": {
+          "monastery-st-georgen-in-the-black-forest-around-18": {
+            "caption": "Monastero di St. Georgen nella Foresta Nera intorno al 1824"
+          }
+        }
+      },
+      "contact": {
+        "websiteLabel": "Sito web",
+        "phoneLabel": "Telefono",
+        "emailLabel": "E-mail",
+        "address": "Wiesentalstraße 5, 79115 Freiburg"
+      },
+      "pois": {
+        "feldberg-summit": {
+          "title": "Cima del Feldberg",
+          "description": "La cima più alta della Germania nella Foresta Nera, che offre viste panoramiche sulle Alpi e giardini botanici alpini.",
+          "gallery": {
+            "images": {
+              "reiselfingen-feldberg": {
+                "caption": "Il Feldberg"
+              }
+            }
+          }
+        },
+        "lake-titisee": {
+          "title": "Lago Titisee",
+          "description": "Un lago glaciale famoso per le sue acque limpide, le passeggiate sul lungolago e il noleggio di pedalò."
+        },
+        "triberg-waterfalls": {
+          "title": "Cascate di Triberg",
+          "description": "Tra le cascate più alte della Germania, con un salto di 163 m attraverso una gola lussureggiante.",
+          "gallery": {
+            "images": {
+              "triberger-wasserfall-im-naturpark-schwarzwald-mitt": {
+                "caption": "Immagine scattata da Jürgen Vogt"
+              }
+            }
+          }
+        },
+        "vogtsbauernhof-openair-museum": {
+          "title": "Museo all'aperto di Vogtsbauernhof",
+          "description": "Un museo di storia vivente che espone fattorie tradizionali, dimostrazioni di artigianato e razze autoctone.",
+          "openingHours": "9:00 - 18:00",
+          "accessibility": "senza barriere architettoniche",
+          "address": "Vogtsbauernhof 1, 77793 Gutach",
+          "phone": "07831 46793500"
+        },
+        "schwarzwaldhochstrae-ruhestein": {
+          "title": "Schwarzwaldhochstraße (Ruhestein)",
+          "description": "Strada panoramica \"Strada Alta\" vicino al centro visitatori di Ruhestein, che si snoda tra brughiere e boschi di abeti rossi.",
+          "gallery": {
+            "images": {
+              "schwarzwaldhochstrasse-mummelsee": {
+                "caption": "Wikimedia Commons"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "day-tour-titiseefeldberg-circuit": {
+          "name": "Tour di un giorno: \"Circuito Titisee–Feldberg\"",
+          "description": "Questo è un tour di un giorno da fare preferibilmente in auto.",
+          "waypoints": {
+            "start-at-lake-titisee": {
+              "title": "Partenza dal lago Titisee",
+              "info": "noleggiate un pedalò o passeggiate sul lungolago."
+            },
+            "drive-to-the-feldberg": {
+              "title": "In auto fino al Feldberg",
+              "info": "Guidate fino al parcheggio della cima del Feldberg, poi fate un'escursione fino alla vetta."
+            },
+            "sidetrip-to-todtnau-wasserfall": {
+              "title": "Deviazione alle cascate di Todtnau",
+              "info": "Un viaggio in auto di 15 minuti per una breve passeggiata alle cascate."
+            },
+            "return-via-the-schwarzwaldhochstrae": {
+              "title": "Ritorno tramite la Schwarzwaldhochstraße",
+              "info": "Sosta al punto panoramico di Ruhestein per il tramonto."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Quiz sulla Foresta Nera",
+        "description": "Metti alla prova le tue conoscenze su questa regione storica nel cuore dell'Europa.",
+        "questions": {
+          "what-is-the-highest-peak-in-the-black-forest": {
+            "question": "Qual è la cima più alta della Foresta Nera?",
+            "options": [
+              "Hornisgrinde",
+              "Feldberg",
+              "Mehliskopf",
+              "Schauinsland"
+            ],
+            "explanation": {
+              "text": "Il Feldberg è il punto più alto della zona."
+            }
+          },
+          "lake-titisee-is-best-known-for": {
+            "question": "Il lago Titisee è famoso soprattutto per:",
+            "options": [
+              "Bagni termali",
+              "Noleggio di pedalò e acque glaciali limpide",
+              "Rovine di fortezze medievali",
+              "Salto con gli sci alpino"
+            ],
+            "explanation": {
+              "text": "Provalo tu stesso, ne vale la pena!"
+            }
+          },
+          "the-black-forest-was-designated-a-unesco-biosphere": {
+            "question": "La Foresta Nera è stata designata Riserva della Biosfera UNESCO nel:",
+            "options": [
+              "2005",
+              "2010",
+              "2017",
+              "2022"
+            ],
+            "explanation": {
+              "text": "È stata designata Riserva della Biosfera UNESCO solo nel 2017."
+            }
+          },
+          "triberg-waterfalls-drop-a-total-of": {
+            "question": "Le cascate di Triberg hanno un dislivello totale di:",
+            "options": [
+              "112 m",
+              "134 m",
+              "163 m",
+              "179 m"
+            ],
+            "explanation": {
+              "text": "È una delle cascate più alte della Germania."
+            }
+          },
+          "which-road-is-called-the-high-road-through-the-bla": {
+            "question": "Quale strada è chiamata la \"Strada Alta\" attraverso la Foresta Nera?",
+            "options": [
+              "B31 (Schwarzwaldhochstraße)",
+              "Autostrada A5",
+              "B500 (Schwarzwaldhochstraße)",
+              "Autostrada A81"
+            ],
+            "explanation": {
+              "text": "Non te ne pentirai."
+            }
+          }
+        }
+      }
+    },
+    "de": {
+      "name": "Der Schwarzwald",
+      "region": "Süddeutschland",
+      "description": "Der Schwarzwald erstreckt sich über etwa 160 km von Pforzheim im Norden bis Waldshut im Süden und ist bis zu 60 km breit. Er ist ein dicht bewaldetes Mittelgebirge im Südwesten Deutschlands. Bekannt für seine hoch aufragenden Tannen, tiefen Täler, Kuckucksuhr-Dörfer und Mineralquellen, verbindet er reiche Folklore mit einem pulsierenden Leben im Freien.",
+      "heroImage": {
+        "caption": "Blick auf den Titisee im Schwarzwald"
+      },
+      "stats": {
+        "total-area": {
+          "label": "Gesamtfläche",
+          "description": "Etwa 6.000 km² sanfte Hügel, steile Hänge und Hochebenen."
+        },
+        "length": {
+          "label": "Länge",
+          "description": "Etwa 160 km in Nord-Süd-Richtung von Pforzheim bis Waldshut."
+        },
+        "width": {
+          "label": "Breite",
+          "description": "Bis zu 60 km in Ost-West-Richtung zwischen Freudenstadt und dem Rheintal."
+        },
+        "highest-point": {
+          "label": "Höchster Punkt",
+          "description": "Feldberggipfel auf 1.493 m über dem Meeresspiegel"
+        },
+        "unesco-biosphere": {
+          "label": "UNESCO-Biosphäre",
+          "description": "2017 ausgewiesen, um den Naturschutz mit nachhaltigem Tourismus und Forstwirtschaft in Einklang zu bringen."
+        }
+      },
+      "interestingFacts": {
+        "cuckooclock-origin-the-worlds-first-cuckoo-clocks-": {
+          "text": "Ursprung der Kuckucksuhr: Die ersten Kuckucksuhren der Welt wurden hier im frühen 18. Jahrhundert gefertigt, inspiriert von den Vogelrufen aus den tiefen Wäldern.",
+          "image": {
+            "caption": "Die größte Kuckucksuhr der Welt"
+          }
+        },
+        "floating-islands-lake-titisee-once-hosted-buoyant-": {
+          "text": "Schwimmende Inseln: Auf dem Titisee gab es einst schwimmende Matten aus Torf und Moos, die so dick waren, dass man am Ufer darauf laufen konnte.",
+          "image": {
+            "caption": "Der Titisee im Schwarzwald"
+          }
+        },
+        "black-name-early-travelers-saw-the-dense-spruce-st": {
+          "text": "Der Name „Schwarzwald“: Frühe Reisende sahen die dichten Fichtenbestände als undurchdringliche, dunkle Masse – daher „Schwarzwald“."
+        },
+        "thermal-springs-over-350-springs-emerge-here-baden": {
+          "text": "Thermalquellen: Über 350 Quellen entspringen hier; die römischen Bäder von Baden-Baden ziehen seit fast 2.000 Jahren Besucher an."
+        }
+      },
+      "historicalInfo": {
+        "text": "Das Grundgebirge des Schwarzwaldes aus Gneis und Granit, das vor über 300 Millionen Jahren während der Variszischen Orogenese entstand, wurde durch spätere Gletschertätigkeit zu Karseen und steilen Tälern geformt. Ursprünglich dominierten Buchen und Tannen seine Wälder, bis die mittelalterliche Holzfällerei einen Großteil des Waldes in Fichten-Monokulturen verwandelte. Vom 1. bis zum 3. Jahrhundert n. Chr. errichteten die Römer Festungen und Straßen entlang seiner Ostgrenze (dem „Obergermanisch-Raetischen Limes“), und ab dem 11. Jahrhundert beflügelte der Abbau von Silber, Zinn und Eisen die lokale Wirtschaft um Schiltach und Baden-Baden. Im 19. Jahrhundert verwandelten die Romantik und die Eröffnung der Schwarzwaldhochstraße (1930er Jahre) Dörfer wie Triberg und Titisee in begehrte Kur- und Erholungsorte. Heute zielen Naturschutzmaßnahmen darauf ab, gemischte einheimische Wälder wiederherzustellen und gleichzeitig den nachhaltigen Tourismus im Rahmen seines UNESCO-Biosphärenreservat-Status (ausgewiesen 2017) zu fördern.",
+        "images": {
+          "monastery-st-georgen-in-the-black-forest-around-18": {
+            "caption": "Kloster St. Georgen im Schwarzwald um 1824"
+          }
+        }
+      },
+      "contact": {
+        "websiteLabel": "Webseite",
+        "phoneLabel": "Telefon",
+        "emailLabel": "E-Mail",
+        "address": "Wiesentalstraße 5, 79115 Freiburg"
+      },
+      "pois": {
+        "feldberg-summit": {
+          "title": "Feldberggipfel",
+          "description": "Deutschlands höchster Schwarzwaldgipfel, der Panoramablicke auf die Alpen und alpine botanische Gärten bietet.",
+          "gallery": {
+            "images": {
+              "reiselfingen-feldberg": {
+                "caption": "Der Feldberg"
+              }
+            }
+          }
+        },
+        "lake-titisee": {
+          "title": "Titisee",
+          "description": "Ein Gletschersee, berühmt für sein klares Wasser, seine Uferpromenaden und den Tretbootverleih."
+        },
+        "triberg-waterfalls": {
+          "title": "Triberger Wasserfälle",
+          "description": "Zu den höchsten Wasserfällen Deutschlands, die 163 m tief durch eine üppige Schlucht stürzen.",
+          "gallery": {
+            "images": {
+              "triberger-wasserfall-im-naturpark-schwarzwald-mitt": {
+                "caption": "Bild aufgenommen von Jürgen Vogt"
+              }
+            }
+          }
+        },
+        "vogtsbauernhof-openair-museum": {
+          "title": "Freilichtmuseum Vogtsbauernhof",
+          "description": "Ein Freilichtmuseum, das traditionelle Bauernhäuser, Handwerksvorführungen und alte Haustierrassen zeigt.",
+          "openingHours": "9:00 - 18:00 Uhr",
+          "accessibility": "barrierefrei",
+          "address": "Vogtsbauernhof 1, 77793 Gutach",
+          "phone": "07831 46793500"
+        },
+        "schwarzwaldhochstrae-ruhestein": {
+          "title": "Schwarzwaldhochstraße (Ruhestein)",
+          "description": "Malerische „Hochstraße“ in der Nähe des Besucherzentrums Ruhestein, die sich durch Heidelandschaften und Fichtenwälder schlängelt.",
+          "gallery": {
+            "images": {
+              "schwarzwaldhochstrasse-mummelsee": {
+                "caption": "Wikimedia Commons"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "day-tour-titiseefeldberg-circuit": {
+          "name": "Tagestour: „Rundkurs Titisee–Feldberg“",
+          "description": "Dies ist eine Tagestour, die am besten mit dem Auto unternommen wird.",
+          "waypoints": {
+            "start-at-lake-titisee": {
+              "title": "Start am Titisee",
+              "info": "mieten Sie ein Tretboot oder spazieren Sie am Seeufer entlang."
+            },
+            "drive-to-the-feldberg": {
+              "title": "Fahrt zum Feldberg",
+              "info": "Fahren Sie zum Parkplatz am Feldberggipfel und wandern Sie dann zum Gipfel."
+            },
+            "sidetrip-to-todtnau-wasserfall": {
+              "title": "Abstecher zum Todtnauer Wasserfall",
+              "info": "Eine 15-minütige Fahrt für einen kurzen Spaziergang zum Wasserfall."
+            },
+            "return-via-the-schwarzwaldhochstrae": {
+              "title": "Rückkehr über die Schwarzwaldhochstraße",
+              "info": "Pause am Aussichtspunkt Ruhestein zum Sonnenuntergang."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Schwarzwald-Quiz",
+        "description": "Testen Sie Ihr Wissen über diese historische Region im Herzen Europas.",
+        "questions": {
+          "what-is-the-highest-peak-in-the-black-forest": {
+            "question": "Was ist der höchste Gipfel im Schwarzwald?",
+            "options": [
+              "Hornisgrinde",
+              "Feldberg",
+              "Mehliskopf",
+              "Schauinsland"
+            ],
+            "explanation": {
+              "text": "Der Feldberg ist der höchste Punkt in der Region."
+            }
+          },
+          "lake-titisee-is-best-known-for": {
+            "question": "Der Titisee ist am besten bekannt für:",
+            "options": [
+              "Thermalbäder",
+              "Tretbootverleih und klares Gletscherwasser",
+              "Mittelalterliche Festungsruinen",
+              "Alpines Skispringen"
+            ],
+            "explanation": {
+              "text": "Probieren Sie es selbst aus, es lohnt sich!"
+            }
+          },
+          "the-black-forest-was-designated-a-unesco-biosphere": {
+            "question": "Der Schwarzwald wurde zum UNESCO-Biosphärenreservat ernannt im Jahr:",
+            "options": [
+              "2005",
+              "2010",
+              "2017",
+              "2022"
+            ],
+            "explanation": {
+              "text": "Er wurde erst 2017 zum UNESCO-Biosphärenreservat ernannt."
+            }
+          },
+          "triberg-waterfalls-drop-a-total-of": {
+            "question": "Die Triberger Wasserfälle haben eine Gesamthöhe von:",
+            "options": [
+              "112 m",
+              "134 m",
+              "163 m",
+              "179 m"
+            ],
+            "explanation": {
+              "text": "Es ist einer der höchsten Wasserfälle in Deutschland."
+            }
+          },
+          "which-road-is-called-the-high-road-through-the-bla": {
+            "question": "Welche Straße wird als „Hochstraße“ durch den Schwarzwald bezeichnet?",
+            "options": [
+              "B31 (Schwarzwaldhochstraße)",
+              "A5 Autobahn",
+              "B500 (Schwarzwaldhochstraße)",
+              "A81 Autobahn"
+            ],
+            "explanation": {
+              "text": "Sie werden es nicht bereuen."
+            }
+          }
+        }
+      }
+    },
+    "es": {
+      "name": "La Selva Negra (Schwarzwald)",
+      "region": "Sur de Alemania",
+      "description": "Con una extensión de aproximadamente 160 km desde Pforzheim en el norte hasta Waldshut en el sur, y hasta 60 km de ancho, la Selva Negra es una cordillera de baja montaña densamente arbolada en el suroeste de Alemania. Famosa por sus imponentes abetos, profundos valles, pueblos de relojes de cuco y manantiales minerales, combina un rico folclore con una vibrante vida al aire libre.",
+      "heroImage": {
+        "caption": "Vista del lago Titi en la Selva Negra"
+      },
+      "stats": {
+        "total-area": {
+          "label": "Superficie total",
+          "description": "Unos 6.000 km² de colinas, laderas empinadas y mesetas."
+        },
+        "length": {
+          "label": "Longitud",
+          "description": "Aproximadamente 160 km de norte a sur, desde Pforzheim hasta Waldshut."
+        },
+        "width": {
+          "label": "Ancho",
+          "description": "Hasta 60 km de este a oeste, entre Freudenstadt y el valle del Rin."
+        },
+        "highest-point": {
+          "label": "Punto más alto",
+          "description": "Pico Feldberg a 1.493 m sobre el nivel del mar"
+        },
+        "unesco-biosphere": {
+          "label": "Biosfera de la UNESCO",
+          "description": "Designada en 2017 para equilibrar la conservación con el turismo sostenible y la silvicultura."
+        }
+      },
+      "interestingFacts": {
+        "cuckooclock-origin-the-worlds-first-cuckoo-clocks-": {
+          "text": "Origen del reloj de cuco: los primeros relojes de cuco del mundo se fabricaron aquí a principios del siglo XVIII, inspirados en el canto de los pájaros del bosque profundo.",
+          "image": {
+            "caption": "El reloj de cuco más grande del mundo"
+          }
+        },
+        "floating-islands-lake-titisee-once-hosted-buoyant-": {
+          "text": "Islas flotantes: el lago Titisee albergó en su día alfombras flotantes de turba y musgo tan gruesas que se podía caminar sobre ellas en la orilla.",
+          "image": {
+            "caption": "Lago Titi en la Selva Negra"
+          }
+        },
+        "black-name-early-travelers-saw-the-dense-spruce-st": {
+          "text": "El nombre \"Negra\": los primeros viajeros veían los densos bosques de abetos como una masa oscura e impenetrable, de ahí \"Schwarzwald\" (Selva Negra)."
+        },
+        "thermal-springs-over-350-springs-emerge-here-baden": {
+          "text": "Manantiales termales: aquí brotan más de 350 manantiales; los baños romanos de Baden-Baden atraen visitantes desde hace casi 2.000 años."
+        }
+      },
+      "historicalInfo": {
+        "text": "Formada hace más de 300 millones de años durante la orogenia varisca, la base de gneis y granito de la Selva Negra fue esculpida por la posterior actividad glaciar en lagos de circo y valles escarpados. Originalmente, las hayas y los abetos dominaban sus bosques hasta que la tala medieval transformó gran parte del bosque en monocultivos de abeto rojo. Los romanos construyeron fuertes y calzadas a lo largo de su borde oriental (el \"Limes de la Alta Germania-Retia\") entre los siglos I y III d. C., y a partir del siglo XI, la minería de plata, estaño y hierro impulsó las economías locales en torno a Schiltach y Baden-Baden. En el siglo XIX, el movimiento romántico y la apertura de la carretera panorámica Schwarzwaldhochstraße (década de 1930) transformaron pueblos como Triberg y Titisee en cotizados destinos de balneario y ocio. Hoy en día, los esfuerzos de conservación tienen como objetivo restaurar los bosques nativos mixtos, equilibrando el turismo sostenible bajo su estatus de Reserva de la Biosfera de la UNESCO (designada en 2017).",
+        "images": {
+          "monastery-st-georgen-in-the-black-forest-around-18": {
+            "caption": "Monasterio de St. Georgen en la Selva Negra, hacia 1824"
+          }
+        }
+      },
+      "contact": {
+        "websiteLabel": "Sitio web",
+        "phoneLabel": "Teléfono",
+        "emailLabel": "Correo electrónico",
+        "address": "Wiesentalstraße 5, 79115 Freiburg"
+      },
+      "pois": {
+        "feldberg-summit": {
+          "title": "Cima del Feldberg",
+          "description": "El pico más alto de la Selva Negra de Alemania, que ofrece vistas panorámicas de los Alpes y jardines botánicos alpinos.",
+          "gallery": {
+            "images": {
+              "reiselfingen-feldberg": {
+                "caption": "El Feldberg"
+              }
+            }
+          }
+        },
+        "lake-titisee": {
+          "title": "Lago Titisee",
+          "description": "Un lago glaciar famoso por sus aguas cristalinas, sus paseos junto al lago y el alquiler de botes de remos."
+        },
+        "triberg-waterfalls": {
+          "title": "Cascadas de Triberg",
+          "description": "Entre las cascadas más altas de Alemania, con una caída de 163 m a través de un frondoso desfiladero.",
+          "gallery": {
+            "images": {
+              "triberger-wasserfall-im-naturpark-schwarzwald-mitt": {
+                "caption": "Imagen tomada por Jürgen Vogt"
+              }
+            }
+          }
+        },
+        "vogtsbauernhof-openair-museum": {
+          "title": "Museo al aire libre de Vogtsbauernhof",
+          "description": "Un museo de historia viva que muestra granjas tradicionales, demostraciones de artesanía y razas autóctonas.",
+          "openingHours": "9:00 - 18:00",
+          "accessibility": "sin barreras",
+          "address": "Vogtsbauernhof 1, 77793 Gutach",
+          "phone": "07831 46793500"
+        },
+        "schwarzwaldhochstrae-ruhestein": {
+          "title": "Schwarzwaldhochstraße (Ruhestein)",
+          "description": "Pintoresca \"Carretera Alta\" cerca del centro de visitantes de Ruhestein, que serpentea a través de brezales y bosques de abetos.",
+          "gallery": {
+            "images": {
+              "schwarzwaldhochstrasse-mummelsee": {
+                "caption": "Wikimedia Commons"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "day-tour-titiseefeldberg-circuit": {
+          "name": "Excursión de un día: \"Circuito Titisee–Feldberg\"",
+          "description": "Esta es una excursión de un día que es mejor hacer en coche.",
+          "waypoints": {
+            "start-at-lake-titisee": {
+              "title": "Comienzo en el lago Titisee",
+              "info": "alquile un bote de remos o pasee por la orilla del lago."
+            },
+            "drive-to-the-feldberg": {
+              "title": "Conduzca hasta el Feldberg",
+              "info": "Conduzca hasta el aparcamiento de la cumbre del Feldberg y luego camine hasta la cima."
+            },
+            "sidetrip-to-todtnau-wasserfall": {
+              "title": "Desvío a la cascada de Todtnau",
+              "info": "Un trayecto de 15 minutos en coche para un paseo rápido por la cascada."
+            },
+            "return-via-the-schwarzwaldhochstrae": {
+              "title": "Regreso por la Schwarzwaldhochstraße",
+              "info": "Haciendo una pausa en el mirador de Ruhestein para ver el atardecer."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Cuestionario de la Selva Negra",
+        "description": "Pon a prueba tus conocimientos sobre esta histórica región en el corazón de Europa.",
+        "questions": {
+          "what-is-the-highest-peak-in-the-black-forest": {
+            "question": "¿Cuál es el pico más alto de la Selva Negra?",
+            "options": [
+              "Hornisgrinde",
+              "Feldberg",
+              "Mehliskopf",
+              "Schauinsland"
+            ],
+            "explanation": {
+              "text": "El Feldberg es el punto más alto de la zona."
+            }
+          },
+          "lake-titisee-is-best-known-for": {
+            "question": "El lago Titisee es más conocido por:",
+            "options": [
+              "Baños termales",
+              "Alquiler de botes de remos y aguas glaciares cristalinas",
+              "Ruinas de fortalezas medievales",
+              "Salto de esquí alpino"
+            ],
+            "explanation": {
+              "text": "¡Pruébelo usted mismo, vale la pena!"
+            }
+          },
+          "the-black-forest-was-designated-a-unesco-biosphere": {
+            "question": "La Selva Negra fue designada Reserva de la Biosfera de la UNESCO en:",
+            "options": [
+              "2005",
+              "2010",
+              "2017",
+              "2022"
+            ],
+            "explanation": {
+              "text": "Solo fue designada Reserva de la Biosfera de la UNESCO en 2017."
+            }
+          },
+          "triberg-waterfalls-drop-a-total-of": {
+            "question": "Las cascadas de Triberg tienen una caída total de:",
+            "options": [
+              "112 m",
+              "134 m",
+              "163 m",
+              "179 m"
+            ],
+            "explanation": {
+              "text": "Es una de las cascadas más altas de Alemania."
+            }
+          },
+          "which-road-is-called-the-high-road-through-the-bla": {
+            "question": "¿Qué carretera se conoce como la \"Carretera Alta\" a través de la Selva Negra?",
+            "options": [
+              "B31 (Schwarzwaldhochstraße)",
+              "Autopista A5",
+              "B500 (Schwarzwaldhochstraße)",
+              "Autopista A81"
+            ],
+            "explanation": {
+              "text": "No se arrepentirá."
+            }
+          }
+        }
+      }
+    },
+    "pt": {
+      "name": "A Floresta Negra (Schwarzwald)",
+      "region": "Sul da Alemanha",
+      "description": "Estendendo-se por aproximadamente 160 km de Pforzheim, no norte, a Waldshut, no sul — e com até 60 km de largura — a Floresta Negra é uma cordilheira de baixa altitude e densamente arborizada no sudoeste da Alemanha. Famosa pelos seus abetos imponentes, vales profundos, aldeias de relógios de cuco e nascentes minerais, combina um rico folclore com uma vida vibrante ao ar livre.",
+      "heroImage": {
+        "caption": "Vista do Lago Titi na Floresta Negra"
+      },
+      "stats": {
+        "total-area": {
+          "label": "Área total",
+          "description": "Cerca de 6.000 km² de colinas ondulantes, encostas íngremes e planaltos."
+        },
+        "length": {
+          "label": "Comprimento",
+          "description": "Aproximadamente 160 km de norte a sul, de Pforzheim a Waldshut."
+        },
+        "width": {
+          "label": "Largura",
+          "description": "Até 60 km de leste a oeste, entre Freudenstadt e o vale do Reno."
+        },
+        "highest-point": {
+          "label": "Ponto mais alto",
+          "description": "Pico Feldberg a 1.493 m acima do nível do mar"
+        },
+        "unesco-biosphere": {
+          "label": "Biosfera da UNESCO",
+          "description": "Designada em 2017 para equilibrar a conservação com o turismo sustentável e a silvicultura."
+        }
+      },
+      "interestingFacts": {
+        "cuckooclock-origin-the-worlds-first-cuckoo-clocks-": {
+          "text": "Origem do relógio de cuco: os primeiros relógios de cuco do mundo foram fabricados aqui no início do século XVIII, inspirados nos cantos dos pássaros da floresta profunda.",
+          "image": {
+            "caption": "O maior relógio de cuco do mundo"
+          }
+        },
+        "floating-islands-lake-titisee-once-hosted-buoyant-": {
+          "text": "Ilhas flutuantes: O Lago Titisee já abrigou tapetes flutuantes de turfa e musgo tão espessos que se podia caminhar sobre eles na margem.",
+          "image": {
+            "caption": "Lago Titi na Floresta Negra"
+          }
+        },
+        "black-name-early-travelers-saw-the-dense-spruce-st": {
+          "text": "O nome \"Negra\": os primeiros viajantes viam as densas florestas de abetos como uma massa escura e impenetrável — daí \"Schwarzwald\" (Floresta Negra)."
+        },
+        "thermal-springs-over-350-springs-emerge-here-baden": {
+          "text": "Nascentes termais: mais de 350 nascentes emergem aqui; os banhos romanos de Baden-Baden atraem visitantes há quase 2.000 anos."
+        }
+      },
+      "historicalInfo": {
+        "text": "Formada há mais de 300 milhões de anos durante a orogenia varisca, a base rochosa de gnaisse e granito da Floresta Negra foi esculpida pela atividade glacial posterior em lagos de circo e vales íngremes. Originalmente, faias e abetos dominavam suas matas até que a exploração madeireira medieval transformou grande parte da floresta em monoculturas de abeto. Os romanos construíram fortes e estradas ao longo da sua borda oriental (o \"Limes Germânico-Rético Superior\") dos séculos I a III d.C., e a partir do século XI, a mineração de prata, estanho e ferro alimentou as economias locais em torno de Schiltach e Baden-Baden. No século XIX, o movimento romântico e a abertura da estrada panorâmica Schwarzwaldhochstraße (década de 1930) transformaram aldeias como Triberg e Titisee em cobiçados destinos de spa e lazer. Hoje, os esforços de conservação visam restaurar as matas nativas mistas, equilibrando o turismo sustentável sob o seu estatuto de Reserva da Biosfera da UNESCO (designada em 2017).",
+        "images": {
+          "monastery-st-georgen-in-the-black-forest-around-18": {
+            "caption": "Mosteiro de St. Georgen na Floresta Negra, por volta de 1824"
+          }
+        }
+      },
+      "contact": {
+        "websiteLabel": "Site",
+        "phoneLabel": "Telefone",
+        "emailLabel": "E-mail",
+        "address": "Wiesentalstraße 5, 79115 Freiburg"
+      },
+      "pois": {
+        "feldberg-summit": {
+          "title": "Cume do Feldberg",
+          "description": "O pico mais alto da Floresta Negra na Alemanha, oferecendo vistas panorâmicas alpinas e jardins botânicos alpinos.",
+          "gallery": {
+            "images": {
+              "reiselfingen-feldberg": {
+                "caption": "O Feldberg"
+              }
+            }
+          }
+        },
+        "lake-titisee": {
+          "title": "Lago Titisee",
+          "description": "Um lago glacial famoso por suas águas claras, passeios à beira do lago e aluguel de pedalinhos."
+        },
+        "triberg-waterfalls": {
+          "title": "Cascatas de Triberg",
+          "description": "Entre as cascatas mais altas da Alemanha, caindo 163 m por um desfiladeiro exuberante.",
+          "gallery": {
+            "images": {
+              "triberger-wasserfall-im-naturpark-schwarzwald-mitt": {
+                "caption": "Imagem tirada por Jürgen Vogt"
+              }
+            }
+          }
+        },
+        "vogtsbauernhof-openair-museum": {
+          "title": "Museu ao Ar Livre de Vogtsbauernhof",
+          "description": "Um museu de história viva que exibe casas de fazenda tradicionais, demonstrações de artesanato e raças de património.",
+          "openingHours": "9h - 18h",
+          "accessibility": "sem barreiras",
+          "address": "Vogtsbauernhof 1, 77793 Gutach",
+          "phone": "07831 46793500"
+        },
+        "schwarzwaldhochstrae-ruhestein": {
+          "title": "Schwarzwaldhochstraße (Ruhestein)",
+          "description": "Estrada panorâmica \"Estrada Alta\" perto do centro de visitantes de Ruhestein, serpenteando por charnecas e bosques de abetos.",
+          "gallery": {
+            "images": {
+              "schwarzwaldhochstrasse-mummelsee": {
+                "caption": "Wikimedia Commons"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "day-tour-titiseefeldberg-circuit": {
+          "name": "Passeio de um dia: “Circuito Titisee–Feldberg”",
+          "description": "Este é um passeio de um dia que é melhor fazer de carro.",
+          "waypoints": {
+            "start-at-lake-titisee": {
+              "title": "Comece no Lago Titisee",
+              "info": "alugue um pedalinho ou passeie à beira do lago."
+            },
+            "drive-to-the-feldberg": {
+              "title": "Dirija até o Feldberg",
+              "info": "Dirija até o estacionamento do cume do Feldberg e, em seguida, caminhe até o pico."
+            },
+            "sidetrip-to-todtnau-wasserfall": {
+              "title": "Desvio para a Cascata de Todtnau",
+              "info": "Uma viagem de 15 minutos de carro para uma caminhada rápida até a cachoeira."
+            },
+            "return-via-the-schwarzwaldhochstrae": {
+              "title": "Retorno pela Schwarzwaldhochstraße",
+              "info": "Pausando no mirante de Ruhestein para o pôr do sol."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Quiz da Floresta Negra",
+        "description": "Teste seus conhecimentos sobre esta região histórica no coração da Europa.",
+        "questions": {
+          "what-is-the-highest-peak-in-the-black-forest": {
+            "question": "Qual é o pico mais alto da Floresta Negra?",
+            "options": [
+              "Hornisgrinde",
+              "Feldberg",
+              "Mehliskopf",
+              "Schauinsland"
+            ],
+            "explanation": {
+              "text": "O Feldberg é o ponto mais alto da área."
+            }
+          },
+          "lake-titisee-is-best-known-for": {
+            "question": "O Lago Titisee é mais conhecido por:",
+            "options": [
+              "Banhos termais",
+              "Aluguel de pedalinhos e águas glaciais cristalinas",
+              "Ruínas de fortalezas medievais",
+              "Salto de esqui alpino"
+            ],
+            "explanation": {
+              "text": "Experimente você mesmo, vale a pena!"
+            }
+          },
+          "the-black-forest-was-designated-a-unesco-biosphere": {
+            "question": "A Floresta Negra foi designada Reserva da Biosfera da UNESCO em:",
+            "options": [
+              "2005",
+              "2010",
+              "2017",
+              "2022"
+            ],
+            "explanation": {
+              "text": "Só foi designada Reserva da Biosfera da UNESCO em 2017."
+            }
+          },
+          "triberg-waterfalls-drop-a-total-of": {
+            "question": "As Cascatas de Triberg têm uma queda total de:",
+            "options": [
+              "112 m",
+              "134 m",
+              "163 m",
+              "179 m"
+            ],
+            "explanation": {
+              "text": "É uma das cascatas mais altas da Alemanha."
+            }
+          },
+          "which-road-is-called-the-high-road-through-the-bla": {
+            "question": "Qual estrada é chamada de \"Estrada Alta\" através da Floresta Negra?",
+            "options": [
+              "B31 (Schwarzwaldhochstraße)",
+              "Autoestrada A5",
+              "B500 (Schwarzwaldhochstraße)",
+              "Autoestrada A81"
+            ],
+            "explanation": {
+              "text": "Você não se arrependerá."
+            }
+          }
+        }
+      }
+    },
+    "ja": {
+      "name": "黒い森 (シュヴァルツヴァルト)",
+      "region": "南ドイツ",
+      "description": "北のプフォルツハイムから南のヴァルツフートまで約160km、幅は最大60kmにわたる黒い森は、ドイツ南西部に位置する樹木が密集した低山脈です。そびえ立つモミの木、深い谷、鳩時計の村、鉱泉で知られ、豊かな民間伝承と活気あるアウトドアライフが融合しています。",
+      "heroImage": {
+        "caption": "黒い森のティティ湖の眺め"
+      },
+      "stats": {
+        "total-area": {
+          "label": "総面積",
+          "description": "なだらかな丘、急斜面、高原が広がる約6,000平方キロメートル。"
+        },
+        "length": {
+          "label": "長さ",
+          "description": "プフォルツハイムからヴァルツフートまで南北に約160km。"
+        },
+        "width": {
+          "label": "幅",
+          "description": "フロイデンシュタットとライン渓谷の間で東西に最大60km。"
+        },
+        "highest-point": {
+          "label": "最高地点",
+          "description": "フェルトベルク山頂、海抜1,493m"
+        },
+        "unesco-biosphere": {
+          "label": "ユネスコ生物圏",
+          "description": "2017年に、保護と持続可能な観光・林業とのバランスをとるために指定されました。"
+        }
+      },
+      "interestingFacts": {
+        "cuckooclock-origin-the-worlds-first-cuckoo-clocks-": {
+          "text": "鳩時計の起源：世界初の鳩時計は、18世紀初頭にここで作られました。深い森の鳥のさえずりに着想を得ています。",
+          "image": {
+            "caption": "世界最大の鳩時計"
+          }
+        },
+        "floating-islands-lake-titisee-once-hosted-buoyant-": {
+          "text": "浮島：ティティ湖にはかつて、岸辺を歩けるほど厚い泥炭と苔の浮遊マットがありました。",
+          "image": {
+            "caption": "黒い森のティティ湖"
+          }
+        },
+        "black-name-early-travelers-saw-the-dense-spruce-st": {
+          "text": "「黒い」森という名前の由来：昔の旅行者たちは、密集したトウヒの林を侵入不可能な暗い塊と見ていたため、「シュヴァルツヴァルト（黒い森）」と名付けられました。"
+        },
+        "thermal-springs-over-350-springs-emerge-here-baden": {
+          "text": "温泉：ここでは350以上の泉が湧き出ており、バーデン・バーデンのローマ浴場は2000年近くにわたって訪問者を引きつけています。"
+        }
+      },
+      "historicalInfo": {
+        "text": "3億年以上前のヴァリスカン造山運動で形成された黒い森の片麻岩と花崗岩の基盤岩は、その後の氷河活動によって圏谷湖や急峻な谷に形作られました。元々はブナとモミが森林を支配していましたが、中世の伐採により森林の多くがトウヒの単一栽培林に変わりました。ローマ人は紀元1世紀から3世紀にかけて、その東端（「オーバーゲルマニッシュ・レティシャー・リーメス」）に沿って砦や道路を建設し、11世紀以降はシルタッハやバーデン・バーデンの周辺で銀、錫、鉄の採掘が地域経済を支えました。19世紀になると、ロマン主義運動とシュヴァルツヴァルト高地道路（1930年代）の開通により、トリベルクやティティゼーのような村は人気の温泉地やレジャー地へと変貌しました。今日では、ユネスコ生物圏保存地域（2017年指定）の地位の下で、持続可能な観光のバランスを取りながら、混合した原生林を復元する保全活動が行われています。",
+        "images": {
+          "monastery-st-georgen-in-the-black-forest-around-18": {
+            "caption": "1824年頃の黒い森のザンクト・ゲオルゲン修道院"
+          }
+        }
+      },
+      "contact": {
+        "websiteLabel": "ウェブサイト",
+        "phoneLabel": "電話",
+        "emailLabel": "メール",
+        "address": "Wiesentalstraße 5, 79115 Freiburg"
+      },
+      "pois": {
+        "feldberg-summit": {
+          "title": "フェルトベルク山頂",
+          "description": "ドイツの黒い森で最も高い山頂で、アルプスのパノラマビューと高山植物園が楽しめます。",
+          "gallery": {
+            "images": {
+              "reiselfingen-feldberg": {
+                "caption": "フェルトベルク"
+              }
+            }
+          }
+        },
+        "lake-titisee": {
+          "title": "ティティ湖",
+          "description": "澄んだ水、湖畔の遊歩道、パドルボートのレンタルで有名な氷河湖。"
+        },
+        "triberg-waterfalls": {
+          "title": "トリベルクの滝",
+          "description": "ドイツで最も高い滝の一つで、緑豊かな峡谷を163m流れ落ちます。",
+          "gallery": {
+            "images": {
+              "triberger-wasserfall-im-naturpark-schwarzwald-mitt": {
+                "caption": "写真撮影：ユルゲン・フォークト"
+              }
+            }
+          }
+        },
+        "vogtsbauernhof-openair-museum": {
+          "title": "フォークツバウアンホーフ野外博物館",
+          "description": "伝統的な農家、工芸品の実演、在来種の家畜などを展示する生きた歴史博物館。",
+          "openingHours": "午前9時～午後6時",
+          "accessibility": "バリアフリー",
+          "address": "Vogtsbauernhof 1, 77793 Gutach",
+          "phone": "07831 46793500"
+        },
+        "schwarzwaldhochstrae-ruhestein": {
+          "title": "シュヴァルツヴァルト高地道路 (ルーエシュタイン)",
+          "description": "ルーエシュタインビジターセンター近くの風光明媚な「高地道路」で、ヒースランドやトウヒの森を縫うように走ります。",
+          "gallery": {
+            "images": {
+              "schwarzwaldhochstrasse-mummelsee": {
+                "caption": "ウィキメディア・コモンズ"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "day-tour-titiseefeldberg-circuit": {
+          "name": "日帰りツアー：「ティティゼー-フェルトベルク周遊」",
+          "description": "この日帰りツアーは車での移動が最適です。",
+          "waypoints": {
+            "start-at-lake-titisee": {
+              "title": "ティティ湖からスタート",
+              "info": "パドルボートをレンタルしたり、湖畔を散策したりできます。"
+            },
+            "drive-to-the-feldberg": {
+              "title": "フェルトベルクへドライブ",
+              "info": "フェルトベルク山頂の駐車場まで行き、そこから山頂までハイキング。"
+            },
+            "sidetrip-to-todtnau-wasserfall": {
+              "title": "トトナウの滝へ寄り道",
+              "info": "車で15分ほどで、滝を散策できます。"
+            },
+            "return-via-the-schwarzwaldhochstrae": {
+              "title": "シュヴァルツヴァルト高地道路経由で帰路へ",
+              "info": "ルーエシュタインの展望台で夕日を眺めながら休憩。"
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "黒い森クイズ",
+        "description": "ヨーロッパの中心に位置するこの歴史的な地域についての知識を試してみましょう。",
+        "questions": {
+          "what-is-the-highest-peak-in-the-black-forest": {
+            "question": "黒い森で最も高い山頂はどこですか？",
+            "options": [
+              "ホルニスグリンデ",
+              "フェルトベルク",
+              "メールリスコプフ",
+              "シャウインスラント"
+            ],
+            "explanation": {
+              "text": "フェルトベルクがこの地域で最も高い地点です。"
+            }
+          },
+          "lake-titisee-is-best-known-for": {
+            "question": "ティティ湖が最も知られているのは何ですか？",
+            "options": [
+              "温泉",
+              "パドルボートのレンタルと澄んだ氷河水",
+              "中世の要塞跡",
+              "アルペンスキージャンプ"
+            ],
+            "explanation": {
+              "text": "ぜひご自身で試してみてください。その価値はあります！"
+            }
+          },
+          "the-black-forest-was-designated-a-unesco-biosphere": {
+            "question": "黒い森がユネスコ生物圏保存地域に指定されたのはいつですか？",
+            "options": [
+              "2005年",
+              "2010年",
+              "2017年",
+              "2022年"
+            ],
+            "explanation": {
+              "text": "2017年にユネスコ生物圏保存地域に指定されたばかりです。"
+            }
+          },
+          "triberg-waterfalls-drop-a-total-of": {
+            "question": "トリベルクの滝の総落差はどれくらいですか？",
+            "options": [
+              "112 m",
+              "134 m",
+              "163 m",
+              "179 m"
+            ],
+            "explanation": {
+              "text": "ドイツで最も高い滝の一つです。"
+            }
+          },
+          "which-road-is-called-the-high-road-through-the-bla": {
+            "question": "黒い森を通る「高地道路」と呼ばれる道路はどれですか？",
+            "options": [
+              "B31 (シュヴァルツヴァルト高地道路)",
+              "A5 アウトバーン",
+              "B500 (シュヴァルツヴァルト高地道路)",
+              "A81 アウトバーン"
+            ],
+            "explanation": {
+              "text": "後悔はしませんよ。"
+            }
+          }
+        }
+      }
+    },
+    "fr": {
+      "name": "La Forêt-Noire (Schwarzwald)",
+      "region": "Sud de l'Allemagne",
+      "description": "S'étendant sur environ 160 km de Pforzheim au nord à Waldshut au sud, et jusqu'à 60 km de large, la Forêt-Noire est un massif de basse montagne densément boisé dans le sud-ouest de l'Allemagne. Réputée pour ses sapins imposants, ses vallées profondes, ses villages d'horloges à coucou et ses sources minérales, elle allie un riche folklore à une vie en plein air dynamique.",
+      "heroImage": {
+        "caption": "Vue sur le lac Titisee dans la Forêt-Noire"
+      },
+      "stats": {
+        "total-area": {
+          "label": "Superficie totale",
+          "description": "Environ 6 000 km² de collines, de pentes abruptes et de plateaux."
+        },
+        "length": {
+          "label": "Longueur",
+          "description": "Environ 160 km du nord au sud, de Pforzheim à Waldshut."
+        },
+        "width": {
+          "label": "Largeur",
+          "description": "Jusqu'à 60 km d'est en ouest entre Freudenstadt et la vallée du Rhin."
+        },
+        "highest-point": {
+          "label": "Point culminant",
+          "description": "Le sommet du Feldberg à 1 493 m au-dessus du niveau de la mer"
+        },
+        "unesco-biosphere": {
+          "label": "Biosphère de l'UNESCO",
+          "description": "Désignée en 2017 pour équilibrer la conservation avec le tourisme durable et la sylviculture."
+        }
+      },
+      "interestingFacts": {
+        "cuckooclock-origin-the-worlds-first-cuckoo-clocks-": {
+          "text": "Origine de l'horloge à coucou : les premières horloges à coucou du monde ont été fabriquées ici au début du 18e siècle, inspirées par les chants d'oiseaux des forêts profondes.",
+          "image": {
+            "caption": "La plus grande horloge à coucou du monde"
+          }
+        },
+        "floating-islands-lake-titisee-once-hosted-buoyant-": {
+          "text": "Îles flottantes : le lac Titisee abritait autrefois des tapis flottants de tourbe et de mousse si épais que l'on pouvait marcher dessus au bord de l'eau.",
+          "image": {
+            "caption": "Le lac Titisee dans la Forêt-Noire"
+          }
+        },
+        "black-name-early-travelers-saw-the-dense-spruce-st": {
+          "text": "Nom \"Noire\" : les premiers voyageurs voyaient les denses peuplements d'épicéas comme une masse sombre et impénétrable, d'où le nom de \"Schwarzwald\" (Forêt-Noire)."
+        },
+        "thermal-springs-over-350-springs-emerge-here-baden": {
+          "text": "Sources thermales : plus de 350 sources jaillissent ici ; les thermes romains de Baden-Baden attirent des visiteurs depuis près de 2 000 ans."
+        }
+      },
+      "historicalInfo": {
+        "text": "Formé il y a plus de 300 millions d'années lors de l'orogenèse varisque, le socle de gneiss et de granit de la Forêt-Noire a été sculpté par l'activité glaciaire ultérieure en lacs de cirque et en vallées escarpées. Le hêtre et le sapin dominaient à l'origine ses forêts jusqu'à ce que l'exploitation forestière médiévale transforme une grande partie de la forêt en monocultures d'épicéas. Les Romains ont construit des forts et des routes le long de sa bordure orientale (le \"Limes de Germanie supérieure et de Rhétie\") du 1er au 3e siècle de notre ère, et à partir du 11e siècle, l'extraction d'argent, d'étain et de fer a alimenté les économies locales autour de Schiltach et de Baden-Baden. Au 19e siècle, le mouvement romantique et l'ouverture de la route panoramique Schwarzwaldhochstraße (années 1930) ont transformé des villages comme Triberg et Titisee en destinations thermales et de loisirs prisées. Aujourd'hui, les efforts de conservation visent à restaurer les forêts indigènes mixtes tout en équilibrant le tourisme durable dans le cadre de son statut de réserve de biosphère de l'UNESCO (désignée en 2017).",
+        "images": {
+          "monastery-st-georgen-in-the-black-forest-around-18": {
+            "caption": "Monastère de St. Georgen dans la Forêt-Noire vers 1824"
+          }
+        }
+      },
+      "contact": {
+        "websiteLabel": "Site web",
+        "phoneLabel": "Téléphone",
+        "emailLabel": "E-mail",
+        "address": "Wiesentalstraße 5, 79115 Freiburg"
+      },
+      "pois": {
+        "feldberg-summit": {
+          "title": "Sommet du Feldberg",
+          "description": "Le plus haut sommet de la Forêt-Noire en Allemagne, offrant des vues panoramiques sur les Alpes et des jardins botaniques alpins.",
+          "gallery": {
+            "images": {
+              "reiselfingen-feldberg": {
+                "caption": "Le Feldberg"
+              }
+            }
+          }
+        },
+        "lake-titisee": {
+          "title": "Lac Titisee",
+          "description": "Un lac glaciaire réputé pour ses eaux claires, ses promenades au bord du lac et la location de pédalos."
+        },
+        "triberg-waterfalls": {
+          "title": "Cascades de Triberg",
+          "description": "Parmi les plus hautes chutes d'eau d'Allemagne, tombant de 163 m à travers une gorge luxuriante.",
+          "gallery": {
+            "images": {
+              "triberger-wasserfall-im-naturpark-schwarzwald-mitt": {
+                "caption": "Image prise par Jürgen Vogt"
+              }
+            }
+          }
+        },
+        "vogtsbauernhof-openair-museum": {
+          "title": "Écomusée Vogtsbauernhof",
+          "description": "Un musée d'histoire vivante présentant des fermes traditionnelles, des démonstrations d'artisanat et des races patrimoniales.",
+          "openingHours": "9h - 18h",
+          "accessibility": "sans barrière",
+          "address": "Vogtsbauernhof 1, 77793 Gutach",
+          "phone": "07831 46793500"
+        },
+        "schwarzwaldhochstrae-ruhestein": {
+          "title": "Schwarzwaldhochstraße (Ruhestein)",
+          "description": "Route panoramique \"Route des Crêtes\" près du centre d'accueil de Ruhestein, serpentant à travers des landes et des forêts d'épicéas.",
+          "gallery": {
+            "images": {
+              "schwarzwaldhochstrasse-mummelsee": {
+                "caption": "Wikimedia Commons"
+              }
+            }
+          }
+        }
+      },
+      "tours": {
+        "day-tour-titiseefeldberg-circuit": {
+          "name": "Excursion d'une journée : \"Circuit Titisee-Feldberg\"",
+          "description": "Il s'agit d'une excursion d'une journée à faire de préférence en voiture.",
+          "waypoints": {
+            "start-at-lake-titisee": {
+              "title": "Départ au lac Titisee",
+              "info": "louez un pédalo ou promenez-vous au bord du lac."
+            },
+            "drive-to-the-feldberg": {
+              "title": "Conduire jusqu'au Feldberg",
+              "info": "Conduisez jusqu'au parking du sommet du Feldberg, puis faites une randonnée jusqu'au sommet."
+            },
+            "sidetrip-to-todtnau-wasserfall": {
+              "title": "Détour par la cascade de Todtnau",
+              "info": "Un trajet de 15 minutes en voiture pour une petite promenade jusqu'à la cascade."
+            },
+            "return-via-the-schwarzwaldhochstrae": {
+              "title": "Retour par la Schwarzwaldhochstraße",
+              "info": "Pause au point de vue de Ruhestein pour le coucher du soleil."
+            }
+          }
+        }
+      },
+      "quiz": {
+        "title": "Quiz sur la Forêt-Noire",
+        "description": "Testez vos connaissances sur cette région historique au cœur de l'Europe.",
+        "questions": {
+          "what-is-the-highest-peak-in-the-black-forest": {
+            "question": "Quel est le plus haut sommet de la Forêt-Noire ?",
+            "options": [
+              "Hornisgrinde",
+              "Feldberg",
+              "Mehliskopf",
+              "Schauinsland"
+            ],
+            "explanation": {
+              "text": "Le Feldberg est le point culminant de la région."
+            }
+          },
+          "lake-titisee-is-best-known-for": {
+            "question": "Le lac Titisee est surtout connu pour :",
+            "options": [
+              "Ses bains thermaux",
+              "La location de pédalos et ses eaux glaciaires claires",
+              "Les ruines de forteresses médiévales",
+              "Le saut à ski alpin"
+            ],
+            "explanation": {
+              "text": "Essayez par vous-même, cela en vaut la peine !"
+            }
+          },
+          "the-black-forest-was-designated-a-unesco-biosphere": {
+            "question": "La Forêt-Noire a été désignée Réserve de biosphère de l'UNESCO en :",
+            "options": [
+              "2005",
+              "2010",
+              "2017",
+              "2022"
+            ],
+            "explanation": {
+              "text": "Elle n'a été désignée Réserve de biosphère de l'UNESCO qu'en 2017."
+            }
+          },
+          "triberg-waterfalls-drop-a-total-of": {
+            "question": "Les chutes de Triberg ont une hauteur totale de :",
+            "options": [
+              "112 m",
+              "134 m",
+              "163 m",
+              "179 m"
+            ],
+            "explanation": {
+              "text": "C'est l'une des plus hautes chutes d'eau d'Allemagne."
+            }
+          },
+          "which-road-is-called-the-high-road-through-the-bla": {
+            "question": "Quelle route est appelée la \"Route des Crêtes\" à travers la Forêt-Noire ?",
+            "options": [
+              "B31 (Schwarzwaldhochstraße)",
+              "Autoroute A5",
+              "B500 (Schwarzwaldhochstraße)",
+              "Autoroute A81"
+            ],
+            "explanation": {
+              "text": "Vous ne le regretterez pas."
+            }
+          }
+        }
+      }
+    }
+  }
+}
