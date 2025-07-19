@@ -1506,6 +1506,48 @@ try {
     }
   });
 
+  // Google Maps API key endpoint (platform-specific)
+  app.get('/api/config/google-maps/:platform', verifyFirebaseToken, (req, res) => {
+    try {
+      const { platform } = req.params;
+      
+      let apiKey;
+      
+      if (platform === 'android') {
+        apiKey = process.env.GOOGLE_MAPS_API_KEY_ANDROID;
+      } else if (platform === 'ios') {
+        apiKey = process.env.GOOGLE_MAPS_API_KEY_IOS;
+      } else {
+        return res.status(400).json({
+          success: false,
+          error: 'Platform must be either "android" or "ios"'
+        });
+      }
+      
+      if (!apiKey) {
+        return res.status(500).json({
+          success: false,
+          error: `Google Maps API key not configured for ${platform}`
+        });
+      }
+      
+      console.log(`Google Maps API key requested for platform: ${platform}`);
+      
+      res.json({
+        success: true,
+        apiKey: apiKey,
+        platform: platform
+      });
+    } catch (error) {
+      console.error('Error fetching Google Maps API key:', error);
+      res.status(500).json({
+        success: false,
+        error: 'Failed to get Google Maps API key',
+        details: error.message
+      });
+    }
+  });
+
   // New endpoint to get premium constants (public - needed for app initialization)
   app.get('/api/premium/constants', (req, res) => {
     try {
