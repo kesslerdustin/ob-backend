@@ -1506,44 +1506,87 @@ try {
     }
   });
 
-  // Google Maps API key endpoint (platform-specific)
+  // Enhanced Google Maps API key endpoint with iOS production validation
   app.get('/api/config/google-maps/:platform', verifyFirebaseToken, (req, res) => {
     try {
       const { platform } = req.params;
       
+      // Validate platform parameter
+      if (!['android', 'ios'].includes(platform)) {
+        return res.status(400).json({
+          success: false,
+          error: 'Platform must be either "android" or "ios"',
+          receivedPlatform: platform
+        });
+      }
+      
       let apiKey;
+      let environmentVariable;
       
       if (platform === 'android') {
         apiKey = process.env.GOOGLE_MAPS_API_KEY_ANDROID;
+        environmentVariable = 'GOOGLE_MAPS_API_KEY_ANDROID';
       } else if (platform === 'ios') {
         apiKey = process.env.GOOGLE_MAPS_API_KEY_IOS;
-      } else {
-        return res.status(400).json({
-          success: false,
-          error: 'Platform must be either "android" or "ios"'
-        });
+        environmentVariable = 'GOOGLE_MAPS_API_KEY_IOS';
       }
       
+      // Enhanced validation for iOS production
       if (!apiKey) {
+        console.error(`❌ Missing environment variable: ${environmentVariable}`);
+        console.error('📝 To fix this, set the environment variable on your backend:');
+        console.error(`   heroku config:set ${environmentVariable}=your-google-maps-api-key`);
+        console.error('💡 Make sure you have separate API keys for iOS and Android with appropriate restrictions');
+        
         return res.status(500).json({
           success: false,
-          error: `Google Maps API key not configured for ${platform}`
+          error: `Google Maps API key not configured for ${platform}`,
+          missingEnvironmentVariable: environmentVariable,
+          platform: platform,
+          troubleshooting: {
+            message: `Set the environment variable ${environmentVariable} on your backend`,
+            herokuCommand: `heroku config:set ${environmentVariable}=your-google-maps-api-key`,
+            note: 'Use separate API keys for iOS and Android with platform-specific restrictions'
+          }
         });
       }
       
-      console.log(`Google Maps API key requested for platform: ${platform}`);
+      // Validate API key format (basic check)
+      if (typeof apiKey !== 'string' || apiKey.length < 10) {
+        console.error(`❌ Invalid API key format for ${platform}: ${apiKey ? 'Present but invalid' : 'Missing'}`);
+        
+        return res.status(500).json({
+          success: false,
+          error: `Invalid Google Maps API key format for ${platform}`,
+          platform: platform,
+          validation: {
+            hasKey: !!apiKey,
+            keyLength: apiKey ? apiKey.length : 0,
+            expectedMinLength: 10
+          }
+        });
+      }
+      
+      console.log(`✅ Google Maps API key successfully provided for platform: ${platform}`);
+      console.log(`🔑 Key length: ${apiKey.length} characters`);
       
       res.json({
         success: true,
         apiKey: apiKey,
-        platform: platform
+        platform: platform,
+        keyInfo: {
+          length: apiKey.length,
+          prefix: apiKey.substring(0, 8) + '...',
+          environmentVariable: environmentVariable
+        }
       });
     } catch (error) {
-      console.error('Error fetching Google Maps API key:', error);
+      console.error('❌ Error in Google Maps API key endpoint:', error);
       res.status(500).json({
         success: false,
         error: 'Failed to get Google Maps API key',
-        details: error.message
+        details: error.message,
+        platform: req.params.platform
       });
     }
   });
