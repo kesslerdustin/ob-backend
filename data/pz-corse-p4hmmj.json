@@ -223,7 +223,7 @@
       "difficulty": "Very difficult",
       "distance": "20+ miles",
       "waypoints": {
-        "calenzana": {
+        "01-calenzana": {
           "coords": [
             42.508661,
             8.855475
@@ -232,7 +232,7 @@
           "type": "start",
           "images": []
         },
-        "conca": {
+        "02-conca": {
           "coords": [
             41.73457,
             9.333336
@@ -398,11 +398,11 @@
           "name": "G-20 ",
           "description": "The GR20 (“Grande Randonnée 20”) is a legendary 180 km high‑mountain trek that bisects Corsica from Calenzana in the north to Conca in the south. Typically done in 12–15 stages (one per day), it climbs over rugged alpine ridges—peaking at over 2 600 m on rocky cols—and descends through glacial cirques, pine forests and dramatic granite spires. Mountain refuges spaced roughly a day’s hike apart offer basic dormitory lodging and meals. The northern half is famed for its technical, exposed scrambling, while the southern section is still steep but more forgiving. Best tackled between June and September when snow has melted and refuges are open, the GR20 is widely regarded as one of Europe’s toughest—and most rewarding—long‑distance trails. This tour only marks the start and finish of the trail, please use proper maps and guides to plan your trip.",
           "waypoints": {
-            "calenzana": {
+            "01-calenzana": {
               "title": "Calenzana",
               "info": "Calenzana is a commune in the Haute‑Corse department of northern Corsica, best known as the traditional starting point of the GR 20 trail. It spans 182.8 km², with elevations ranging from sea level up to 2 144 m on the surrounding peaks, and its village sits at about 250 m above sea level. As of 2022, Calenzana had approximately 2 571 residents, many of whom work in pastoralism, forestry or tourism linked to hiking and the nearby Étang de Crovani coastal lagoon. The commune also played a role in Corsican resistance: in 1732, local nationalists rose against Genoese rule here"
             },
-            "conca": {
+            "02-conca": {
               "title": "Conca",
               "info": "Conca lies in southern Corsica’s Corse‑du‑Sud department at the southern terminus of the GR 20. Covering 78.0 km², its landscape ranges from the sea‑level hamlet of Favone on the east coast up to forested hills, with the main village perched at about 245 m elevation. In 2022, Conca’s population stood at around 1 167, giving it a low density of about 15 inhabitants/km². The area is noted for its seaside resort of Favone, its proximity to the dramatic Bavella Needles mountain massif, and as the GR 20’s celebrated finishing point."
             }
@@ -526,11 +526,11 @@
           "name": "GR 20",
           "description": "Il GR 20 (“Grande Randonnée 20”) è un leggendario trekking di alta montagna di 180 km che attraversa la Corsica da Calenzana a nord a Conca a sud. Solitamente percorso in 12-15 tappe (una al giorno), si arrampica su aspre creste alpine — con picchi di oltre 2.600 m su colli rocciosi — e scende attraverso circhi glaciali, foreste di pini e spettacolari guglie di granito. I rifugi di montagna, distanziati di circa un giorno di cammino, offrono alloggi spartani in dormitorio e pasti. La metà settentrionale è famosa per i suoi passaggi tecnici ed esposti, mentre la sezione meridionale è ancora ripida ma più indulgente. Da affrontare preferibilmente tra giugno e settembre, quando la neve si è sciolta e i rifugi sono aperti, il GR 20 è considerato uno dei sentieri a lunga percorrenza più duri — e più gratificanti — d'Europa. Questo tour indica solo l'inizio e la fine del sentiero; si prega di utilizzare mappe e guide adeguate per pianificare il viaggio.",
           "waypoints": {
-            "calenzana": {
+            "01-calenzana": {
               "title": "Calenzana",
               "info": "Calenzana è un comune del dipartimento dell'Alta Corsica, nel nord della Corsica, noto soprattutto per essere il punto di partenza tradizionale del sentiero GR 20. Si estende per 182,8 km², con altitudini che vanno dal livello del mare fino a 2.144 m sulle cime circostanti, e il suo villaggio si trova a circa 250 m sul livello del mare. Nel 2022, Calenzana contava circa 2.571 residenti, molti dei quali lavorano nella pastorizia, nella silvicoltura o nel turismo legato all'escursionismo e alla vicina laguna costiera dell'Étang de Crovani. Il comune ha anche svolto un ruolo nella resistenza corsa: nel 1732, i nazionalisti locali si ribellarono qui al dominio genovese."
             },
-            "conca": {
+            "02-conca": {
               "title": "Conca",
               "info": "Conca si trova nel dipartimento della Corsica del Sud, all'estremità meridionale del GR 20. Con una superficie di 78,0 km², il suo paesaggio spazia dalla frazione di Favone, a livello del mare sulla costa orientale, fino alle colline boscose, con il villaggio principale arroccato a circa 245 m di altitudine. Nel 2022, la popolazione di Conca era di circa 1.167 abitanti, con una bassa densità di circa 15 abitanti/km². La zona è nota per la sua località balneare di Favone, la sua vicinanza al suggestivo massiccio montuoso delle Guglie di Bavella e per essere il celebre punto di arrivo del GR 20."
             }
@@ -654,11 +654,11 @@
           "name": "GR 20",
           "description": "Der GR 20 („Grande Randonnée 20“) ist eine legendäre 180 km lange Hochgebirgswanderung, die Korsika von Calenzana im Norden bis Conca im Süden durchquert. Normalerweise in 12–15 Etappen (eine pro Tag) bewältigt, führt sie über zerklüftete alpine Kämme – mit Gipfeln von über 2.600 m auf felsigen Pässen – und hinab durch Gletschertäler, Kiefernwälder und dramatische Granitspitzen. Berghütten, die etwa eine Tageswanderung voneinander entfernt liegen, bieten einfache Unterkünfte im Schlafsaal und Mahlzeiten. Die nördliche Hälfte ist für ihre technischen, ausgesetzten Kletterpartien bekannt, während der südliche Abschnitt zwar immer noch steil, aber nachsichtiger ist. Am besten zwischen Juni und September zu bewältigen, wenn der Schnee geschmolzen und die Hütten geöffnet sind, gilt der GR 20 weithin als einer der härtesten – und lohnendsten – Fernwanderwege Europas. Diese Tour markiert nur den Start und das Ziel des Weges, bitte verwenden Sie für die Planung Ihrer Reise entsprechende Karten und Führer.",
           "waypoints": {
-            "calenzana": {
+            "01-calenzana": {
               "title": "Calenzana",
               "info": "Calenzana ist eine Gemeinde im Département Haute-Corse im Norden Korsikas, die vor allem als traditioneller Ausgangspunkt des GR 20-Wanderwegs bekannt ist. Sie erstreckt sich über 182,8 km², mit Höhenlagen vom Meeresspiegel bis zu 2.144 m auf den umliegenden Gipfeln, und ihr Dorf liegt auf etwa 250 m über dem Meeresspiegel. Im Jahr 2022 hatte Calenzana etwa 2.571 Einwohner, von denen viele in der Weidewirtschaft, der Forstwirtschaft oder im Tourismus im Zusammenhang mit Wandern und der nahe gelegenen Küstenlagune Étang de Crovani arbeiten. Die Gemeinde spielte auch eine Rolle im korsischen Widerstand: 1732 erhoben sich hier lokale Nationalisten gegen die genuesische Herrschaft."
             },
-            "conca": {
+            "02-conca": {
               "title": "Conca",
               "info": "Conca liegt im südkorsischen Département Corse-du-Sud am südlichen Endpunkt des GR 20. Auf einer Fläche von 78,0 km² erstreckt sich die Landschaft vom Küstenweiler Favone auf Meereshöhe an der Ostküste bis zu bewaldeten Hügeln, wobei das Hauptdorf auf etwa 245 m Höhe thront. Im Jahr 2022 betrug die Einwohnerzahl von Conca rund 1.167, was einer geringen Dichte von etwa 15 Einwohnern/km² entspricht. Die Gegend ist bekannt für ihren Badeort Favone, ihre Nähe zum dramatischen Bergmassiv der Bavella-Nadeln und als gefeierter Endpunkt des GR 20."
             }
@@ -782,11 +782,11 @@
           "name": "GR 20",
           "description": "El GR 20 («Grande Randonnée 20») es una legendaria travesía de alta montaña de 180 km que atraviesa Córcega desde Calenzana, en el norte, hasta Conca, en el sur. Normalmente se realiza en 12-15 etapas (una por día), asciende por escarpadas crestas alpinas —con picos de más de 2.600 m en collados rocosos— y desciende a través de circos glaciares, bosques de pinos y espectaculares agujas de granito. Los refugios de montaña, espaciados aproximadamente a un día de caminata, ofrecen alojamiento básico en dormitorios y comidas. La mitad norte es famosa por sus trepadas técnicas y expuestas, mientras que la sección sur sigue siendo empinada pero más indulgente. El GR 20, que se aborda mejor entre junio y septiembre, cuando la nieve se ha derretido y los refugios están abiertos, está considerado como uno de los senderos de larga distancia más duros y gratificantes de Europa. Este recorrido solo marca el inicio y el final del sendero, por favor, utilice mapas y guías adecuados para planificar su viaje.",
           "waypoints": {
-            "calenzana": {
+            "01-calenzana": {
               "title": "Calenzana",
               "info": "Calenzana es una comuna del departamento de Alta Córcega, en el norte de Córcega, más conocida por ser el punto de partida tradicional de la ruta GR 20. Abarca 182,8 km², con elevaciones que van desde el nivel del mar hasta los 2.144 m en los picos circundantes, y su pueblo se encuentra a unos 250 m sobre el nivel del mar. En 2022, Calenzana tenía aproximadamente 2.571 residentes, muchos de los cuales trabajan en el pastoreo, la silvicultura o el turismo vinculado al senderismo y a la cercana laguna costera de Étang de Crovani. La comuna también desempeñó un papel en la resistencia corsa: en 1732, los nacionalistas locales se levantaron aquí contra el dominio genovés."
             },
-            "conca": {
+            "02-conca": {
               "title": "Conca",
               "info": "Conca se encuentra en el departamento de Córcega del Sur, en el sur de Córcega, en el extremo sur del GR 20. Con una superficie de 78,0 km², su paisaje abarca desde la aldea de Favone, a nivel del mar en la costa este, hasta colinas boscosas, con el pueblo principal encaramado a unos 245 m de altitud. En 2022, la población de Conca era de unos 1.167 habitantes, lo que le da una baja densidad de unos 15 habitantes/km². La zona es conocida por su balneario de Favone, su proximidad al espectacular macizo montañoso de las Agujas de Bavella y por ser el célebre punto final del GR 20."
             }
@@ -910,11 +910,11 @@
           "name": "GR 20",
           "description": "O GR 20 (“Grande Randonnée 20”) é uma lendária caminhada de alta montanha de 180 km que atravessa a Córsega de Calenzana, no norte, a Conca, no sul. Normalmente feito em 12-15 etapas (uma por dia), sobe por cumes alpinos acidentados — atingindo mais de 2.600 m em passagens rochosas — e desce por circos glaciares, florestas de pinheiros e impressionantes agulhas de granito. Refúgios de montanha, espaçados a cerca de um dia de caminhada, oferecem alojamento básico em dormitórios e refeições. A metade norte é famosa pelas suas escaladas técnicas e expostas, enquanto a secção sul, embora ainda íngreme, é mais tolerante. Melhor percorrido entre junho e setembro, quando a neve derreteu e os refúgios estão abertos, o GR 20 é amplamente considerado um dos trilhos de longa distância mais difíceis — e gratificantes — da Europa. Este passeio marca apenas o início e o fim do trilho, por favor, use mapas e guias adequados para planear a sua viagem.",
           "waypoints": {
-            "calenzana": {
+            "01-calenzana": {
               "title": "Calenzana",
               "info": "Calenzana é uma comuna no departamento de Haute-Corse, no norte da Córsega, mais conhecida como o ponto de partida tradicional do trilho GR 20. Abrange 182,8 km², com elevações que vão do nível do mar até 2.144 m nos picos circundantes, e a sua aldeia fica a cerca de 250 m acima do nível do mar. Em 2022, Calenzana tinha aproximadamente 2.571 residentes, muitos dos quais trabalham na pastorícia, na silvicultura ou no turismo ligado às caminhadas e à lagoa costeira vizinha Étang de Crovani. A comuna também desempenhou um papel na resistência corsa: em 1732, nacionalistas locais levantaram-se aqui contra o domínio genovês."
             },
-            "conca": {
+            "02-conca": {
               "title": "Conca",
               "info": "Conca situa-se no departamento de Corse-du-Sud, no sul da Córsega, no término sul do GR 20. Cobrindo 78,0 km², a sua paisagem vai desde a aldeia de Favone, ao nível do mar na costa leste, até colinas florestadas, com a aldeia principal situada a cerca de 245 m de altitude. Em 2022, a população de Conca era de cerca de 1.167 habitantes, o que lhe confere uma baixa densidade de cerca de 15 habitantes/km². A área é conhecida pela sua estância balnear de Favone, pela sua proximidade com o impressionante maciço montanhoso das Agulhas de Bavella e por ser o célebre ponto final do GR 20."
             }
@@ -1038,11 +1038,11 @@
           "name": "GR20",
           "description": "GR20（「グランド・ランドネ20」）は、コルシカ島を北のカレンツァーナから南のコンカまで二分する、伝説的な180kmの高山トレッキングコースです。通常12～15ステージ（1日1ステージ）で行われ、険しい高山の尾根（岩だらけの峠では標高2,600mを超える）を登り、氷河のカール、松林、ドラマチックな花崗岩の尖塔を下ります。約1日のハイキング間隔で配置された山小屋では、基本的なドミトリー式の宿泊施設と食事が提供されます。北半分は技術的で露出したスクランブリングで有名ですが、南半分はまだ急であるものの、より寛容です。雪が解け、山小屋が開いている6月から9月の間に挑戦するのが最適で、GR20はヨーロッパで最も過酷で、最もやりがいのある長距離トレイルの一つとして広く認識されています。このツアーはトレイルのスタートとゴール地点のみを示しています。旅行の計画には適切な地図とガイドを使用してください。",
           "waypoints": {
-            "calenzana": {
+            "01-calenzana": {
               "title": "カレンツァーナ",
               "info": "カレンツァーナは、コルシカ島北部のオート＝コルス県にあるコミューンで、GR20トレイルの伝統的な出発点として最もよく知られています。面積は182.8㎢で、標高は海抜0mから周囲の山頂の2,144mまであり、村は約250mの標高に位置しています。2022年現在、カレンツァーナの住民は約2,571人で、その多くは牧畜、林業、またはハイキングや近くのクロヴァニ沿岸ラグーンに関連する観光業に従事しています。このコミューンはコルシカの抵抗運動でも役割を果たしました。1732年、地元のナショナリストがここでジェノヴァ支配に対して蜂起しました。"
             },
-            "conca": {
+            "02-conca": {
               "title": "コンカ",
               "info": "コンカは、コルシカ島南部のコルス＝デュ＝シュド県にあり、GR20の南の終点に位置します。面積は78.0㎢で、その景観は東海岸の海抜0mのファヴォーネ集落から森林に覆われた丘陵地帯まで広がり、主要な村は約245mの標高にあります。2022年のコンカの人口は約1,167人で、人口密度は約15人/㎢と低いです。この地域は、海辺のリゾート地ファヴォーネ、ドラマチックなバヴェッラ針峰群への近さ、そしてGR20の栄光のゴール地点として知られています。"
             }
@@ -1166,11 +1166,11 @@
           "name": "GR 20",
           "description": "Le GR 20 (« Grande Randonnée 20 ») est un trek légendaire de 180 km en haute montagne qui traverse la Corse de Calenzana au nord à Conca au sud. Généralement effectué en 12 à 15 étapes (une par jour), il grimpe sur des crêtes alpines escarpées — culminant à plus de 2 600 m sur des cols rocheux — et descend à travers des cirques glaciaires, des forêts de pins et des aiguilles de granit spectaculaires. Des refuges de montagne, espacés d'environ une journée de marche, offrent un hébergement de base en dortoir et des repas. La moitié nord est réputée pour ses passages techniques et exposés, tandis que la partie sud, bien que toujours raide, est plus clémente. Idéalement entrepris entre juin et septembre, lorsque la neige a fondu et que les refuges sont ouverts, le GR 20 est largement considéré comme l'un des sentiers de grande randonnée les plus difficiles — et les plus gratifiants — d'Europe. Ce circuit ne marque que le début et la fin du sentier, veuillez utiliser des cartes et des guides appropriés pour planifier votre voyage.",
           "waypoints": {
-            "calenzana": {
+            "01-calenzana": {
               "title": "Calenzana",
               "info": "Calenzana est une commune du département de la Haute-Corse, dans le nord de la Corse, surtout connue comme le point de départ traditionnel du sentier GR 20. Elle s'étend sur 182,8 km², avec des altitudes allant du niveau de la mer jusqu'à 2 144 m sur les sommets environnants, et son village se situe à environ 250 m d'altitude. En 2022, Calenzana comptait environ 2 571 habitants, dont beaucoup travaillent dans le pastoralisme, la sylviculture ou le tourisme lié à la randonnée et à l'étang côtier de Crovani, situé à proximité. La commune a également joué un rôle dans la résistance corse : en 1732, des nationalistes locaux se sont soulevés ici contre la domination génoise."
             },
-            "conca": {
+            "02-conca": {
               "title": "Conca",
               "info": "Conca se trouve dans le département de la Corse-du-Sud, à l'extrémité sud du GR 20. S'étendant sur 78,0 km², son paysage va du hameau de Favone, au niveau de la mer sur la côte est, à des collines boisées, le village principal étant perché à environ 245 m d'altitude. En 2022, la population de Conca s'élevait à environ 1 167 habitants, ce qui lui confère une faible densité d'environ 15 habitants/km². La région est connue pour sa station balnéaire de Favone, sa proximité avec le spectaculaire massif montagneux des Aiguilles de Bavella, et comme le célèbre point d'arrivée du GR 20."
             }

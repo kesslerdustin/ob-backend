@@ -243,7 +243,7 @@
       "difficulty": "Very difficult",
       "distance": "20+ miles",
       "waypoints": {
-        "east-coastal-inlet-hope-island": {
+        "01-east-coastal-inlet-hope-island": {
           "coords": [
             50.9072,
             -127.7342
@@ -252,7 +252,7 @@
           "type": "viewpoint",
           "images": []
         },
-        "southeast-headland-nigei-island": {
+        "02-southeast-headland-nigei-island": {
           "coords": [
             50.9042,
             -127.7722
@@ -261,7 +261,7 @@
           "type": "water",
           "images": []
         },
-        "south-island-shore-hope-island": {
+        "03-south-island-shore-hope-island": {
           "coords": [
             50.8969,
             -127.9094
@@ -270,7 +270,7 @@
           "type": "trail",
           "images": []
         },
-        "central-creek-estuary-nigei-island": {
+        "04-central-creek-estuary-nigei-island": {
           "coords": [
             50.9339,
             -127.8647
@@ -417,19 +417,19 @@
           "name": "Expedition Route: Hope and Nigei Wild Coast",
           "description": "The expedition route below connects these remote coastal points, each corresponding to a team’s drop-off in Season 3. Starting from the easternmost site and looping around, the route showcases the diverse terrain (from sheltered bays to rugged headlands) that teams had to endure.",
           "waypoints": {
-            "east-coastal-inlet-hope-island": {
+            "01-east-coastal-inlet-hope-island": {
               "title": "East Coastal Inlet (Hope Island)",
               "info": "A calm pebble cove on Hope Island’s east side (across from Pine Island Lighthouse), backed by dense spruce forest. Sheltered from open‑ocean swells but patrolled by coastal wolves and subject to strong tidal currents."
             },
-            "southeast-headland-nigei-island": {
+            "02-southeast-headland-nigei-island": {
               "title": "Southeast Headland (Nigei Island)",
               "info": "A windswept rocky point at Nigei’s southeastern tip, with almost no natural shelter. Rocky shoreline gives way to boggy woods; constant wind off Goletas Channel and the sound of crashing waves."
             },
-            "south-island-shore-hope-island": {
+            "03-south-island-shore-hope-island": {
               "title": "South Island Shore (Hope Island)",
               "info": "A long sand‑and‑gravel beach near Bull Harbour’s mouth, strewn with driftwood from fierce storms. Behind: salal thickets and giant cedars. The only team here was truly isolated on Hope Island."
             },
-            "central-creek-estuary-nigei-island": {
+            "04-central-creek-estuary-nigei-island": {
               "title": "Central Creek Estuary (Nigei Island)",
               "info": "Where a freshwater creek meets the sea on Bate Passage’s east side. Rich in shellfish and driftwood, very muddy at low tide, with thick forest and wolf tracks—truly in the island’s wild center."
             }
@@ -615,19 +615,19 @@
           "name": "Expedition Route: Hope and Nigei Wild Coast",
           "description": "The expedition route below connects these remote coastal points, each corresponding to a team’s drop-off in Season 3. Starting from the easternmost site and looping around, the route showcases the diverse terrain (from sheltered bays to rugged headlands) that teams had to endure.",
           "waypoints": {
-            "east-coastal-inlet-hope-island": {
+            "01-east-coastal-inlet-hope-island": {
               "title": "East Coastal Inlet (Hope Island)",
               "info": "A calm pebble cove on Hope Island’s east side (across from Pine Island Lighthouse), backed by dense spruce forest. Sheltered from open‑ocean swells but patrolled by coastal wolves and subject to strong tidal currents."
             },
-            "southeast-headland-nigei-island": {
+            "02-southeast-headland-nigei-island": {
               "title": "Southeast Headland (Nigei Island)",
               "info": "A windswept rocky point at Nigei’s southeastern tip, with almost no natural shelter. Rocky shoreline gives way to boggy woods; constant wind off Goletas Channel and the sound of crashing waves."
             },
-            "south-island-shore-hope-island": {
+            "03-south-island-shore-hope-island": {
               "title": "South Island Shore (Hope Island)",
               "info": "A long sand‑and‑gravel beach near Bull Harbour’s mouth, strewn with driftwood from fierce storms. Behind: salal thickets and giant cedars. The only team here was truly isolated on Hope Island."
             },
-            "central-creek-estuary-nigei-island": {
+            "04-central-creek-estuary-nigei-island": {
               "title": "Central Creek Estuary (Nigei Island)",
               "info": "Where a freshwater creek meets the sea on Bate Passage’s east side. Rich in shellfish and driftwood, very muddy at low tide, with thick forest and wolf tracks—truly in the island’s wild center."
             }
@@ -798,19 +798,19 @@
           "name": "Expeditionsroute: Wilde Küste von Hope und Nigei",
           "description": "Die nachstehende Expeditionsroute verbindet diese entlegenen Küstenpunkte, die jeweils einem Absetzpunkt eines Teams in Staffel 3 entsprechen. Beginnend am östlichsten Punkt und in einer Schleife verlaufend, zeigt die Route das vielfältige Gelände (von geschützten Buchten bis hin zu schroffen Landzungen), das die Teams bewältigen mussten.",
           "waypoints": {
-            "east-coastal-inlet-hope-island": {
+            "01-east-coastal-inlet-hope-island": {
               "title": "Östlicher Küsteneinlass (Hope Island)",
               "info": "Eine ruhige Kieselbucht an der Ostseite von Hope Island (gegenüber dem Pine Island Lighthouse), umgeben von dichtem Fichtenwald. Geschützt vor den Dünungen des offenen Ozeans, aber von Küstenwölfen patrouilliert und starken Gezeitenströmungen ausgesetzt."
             },
-            "southeast-headland-nigei-island": {
+            "02-southeast-headland-nigei-island": {
               "title": "Südöstliche Landzunge (Nigei Island)",
               "info": "Eine windgepeitschte, felsige Spitze am südöstlichen Ende von Nigei Island, mit fast keinem natürlichen Schutz. Die felsige Küstenlinie geht in sumpfige Wälder über; ständiger Wind vom Goletas Channel und das Geräusch brechender Wellen."
             },
-            "south-island-shore-hope-island": {
+            "03-south-island-shore-hope-island": {
               "title": "Südküste der Insel (Hope Island)",
               "info": "Ein langer Sand- und Kiesstrand nahe der Mündung von Bull Harbour, übersät mit Treibholz von heftigen Stürmen. Dahinter: Salal-Dickicht und riesige Zedern. Das einzige Team hier war wirklich auf Hope Island isoliert."
             },
-            "central-creek-estuary-nigei-island": {
+            "04-central-creek-estuary-nigei-island": {
               "title": "Zentrales Bachdelta (Nigei Island)",
               "info": "Wo ein Süßwasserbach an der Ostseite der Bate Passage ins Meer mündet. Reich an Muscheln und Treibholz, bei Ebbe sehr schlammig, mit dichtem Wald und Wolfsspuren – wahrhaft im wilden Zentrum der Insel."
             }
@@ -981,19 +981,19 @@
           "name": "Expedition Route: Hope and Nigei Wild Coast",
           "description": "The expedition route below connects these remote coastal points, each corresponding to a team’s drop-off in Season 3. Starting from the easternmost site and looping around, the route showcases the diverse terrain (from sheltered bays to rugged headlands) that teams had to endure.",
           "waypoints": {
-            "east-coastal-inlet-hope-island": {
+            "01-east-coastal-inlet-hope-island": {
               "title": "East Coastal Inlet (Hope Island)",
               "info": "A calm pebble cove on Hope Island’s east side (across from Pine Island Lighthouse), backed by dense spruce forest. Sheltered from open‑ocean swells but patrolled by coastal wolves and subject to strong tidal currents."
             },
-            "southeast-headland-nigei-island": {
+            "02-southeast-headland-nigei-island": {
               "title": "Southeast Headland (Nigei Island)",
               "info": "A windswept rocky point at Nigei’s southeastern tip, with almost no natural shelter. Rocky shoreline gives way to boggy woods; constant wind off Goletas Channel and the sound of crashing waves."
             },
-            "south-island-shore-hope-island": {
+            "03-south-island-shore-hope-island": {
               "title": "South Island Shore (Hope Island)",
               "info": "A long sand‑and‑gravel beach near Bull Harbour’s mouth, strewn with driftwood from fierce storms. Behind: salal thickets and giant cedars. The only team here was truly isolated on Hope Island."
             },
-            "central-creek-estuary-nigei-island": {
+            "04-central-creek-estuary-nigei-island": {
               "title": "Central Creek Estuary (Nigei Island)",
               "info": "Where a freshwater creek meets the sea on Bate Passage’s east side. Rich in shellfish and driftwood, very muddy at low tide, with thick forest and wolf tracks—truly in the island’s wild center."
             }
@@ -1164,19 +1164,19 @@
           "name": "Expedition Route: Hope and Nigei Wild Coast",
           "description": "The expedition route below connects these remote coastal points, each corresponding to a team’s drop-off in Season 3. Starting from the easternmost site and looping around, the route showcases the diverse terrain (from sheltered bays to rugged headlands) that teams had to endure.",
           "waypoints": {
-            "east-coastal-inlet-hope-island": {
+            "01-east-coastal-inlet-hope-island": {
               "title": "East Coastal Inlet (Hope Island)",
               "info": "A calm pebble cove on Hope Island’s east side (across from Pine Island Lighthouse), backed by dense spruce forest. Sheltered from open‑ocean swells but patrolled by coastal wolves and subject to strong tidal currents."
             },
-            "southeast-headland-nigei-island": {
+            "02-southeast-headland-nigei-island": {
               "title": "Southeast Headland (Nigei Island)",
               "info": "A windswept rocky point at Nigei’s southeastern tip, with almost no natural shelter. Rocky shoreline gives way to boggy woods; constant wind off Goletas Channel and the sound of crashing waves."
             },
-            "south-island-shore-hope-island": {
+            "03-south-island-shore-hope-island": {
               "title": "South Island Shore (Hope Island)",
               "info": "A long sand‑and‑gravel beach near Bull Harbour’s mouth, strewn with driftwood from fierce storms. Behind: salal thickets and giant cedars. The only team here was truly isolated on Hope Island."
             },
-            "central-creek-estuary-nigei-island": {
+            "04-central-creek-estuary-nigei-island": {
               "title": "Central Creek Estuary (Nigei Island)",
               "info": "Where a freshwater creek meets the sea on Bate Passage’s east side. Rich in shellfish and driftwood, very muddy at low tide, with thick forest and wolf tracks—truly in the island’s wild center."
             }
@@ -1347,19 +1347,19 @@
           "name": "Expedition Route: Hope and Nigei Wild Coast",
           "description": "The expedition route below connects these remote coastal points, each corresponding to a team’s drop-off in Season 3. Starting from the easternmost site and looping around, the route showcases the diverse terrain (from sheltered bays to rugged headlands) that teams had to endure.",
           "waypoints": {
-            "east-coastal-inlet-hope-island": {
+            "01-east-coastal-inlet-hope-island": {
               "title": "East Coastal Inlet (Hope Island)",
               "info": "A calm pebble cove on Hope Island’s east side (across from Pine Island Lighthouse), backed by dense spruce forest. Sheltered from open‑ocean swells but patrolled by coastal wolves and subject to strong tidal currents."
             },
-            "southeast-headland-nigei-island": {
+            "02-southeast-headland-nigei-island": {
               "title": "Southeast Headland (Nigei Island)",
               "info": "A windswept rocky point at Nigei’s southeastern tip, with almost no natural shelter. Rocky shoreline gives way to boggy woods; constant wind off Goletas Channel and the sound of crashing waves."
             },
-            "south-island-shore-hope-island": {
+            "03-south-island-shore-hope-island": {
               "title": "South Island Shore (Hope Island)",
               "info": "A long sand‑and‑gravel beach near Bull Harbour’s mouth, strewn with driftwood from fierce storms. Behind: salal thickets and giant cedars. The only team here was truly isolated on Hope Island."
             },
-            "central-creek-estuary-nigei-island": {
+            "04-central-creek-estuary-nigei-island": {
               "title": "Central Creek Estuary (Nigei Island)",
               "info": "Where a freshwater creek meets the sea on Bate Passage’s east side. Rich in shellfish and driftwood, very muddy at low tide, with thick forest and wolf tracks—truly in the island’s wild center."
             }
@@ -1530,19 +1530,19 @@
           "name": "Expedition Route: Hope and Nigei Wild Coast",
           "description": "The expedition route below connects these remote coastal points, each corresponding to a team’s drop-off in Season 3. Starting from the easternmost site and looping around, the route showcases the diverse terrain (from sheltered bays to rugged headlands) that teams had to endure.",
           "waypoints": {
-            "east-coastal-inlet-hope-island": {
+            "01-east-coastal-inlet-hope-island": {
               "title": "East Coastal Inlet (Hope Island)",
               "info": "A calm pebble cove on Hope Island’s east side (across from Pine Island Lighthouse), backed by dense spruce forest. Sheltered from open‑ocean swells but patrolled by coastal wolves and subject to strong tidal currents."
             },
-            "southeast-headland-nigei-island": {
+            "02-southeast-headland-nigei-island": {
               "title": "Southeast Headland (Nigei Island)",
               "info": "A windswept rocky point at Nigei’s southeastern tip, with almost no natural shelter. Rocky shoreline gives way to boggy woods; constant wind off Goletas Channel and the sound of crashing waves."
             },
-            "south-island-shore-hope-island": {
+            "03-south-island-shore-hope-island": {
               "title": "South Island Shore (Hope Island)",
               "info": "A long sand‑and‑gravel beach near Bull Harbour’s mouth, strewn with driftwood from fierce storms. Behind: salal thickets and giant cedars. The only team here was truly isolated on Hope Island."
             },
-            "central-creek-estuary-nigei-island": {
+            "04-central-creek-estuary-nigei-island": {
               "title": "Central Creek Estuary (Nigei Island)",
               "info": "Where a freshwater creek meets the sea on Bate Passage’s east side. Rich in shellfish and driftwood, very muddy at low tide, with thick forest and wolf tracks—truly in the island’s wild center."
             }

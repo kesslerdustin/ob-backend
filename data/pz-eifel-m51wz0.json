@@ -255,7 +255,7 @@
       "difficulty": "Moderate",
       "distance": "10 miles",
       "waypoints": {
-        "begin-at-vogelsang-ip": {
+        "01-begin-at-vogelsang-ip": {
           "coords": [
             50.585752,
             6.448006
@@ -264,7 +264,7 @@
           "type": "start",
           "images": []
         },
-        "urft-overlook": {
+        "02-urft-overlook": {
           "coords": [
             50.63711,
             6.441791
@@ -273,7 +273,7 @@
           "type": "viewpoint",
           "images": []
         },
-        "exploring-nature": {
+        "03-exploring-nature": {
           "coords": [
             50.6911,
             6.96454145
@@ -282,7 +282,7 @@
           "type": "trail",
           "images": []
         },
-        "finishing-the-day": {
+        "04-finishing-the-day": {
           "coords": [
             50.634545,
             6.476367
@@ -430,19 +430,19 @@
           "name": "From Fortresses to Forests",
           "description": "This is a one day tour by car, with varying stops to enjoy history, nature and food. \n\nNearby Attractions:\nHistoric Monschau: A half‑hour drive west, this timber‑framed town charms with cobbled streets and a medieval castle. \nHigh Fens (Hautes Fagnes): Cross into Belgium to wander its peat bogs and moorland trails, only 30 km south.",
           "waypoints": {
-            "begin-at-vogelsang-ip": {
+            "01-begin-at-vogelsang-ip": {
               "title": "Begin at Vogelsang IP",
               "info": "explore the documentation centre and surrounding historical bunkers."
             },
-            "urft-overlook": {
+            "02-urft-overlook": {
               "title": "Urft Overlook",
               "info": "Drive to the Kermeter viewpoint; picnic overlooking the Urft Reservoir."
             },
-            "exploring-nature": {
+            "03-exploring-nature": {
               "title": "Exploring nature",
               "info": "Hike a 5 km loop of the Wildnis Trail stage near Einruhr."
             },
-            "finishing-the-day": {
+            "04-finishing-the-day": {
               "title": "Finishing the day",
               "info": "Return via Heimbach for dinner at a local tavern."
             }
@@ -633,19 +633,19 @@
           "name": "Dalle fortezze alle foreste",
           "description": "Questo è un tour di un giorno in auto, con varie tappe per godersi storia, natura e cibo.\n\nAttrazioni nelle vicinanze:\nMonschau storica: a mezz'ora di auto a ovest, questa città con case a graticcio incanta con le sue strade acciottolate e un castello medievale.\nHigh Fens (Hautes Fagnes): attraversate il confine con il Belgio per passeggiare tra le sue torbiere e i sentieri di brughiera, a soli 30 km a sud.",
           "waypoints": {
-            "begin-at-vogelsang-ip": {
+            "01-begin-at-vogelsang-ip": {
               "title": "Inizio a Vogelsang IP",
               "info": "esplora il centro di documentazione e i bunker storici circostanti."
             },
-            "urft-overlook": {
+            "02-urft-overlook": {
               "title": "Punto panoramico sull'Urft",
               "info": "Guida fino al punto panoramico di Kermeter; picnic con vista sul bacino dell'Urft."
             },
-            "exploring-nature": {
+            "03-exploring-nature": {
               "title": "Esplorando la natura",
               "info": "Fai un'escursione di 5 km su un anello del sentiero Wildnis vicino a Einruhr."
             },
-            "finishing-the-day": {
+            "04-finishing-the-day": {
               "title": "Fine della giornata",
               "info": "Ritorna via Heimbach per cenare in una taverna locale."
             }
@@ -821,19 +821,19 @@
           "name": "Von Festungen zu Wäldern",
           "description": "Dies ist eine eintägige Autotour mit verschiedenen Stopps, um Geschichte, Natur und Essen zu genießen.\n\nNahegelegene Attraktionen:\nHistorisches Monschau: Eine halbe Autostunde westlich bezaubert diese Fachwerkstadt mit Kopfsteinpflasterstraßen und einer mittelalterlichen Burg.\nHohes Venn (Hautes Fagnes): Fahren Sie über die Grenze nach Belgien, um durch die Torfmoore und Heidelandschaften zu wandern, nur 30 km südlich.",
           "waypoints": {
-            "begin-at-vogelsang-ip": {
+            "01-begin-at-vogelsang-ip": {
               "title": "Beginn bei Vogelsang IP",
               "info": "erkunden Sie das Dokumentationszentrum und die umliegenden historischen Bunker."
             },
-            "urft-overlook": {
+            "02-urft-overlook": {
               "title": "Aussichtspunkt Urft",
               "info": "Fahren Sie zum Aussichtspunkt Kermeter; Picknick mit Blick auf den Urftstausee."
             },
-            "exploring-nature": {
+            "03-exploring-nature": {
               "title": "Natur erkunden",
               "info": "Wandern Sie eine 5 km lange Schleife des Wildnis-Trails in der Nähe von Einruhr."
             },
-            "finishing-the-day": {
+            "04-finishing-the-day": {
               "title": "Ausklang des Tages",
               "info": "Rückkehr über Heimbach zum Abendessen in einer lokalen Taverne."
             }
@@ -1009,19 +1009,19 @@
           "name": "De fortalezas a bosques",
           "description": "Este es un recorrido de un día en coche, con varias paradas para disfrutar de la historia, la naturaleza y la comida.\n\nAtracciones cercanas:\nMonschau histórico: A media hora en coche hacia el oeste, esta ciudad de entramado de madera encanta con sus calles empedradas y un castillo medieval.\nAltas Fagnes (Hautes Fagnes): Cruce a Bélgica para pasear por sus turberas y senderos de páramos, a solo 30 km al sur.",
           "waypoints": {
-            "begin-at-vogelsang-ip": {
+            "01-begin-at-vogelsang-ip": {
               "title": "Comienzo en Vogelsang IP",
               "info": "explore el centro de documentación y los búnkeres históricos circundantes."
             },
-            "urft-overlook": {
+            "02-urft-overlook": {
               "title": "Mirador del Urft",
               "info": "Conduzca hasta el mirador de Kermeter; picnic con vistas al embalse del Urft."
             },
-            "exploring-nature": {
+            "03-exploring-nature": {
               "title": "Explorando la naturaleza",
               "info": "Camine un bucle de 5 km del sendero Wildnis cerca de Einruhr."
             },
-            "finishing-the-day": {
+            "04-finishing-the-day": {
               "title": "Final del día",
               "info": "Regrese por Heimbach para cenar en una taberna local."
             }
@@ -1197,19 +1197,19 @@
           "name": "De Fortalezas a Florestas",
           "description": "Este é um passeio de um dia de carro, com várias paragens para desfrutar de história, natureza e comida.\n\nAtrações Próximas:\nMonschau Histórica: A meia hora de carro a oeste, esta cidade de enxaimel encanta com ruas de calçada e um castelo medieval.\nHigh Fens (Hautes Fagnes): Atravesse para a Bélgica para passear pelas suas turfeiras e trilhas de charneca, a apenas 30 km a sul.",
           "waypoints": {
-            "begin-at-vogelsang-ip": {
+            "01-begin-at-vogelsang-ip": {
               "title": "Comece em Vogelsang IP",
               "info": "explore o centro de documentação e os bunkers históricos circundantes."
             },
-            "urft-overlook": {
+            "02-urft-overlook": {
               "title": "Miradouro de Urft",
               "info": "Conduza até ao miradouro de Kermeter; piquenique com vista para o Reservatório de Urft."
             },
-            "exploring-nature": {
+            "03-exploring-nature": {
               "title": "A explorar a natureza",
               "info": "Caminhe um circuito de 5 km da etapa da Trilha Wildnis perto de Einruhr."
             },
-            "finishing-the-day": {
+            "04-finishing-the-day": {
               "title": "A terminar o dia",
               "info": "Regresse via Heimbach para jantar numa taberna local."
             }
@@ -1385,19 +1385,19 @@
           "name": "要塞から森へ",
           "description": "これは車での1日ツアーで、歴史、自然、食事を楽しむための様々な立ち寄りスポットがあります。\n\n近隣のアトラクション：\n歴史的なモンシャウ：西へ車で30分、この木組みの町は石畳の通りと中世の城で魅了します。\nホーエス・フェン（Hautes Fagnes）：国境を越えてベルギーに入り、わずか30km南にある泥炭湿地とムーアランドのトレイルを散策しましょう。",
           "waypoints": {
-            "begin-at-vogelsang-ip": {
+            "01-begin-at-vogelsang-ip": {
               "title": "フォーゲルザングIPから開始",
               "info": "ドキュメンテーションセンターと周辺の歴史的なバンカーを探索します。"
             },
-            "urft-overlook": {
+            "02-urft-overlook": {
               "title": "ウーフト展望台",
               "info": "ケルメーター展望台までドライブし、ウーフト貯水池を見下ろしながらピクニックをします。"
             },
-            "exploring-nature": {
+            "03-exploring-nature": {
               "title": "自然探検",
               "info": "アインルール近くのヴィルトニス・トレイルのステージの5kmループをハイキングします。"
             },
-            "finishing-the-day": {
+            "04-finishing-the-day": {
               "title": "一日の終わり",
               "info": "ハイムバッハ経由で戻り、地元の居酒屋で夕食をとります。"
             }
@@ -1573,19 +1573,19 @@
           "name": "Des forteresses aux forêts",
           "description": "Il s'agit d'une excursion d'une journée en voiture, avec divers arrêts pour profiter de l'histoire, de la nature et de la gastronomie.\n\nAttractions à proximité :\nMonschau historique : À une demi-heure de route à l'ouest, cette ville à colombages charme par ses rues pavées et son château médiéval.\nHautes Fagnes : Traversez la frontière belge pour vous promener dans ses tourbières et ses sentiers de landes, à seulement 30 km au sud.",
           "waypoints": {
-            "begin-at-vogelsang-ip": {
+            "01-begin-at-vogelsang-ip": {
               "title": "Départ à Vogelsang IP",
               "info": "explorez le centre de documentation et les bunkers historiques environnants."
             },
-            "urft-overlook": {
+            "02-urft-overlook": {
               "title": "Belvédère de l'Urft",
               "info": "Conduisez jusqu'au point de vue de Kermeter ; pique-nique avec vue sur le réservoir de l'Urft."
             },
-            "exploring-nature": {
+            "03-exploring-nature": {
               "title": "Explorer la nature",
               "info": "Randonnée sur une boucle de 5 km du sentier Wildnis près d'Einruhr."
             },
-            "finishing-the-day": {
+            "04-finishing-the-day": {
               "title": "Fin de la journée",
               "info": "Retour via Heimbach pour dîner dans une taverne locale."
             }

@@ -241,7 +241,7 @@
       "difficulty": "Moderate to difficult",
       "distance": "20+ miles",
       "waypoints": {
-        "wanaka-roys-bay": {
+        "01-wanaka-roys-bay": {
           "coords": [
             -44.693559,
             169.1354
@@ -252,7 +252,7 @@
             "partner-zones/pz-7vswS4-g02jer/tour/waypoints/wanaka-roys-bay/view-of-lake-wanaka-from-roys-bay-4675185948.jpg"
           ]
         },
-        "lindis-pass-summit": {
+        "02-lindis-pass-summit": {
           "coords": [
             -44.588327,
             169.64236
@@ -263,7 +263,7 @@
             "partner-zones/pz-7vswS4-g02jer/tour/waypoints/lindis-pass-summit/20250221-dji-0950.jpg"
           ]
         },
-        "lindis-pass-hotel-site": {
+        "03-lindis-pass-hotel-site": {
           "coords": [
             -44.700569,
             169.4943
@@ -272,7 +272,7 @@
           "type": "historic",
           "images": []
         },
-        "lindis-peak": {
+        "04-lindis-peak": {
           "coords": [
             -44.734193,
             169.467118
@@ -406,19 +406,19 @@
           "name": "Lindis Explorer Trail",
           "description": "A high-country survival route through the Wanaka–Lindis region (4 waypoints)",
           "waypoints": {
-            "wanaka-roys-bay": {
+            "01-wanaka-roys-bay": {
               "title": "Wanaka (Roys Bay)",
               "info": "Start at Lake Wānaka’s southern end (supply town and access point)."
             },
-            "lindis-pass-summit": {
+            "02-lindis-pass-summit": {
               "title": "Lindis Pass Summit",
               "info": "High alpine saddle (971 m) on SH8 – rugged tussock plateau with panoramic views"
             },
-            "lindis-pass-hotel-site": {
+            "03-lindis-pass-hotel-site": {
               "title": "Lindis Pass Hotel Site",
               "info": "Historic campsite and riverbank (ruins of 1860s goldfields hotel)"
             },
-            "lindis-peak": {
+            "04-lindis-peak": {
               "title": "Lindis Peak",
               "info": "A back-country summit above Old Faithful Rd; final water source for trekkers"
             }
@@ -596,19 +596,19 @@
           "name": "Lindis Explorer Trail",
           "description": "A high-country survival route through the Wanaka–Lindis region (4 waypoints)",
           "waypoints": {
-            "wanaka-roys-bay": {
+            "01-wanaka-roys-bay": {
               "title": "Wanaka (Roys Bay)",
               "info": "Start at Lake Wānaka’s southern end (supply town and access point)."
             },
-            "lindis-pass-summit": {
+            "02-lindis-pass-summit": {
               "title": "Lindis Pass Summit",
               "info": "High alpine saddle (971 m) on SH8 – rugged tussock plateau with panoramic views"
             },
-            "lindis-pass-hotel-site": {
+            "03-lindis-pass-hotel-site": {
               "title": "Lindis Pass Hotel Site",
               "info": "Historic campsite and riverbank (ruins of 1860s goldfields hotel)"
             },
-            "lindis-peak": {
+            "04-lindis-peak": {
               "title": "Lindis Peak",
               "info": "A back-country summit above Old Faithful Rd; final water source for trekkers"
             }
@@ -771,19 +771,19 @@
           "name": "Lindis-Explorer-Pfad",
           "description": "Eine Überlebensroute im Hochland durch die Region Wanaka–Lindis (4 Wegpunkte)",
           "waypoints": {
-            "wanaka-roys-bay": {
+            "01-wanaka-roys-bay": {
               "title": "Wanaka (Roys Bay)",
               "info": "Start am südlichen Ende des Lake Wānaka (Versorgungsstadt und Zugangspunkt)."
             },
-            "lindis-pass-summit": {
+            "02-lindis-pass-summit": {
               "title": "Lindis-Pass-Gipfel",
               "info": "Hochalpiner Sattel (971 m) an der SH8 – raues Tussock-Plateau mit Panoramablick."
             },
-            "lindis-pass-hotel-site": {
+            "03-lindis-pass-hotel-site": {
               "title": "Standort des Lindis-Pass-Hotels",
               "info": "Historischer Campingplatz und Flussufer (Ruinen des Goldgräberhotels aus den 1860er Jahren)."
             },
-            "lindis-peak": {
+            "04-lindis-peak": {
               "title": "Lindis Peak",
               "info": "Ein Gipfel im Hinterland oberhalb der Old Faithful Rd; letzte Wasserquelle für Wanderer."
             }
@@ -946,19 +946,19 @@
           "name": "Lindis Explorer Trail",
           "description": "A high-country survival route through the Wanaka–Lindis region (4 waypoints)",
           "waypoints": {
-            "wanaka-roys-bay": {
+            "01-wanaka-roys-bay": {
               "title": "Wanaka (Roys Bay)",
               "info": "Start at Lake Wānaka’s southern end (supply town and access point)."
             },
-            "lindis-pass-summit": {
+            "02-lindis-pass-summit": {
               "title": "Lindis Pass Summit",
               "info": "High alpine saddle (971 m) on SH8 – rugged tussock plateau with panoramic views"
             },
-            "lindis-pass-hotel-site": {
+            "03-lindis-pass-hotel-site": {
               "title": "Lindis Pass Hotel Site",
               "info": "Historic campsite and riverbank (ruins of 1860s goldfields hotel)"
             },
-            "lindis-peak": {
+            "04-lindis-peak": {
               "title": "Lindis Peak",
               "info": "A back-country summit above Old Faithful Rd; final water source for trekkers"
             }
@@ -1121,19 +1121,19 @@
           "name": "Lindis Explorer Trail",
           "description": "A high-country survival route through the Wanaka–Lindis region (4 waypoints)",
           "waypoints": {
-            "wanaka-roys-bay": {
+            "01-wanaka-roys-bay": {
               "title": "Wanaka (Roys Bay)",
               "info": "Start at Lake Wānaka’s southern end (supply town and access point)."
             },
-            "lindis-pass-summit": {
+            "02-lindis-pass-summit": {
               "title": "Lindis Pass Summit",
               "info": "High alpine saddle (971 m) on SH8 – rugged tussock plateau with panoramic views"
             },
-            "lindis-pass-hotel-site": {
+            "03-lindis-pass-hotel-site": {
               "title": "Lindis Pass Hotel Site",
               "info": "Historic campsite and riverbank (ruins of 1860s goldfields hotel)"
             },
-            "lindis-peak": {
+            "04-lindis-peak": {
               "title": "Lindis Peak",
               "info": "A back-country summit above Old Faithful Rd; final water source for trekkers"
             }
@@ -1296,19 +1296,19 @@
           "name": "Lindis Explorer Trail",
           "description": "A high-country survival route through the Wanaka–Lindis region (4 waypoints)",
           "waypoints": {
-            "wanaka-roys-bay": {
+            "01-wanaka-roys-bay": {
               "title": "Wanaka (Roys Bay)",
               "info": "Start at Lake Wānaka’s southern end (supply town and access point)."
             },
-            "lindis-pass-summit": {
+            "02-lindis-pass-summit": {
               "title": "Lindis Pass Summit",
               "info": "High alpine saddle (971 m) on SH8 – rugged tussock plateau with panoramic views"
             },
-            "lindis-pass-hotel-site": {
+            "03-lindis-pass-hotel-site": {
               "title": "Lindis Pass Hotel Site",
               "info": "Historic campsite and riverbank (ruins of 1860s goldfields hotel)"
             },
-            "lindis-peak": {
+            "04-lindis-peak": {
               "title": "Lindis Peak",
               "info": "A back-country summit above Old Faithful Rd; final water source for trekkers"
             }
@@ -1471,19 +1471,19 @@
           "name": "Lindis Explorer Trail",
           "description": "A high-country survival route through the Wanaka–Lindis region (4 waypoints)",
           "waypoints": {
-            "wanaka-roys-bay": {
+            "01-wanaka-roys-bay": {
               "title": "Wanaka (Roys Bay)",
               "info": "Start at Lake Wānaka’s southern end (supply town and access point)."
             },
-            "lindis-pass-summit": {
+            "02-lindis-pass-summit": {
               "title": "Lindis Pass Summit",
               "info": "High alpine saddle (971 m) on SH8 – rugged tussock plateau with panoramic views"
             },
-            "lindis-pass-hotel-site": {
+            "03-lindis-pass-hotel-site": {
               "title": "Lindis Pass Hotel Site",
               "info": "Historic campsite and riverbank (ruins of 1860s goldfields hotel)"
             },
-            "lindis-peak": {
+            "04-lindis-peak": {
               "title": "Lindis Peak",
               "info": "A back-country summit above Old Faithful Rd; final water source for trekkers"
             }

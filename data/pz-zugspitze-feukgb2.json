@@ -274,7 +274,7 @@
           "type": "start",
           "images": []
         },
-        "partnach-gorge": {
+        "02-partnach-gorge": {
           "coords": [
             47.46917,
             11.11861
@@ -469,7 +469,7 @@
               "title": "Garmisch‑Partenkirchen Station",
               "info": "Start (06:00 AM) at Garmisch‑Partenkirchen station: follow the signposted trail into the Reintal valley."
             },
-            "partnach-gorge": {
+            "02-partnach-gorge": {
               "title": "Partnach Gorge",
               "info": "07:00 AM – Partnach Gorge (1.5 km/0.9 mi; +50 m/+164 ft): traverse boardwalks through the dramatic canyon."
             },
@@ -678,7 +678,7 @@
               "title": "Stazione di Garmisch-Partenkirchen",
               "info": "Partenza (06:00) dalla stazione di Garmisch-Partenkirchen: seguire il sentiero segnalato nella valle Reintal."
             },
-            "partnach-gorge": {
+            "02-partnach-gorge": {
               "title": "Gola del Partnach",
               "info": "07:00 – Gola del Partnach (1,5 km/0,9 mi; +50 m/+164 piedi): attraversare le passerelle attraverso il suggestivo canyon."
             },
@@ -872,7 +872,7 @@
               "title": "Bahnhof Garmisch-Partenkirchen",
               "info": "Start (06:00 Uhr) am Bahnhof Garmisch-Partenkirchen: Folgen Sie dem ausgeschilderten Weg ins Reintal."
             },
-            "partnach-gorge": {
+            "02-partnach-gorge": {
               "title": "Partnachklamm",
               "info": "07:00 Uhr – Partnachklamm (1,5 km/0,9 mi; +50 m/+164 ft): Überqueren Sie Stege durch die dramatische Schlucht."
             },
@@ -1066,7 +1066,7 @@
               "title": "Estación de Garmisch-Partenkirchen",
               "info": "Inicio (06:00) en la estación de Garmisch-Partenkirchen: siga el sendero señalizado hacia el valle de Reintal."
             },
-            "partnach-gorge": {
+            "02-partnach-gorge": {
               "title": "Desfiladero de Partnach",
               "info": "07:00 – Desfiladero de Partnach (1,5 km/0,9 mi; +50 m/+164 pies): atraviese pasarelas por el espectacular cañón."
             },
@@ -1260,7 +1260,7 @@
               "title": "Estação de Garmisch-Partenkirchen",
               "info": "Início (06:00) na estação de Garmisch-Partenkirchen: siga o trilho sinalizado para o vale de Reintal."
             },
-            "partnach-gorge": {
+            "02-partnach-gorge": {
               "title": "Desfiladeiro de Partnach",
               "info": "07:00 – Desfiladeiro de Partnach (1,5 km/0,9 mi; +50 m/+164 pés): atravesse passadiços pelo desfiladeiro dramático."
             },
@@ -1454,7 +1454,7 @@
               "title": "ガルミッシュ・パルテンキルヘン駅",
               "info": "ガルミッシュ・パルテンキルヘン駅をスタート（午前6:00）：標識に従ってラインタール渓谷へ。"
             },
-            "partnach-gorge": {
+            "02-partnach-gorge": {
               "title": "パルトナッハ渓谷",
               "info": "午前7:00 – パルトナッハ渓谷（1.5km/0.9mi; +50m/+164ft）：壮大な峡谷の遊歩道を横断。"
             },
@@ -1648,7 +1648,7 @@
               "title": "Gare de Garmisch-Partenkirchen",
               "info": "Départ (06h00) à la gare de Garmisch-Partenkirchen : suivre le sentier balisé dans la vallée de Reintal."
             },
-            "partnach-gorge": {
+            "02-partnach-gorge": {
               "title": "Gorges de la Partnach",
               "info": "07h00 – Gorges de la Partnach (1,5 km/0,9 mi ; +50 m/+164 pi) : traversez les passerelles à travers le canyon spectaculaire."
             },

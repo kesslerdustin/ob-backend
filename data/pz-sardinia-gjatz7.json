@@ -213,7 +213,7 @@
       "difficulty": "Easy to moderate",
       "distance": "20+ miles",
       "waypoints": {
-        "nora-archaeological-park": {
+        "01-nora-archaeological-park": {
           "coords": [
             38.984,
             9.0163
@@ -222,7 +222,7 @@
           "type": "historic",
           "images": []
         },
-        "su-giudeu-beach": {
+        "02-su-giudeu-beach": {
           "coords": [
             38.8822,
             8.8643
@@ -231,7 +231,7 @@
           "type": "water",
           "images": []
         },
-        "tuerredda-bay": {
+        "03-tuerredda-bay": {
           "coords": [
             38.8953,
             8.8861
@@ -393,15 +393,15 @@
           "name": "South Sardinia Coastal Gems",
           "description": "Discover three of southern Sardinia’s most captivating coastal sites on a half‑day excursion. Begin with the ancient ruins of Nora overlooking a tranquil bay, then unwind on the powdery sands of Su Giudeu backed by rolling dunes, and finish at the crystal‑clear waters of Tuerredda Bay—each stop just a short drive apart and offering history, scenery and perfect swimming spots.",
           "waypoints": {
-            "nora-archaeological-park": {
+            "01-nora-archaeological-park": {
               "title": "Nora Archaeological Park",
               "info": "Wander among Phoenician, Carthaginian and Roman remains on a seaside promontory, with mosaics, temples and a cliff‑side theatre overlooking the Mediterranean."
             },
-            "su-giudeu-beach": {
+            "02-su-giudeu-beach": {
               "title": "Su Giudeu Beach",
               "info": "Relax on fine white sand fringed by juniper and dunes, swim in shallow clear waters, or climb the ridge for panoramic views of the Laguna di Chia and tiny offshore islets."
             },
-            "tuerredda-bay": {
+            "03-tuerredda-bay": {
               "title": "Tuerredda Bay",
               "info": "End at one of Sardinia’s most pristine coves, a sheltered horseshoe of sand and sapphire water ideal for snorkeling, kayaking or simply soaking up the sun."
             }
@@ -527,15 +527,15 @@
           "name": "Gioielli costieri della Sardegna meridionale",
           "description": "Scopri tre dei siti costieri più affascinanti della Sardegna meridionale con un'escursione di mezza giornata. Inizia con le antiche rovine di Nora che si affacciano su una baia tranquilla, poi rilassati sulle sabbie impalpabili di Su Giudeu, circondate da dune ondulate, e concludi nelle acque cristalline della Baia di Tuerredda. Ogni tappa è a breve distanza in auto e offre storia, paesaggi e luoghi perfetti per nuotare.",
           "waypoints": {
-            "nora-archaeological-park": {
+            "01-nora-archaeological-park": {
               "title": "Parco Archeologico di Nora",
               "info": "Passeggia tra i resti fenici, cartaginesi e romani su un promontorio sul mare, con mosaici, templi e un teatro a picco sul Mediterraneo."
             },
-            "su-giudeu-beach": {
+            "02-su-giudeu-beach": {
               "title": "Spiaggia di Su Giudeu",
               "info": "Rilassati sulla sabbia bianca e fine orlata da ginepri e dune, nuota in acque basse e limpide o sali sul crinale per godere di una vista panoramica sulla Laguna di Chia e sui piccoli isolotti al largo."
             },
-            "tuerredda-bay": {
+            "03-tuerredda-bay": {
               "title": "Baia di Tuerredda",
               "info": "Termina in una delle calette più incontaminate della Sardegna, un ferro di cavallo riparato di sabbia e acqua color zaffiro, ideale per lo snorkeling, il kayak o semplicemente per prendere il sole."
             }
@@ -661,15 +661,15 @@
           "name": "Küstenschätze Südsardiniens",
           "description": "Entdecken Sie auf einem Halbtagesausflug drei der faszinierendsten Küstenorte Südsardiniens. Beginnen Sie mit den antiken Ruinen von Nora mit Blick auf eine ruhige Bucht, entspannen Sie sich dann auf dem feinen Sand von Su Giudeu vor sanften Dünen und beenden Sie den Ausflug im kristallklaren Wasser der Bucht von Tuerredda – jede Station ist nur eine kurze Autofahrt entfernt und bietet Geschichte, Landschaft und perfekte Badestellen.",
           "waypoints": {
-            "nora-archaeological-park": {
+            "01-nora-archaeological-park": {
               "title": "Archäologischer Park von Nora",
               "info": "Spazieren Sie zwischen phönizischen, karthagischen und römischen Überresten auf einer Landzunge am Meer, mit Mosaiken, Tempeln und einem Klippentheater mit Blick auf das Mittelmeer."
             },
-            "su-giudeu-beach": {
+            "02-su-giudeu-beach": {
               "title": "Strand Su Giudeu",
               "info": "Entspannen Sie sich auf feinem weißen Sand, gesäumt von Wacholder und Dünen, schwimmen Sie in flachem, klarem Wasser oder erklimmen Sie den Bergrücken für einen Panoramablick auf die Laguna di Chia und die winzigen vorgelagerten Inseln."
             },
-            "tuerredda-bay": {
+            "03-tuerredda-bay": {
               "title": "Bucht von Tuerredda",
               "info": "Beenden Sie den Tag in einer der unberührtesten Buchten Sardiniens, einer geschützten hufeisenförmigen Bucht mit Sand und saphirblauem Wasser, ideal zum Schnorcheln, Kajakfahren oder einfach nur zum Sonnenbaden."
             }
@@ -795,15 +795,15 @@
           "name": "Joyas costeras del sur de Cerdeña",
           "description": "Descubra tres de los enclaves costeros más cautivadores del sur de Cerdeña en una excursión de medio día. Empiece por las antiguas ruinas de Nora, con vistas a una tranquila bahía; después, relájese en las arenas de Su Giudeu, rodeada de dunas, y termine en las aguas cristalinas de la bahía de Tuerredda. Todas las paradas están a poca distancia en coche y ofrecen historia, paisajes y lugares perfectos para nadar.",
           "waypoints": {
-            "nora-archaeological-park": {
+            "01-nora-archaeological-park": {
               "title": "Parque Arqueológico de Nora",
               "info": "Pasee entre restos fenicios, cartagineses y romanos en un promontorio junto al mar, con mosaicos, templos y un teatro en un acantilado con vistas al Mediterráneo."
             },
-            "su-giudeu-beach": {
+            "02-su-giudeu-beach": {
               "title": "Playa de Su Giudeu",
               "info": "Relájese en la fina arena blanca bordeada de enebros y dunas, nade en aguas claras y poco profundas o suba a la cresta para disfrutar de las vistas panorámicas de la laguna de Chia y los pequeños islotes cercanos a la costa."
             },
-            "tuerredda-bay": {
+            "03-tuerredda-bay": {
               "title": "Bahía de Tuerredda",
               "info": "Termine en una de las calas más vírgenes de Cerdeña, una bahía resguardada en forma de herradura de arena y aguas de color zafiro, ideal para bucear, hacer kayak o simplemente tomar el sol."
             }
@@ -929,15 +929,15 @@
           "name": "Jóias costeiras do Sul da Sardenha",
           "description": "Descubra três dos locais costeiros mais cativantes do sul da Sardenha numa excursão de meio dia. Comece com as antigas ruínas de Nora, com vista para uma baía tranquila, depois relaxe nas areias finas de Su Giudeu, rodeada por dunas ondulantes, e termine nas águas cristalinas da Baía de Tuerredda — cada paragem fica a uma curta distância de carro e oferece história, paisagens e locais perfeitos para nadar.",
           "waypoints": {
-            "nora-archaeological-park": {
+            "01-nora-archaeological-park": {
               "title": "Parque Arqueológico de Nora",
               "info": "Passeie entre vestígios fenícios, cartagineses e romanos num promontório à beira-mar, com mosaicos, templos e um teatro na falésia com vista para o Mediterrâneo."
             },
-            "su-giudeu-beach": {
+            "02-su-giudeu-beach": {
               "title": "Praia de Su Giudeu",
               "info": "Relaxe na areia branca e fina, rodeada por zimbros e dunas, nade em águas límpidas e pouco profundas, ou suba ao cume para ter vistas panorâmicas da Laguna di Chia e das pequenas ilhotas ao largo da costa."
             },
-            "tuerredda-bay": {
+            "03-tuerredda-bay": {
               "title": "Baía de Tuerredda",
               "info": "Termine numa das enseadas mais imaculadas da Sardenha, uma ferradura abrigada de areia e água safira, ideal para snorkeling, caiaque ou simplesmente para apanhar sol."
             }
@@ -1063,15 +1063,15 @@
           "name": "南サルデーニャの海岸の宝石",
           "description": "半日ツアーで南サルデーニャの最も魅力的な3つの海岸スポットを発見しましょう。穏やかな湾を見下ろす古代ノラの遺跡から始め、次に起伏のある砂丘を背景にしたス・ジュデウのパウダーサンドでリラックスし、最後にトゥエレッダ湾の透き通った水で締めくくります。各停留所は車ですぐの距離にあり、歴史、風景、そして完璧な海水浴スポットを提供します。",
           "waypoints": {
-            "nora-archaeological-park": {
+            "01-nora-archaeological-park": {
               "title": "ノラ考古学公園",
               "info": "海辺の岬にあるフェニキア、カルタゴ、ローマの遺跡を散策。モザイク、神殿、地中海を見下ろす崖の上の劇場があります。"
             },
-            "su-giudeu-beach": {
+            "02-su-giudeu-beach": {
               "title": "ス・ジュデウ・ビーチ",
               "info": "ジュニパーと砂丘に縁取られた白い砂浜でリラックスしたり、浅く澄んだ水で泳いだり、尾根に登ってキアのラグーンや沖合の小さな島々のパノラマビューを楽しんだりできます。"
             },
-            "tuerredda-bay": {
+            "03-tuerredda-bay": {
               "title": "トゥエレッダ湾",
               "info": "サルデーニャで最も手付かずの入り江の一つで締めくくります。砂とサファイア色の水が広がる保護された馬蹄形の入り江は、シュノーケリング、カヤック、または単に日光浴をするのに最適です。"
             }
@@ -1197,15 +1197,15 @@
           "name": "Joyaux côtiers du sud de la Sardaigne",
           "description": "Découvrez trois des sites côtiers les plus captivants du sud de la Sardaigne lors d'une excursion d'une demi-journée. Commencez par les ruines antiques de Nora surplombant une baie tranquille, puis détendez-vous sur le sable fin de Su Giudeu, adossé à des dunes vallonnées, et terminez dans les eaux cristallines de la baie de Tuerredda. Chaque arrêt est à une courte distance en voiture et offre histoire, paysages et lieux de baignade parfaits.",
           "waypoints": {
-            "nora-archaeological-park": {
+            "01-nora-archaeological-park": {
               "title": "Parc archéologique de Nora",
               "info": "Déambulez parmi les vestiges phéniciens, carthaginois et romains sur un promontoire en bord de mer, avec des mosaïques, des temples et un théâtre à flanc de falaise surplombant la Méditerranée."
             },
-            "su-giudeu-beach": {
+            "02-su-giudeu-beach": {
               "title": "Plage de Su Giudeu",
               "info": "Détendez-vous sur du sable blanc et fin bordé de genévriers et de dunes, nagez dans des eaux claires et peu profondes, ou grimpez sur la crête pour une vue panoramique sur la lagune de Chia et les petits îlots au large."
             },
-            "tuerredda-bay": {
+            "03-tuerredda-bay": {
               "title": "Baie de Tuerredda",
               "info": "Terminez dans l'une des criques les plus préservées de Sardaigne, une anse abritée en forme de fer à cheval, avec du sable et une eau saphir, idéale pour la plongée avec tuba, le kayak ou simplement pour prendre le soleil."
             }

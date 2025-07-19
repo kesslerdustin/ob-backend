@@ -265,7 +265,7 @@
       "difficulty": "Easy",
       "distance": "20+ miles",
       "waypoints": {
-        "start-at-lake-titisee": {
+        "01-start-at-lake-titisee": {
           "coords": [
             47.90911,
             8.12852
@@ -274,7 +274,7 @@
           "type": "start",
           "images": []
         },
-        "drive-to-the-feldberg": {
+        "02-drive-to-the-feldberg": {
           "coords": [
             47.87861,
             8.01111
@@ -283,7 +283,7 @@
           "type": "viewpoint",
           "images": []
         },
-        "sidetrip-to-todtnau-wasserfall": {
+        "03-sidetrip-to-todtnau-wasserfall": {
           "coords": [
             47.88,
             7.903
@@ -292,7 +292,7 @@
           "type": "water",
           "images": []
         },
-        "return-via-the-schwarzwaldhochstrae": {
+        "04-return-via-the-schwarzwaldhochstrae": {
           "coords": [
             48.57687,
             8.35522
@@ -452,19 +452,19 @@
           "name": "Day Tour: “Titisee–Feldberg Circuit”",
           "description": "This is a day tour best taken by car. ",
           "waypoints": {
-            "start-at-lake-titisee": {
+            "01-start-at-lake-titisee": {
               "title": "Start at Lake Titisee",
               "info": "rent a paddle boat or stroll the lakeside."
             },
-            "drive-to-the-feldberg": {
+            "02-drive-to-the-feldberg": {
               "title": " Drive to the Feldberg",
               "info": "Drive to the Feldberg summit parking, then hike to the peak."
             },
-            "sidetrip-to-todtnau-wasserfall": {
+            "03-sidetrip-to-todtnau-wasserfall": {
               "title": "Side‑trip to Todtnau Wasserfall",
               "info": "A 15 min drive for a quick waterfall walk."
             },
-            "return-via-the-schwarzwaldhochstrae": {
+            "04-return-via-the-schwarzwaldhochstrae": {
               "title": "Return via the Schwarzwaldhochstraße",
               "info": "Pausing at Ruhestein viewpoint for sunset."
             }
@@ -668,19 +668,19 @@
           "name": "Tour di un giorno: \"Circuito Titisee–Feldberg\"",
           "description": "Questo è un tour di un giorno da fare preferibilmente in auto.",
           "waypoints": {
-            "start-at-lake-titisee": {
+            "01-start-at-lake-titisee": {
               "title": "Partenza dal lago Titisee",
               "info": "noleggiate un pedalò o passeggiate sul lungolago."
             },
-            "drive-to-the-feldberg": {
+            "02-drive-to-the-feldberg": {
               "title": "In auto fino al Feldberg",
               "info": "Guidate fino al parcheggio della cima del Feldberg, poi fate un'escursione fino alla vetta."
             },
-            "sidetrip-to-todtnau-wasserfall": {
+            "03-sidetrip-to-todtnau-wasserfall": {
               "title": "Deviazione alle cascate di Todtnau",
               "info": "Un viaggio in auto di 15 minuti per una breve passeggiata alle cascate."
             },
-            "return-via-the-schwarzwaldhochstrae": {
+            "04-return-via-the-schwarzwaldhochstrae": {
               "title": "Ritorno tramite la Schwarzwaldhochstraße",
               "info": "Sosta al punto panoramico di Ruhestein per il tramonto."
             }
@@ -869,19 +869,19 @@
           "name": "Tagestour: „Rundkurs Titisee–Feldberg“",
           "description": "Dies ist eine Tagestour, die am besten mit dem Auto unternommen wird.",
           "waypoints": {
-            "start-at-lake-titisee": {
+            "01-start-at-lake-titisee": {
               "title": "Start am Titisee",
               "info": "mieten Sie ein Tretboot oder spazieren Sie am Seeufer entlang."
             },
-            "drive-to-the-feldberg": {
+            "02-drive-to-the-feldberg": {
               "title": "Fahrt zum Feldberg",
               "info": "Fahren Sie zum Parkplatz am Feldberggipfel und wandern Sie dann zum Gipfel."
             },
-            "sidetrip-to-todtnau-wasserfall": {
+            "03-sidetrip-to-todtnau-wasserfall": {
               "title": "Abstecher zum Todtnauer Wasserfall",
               "info": "Eine 15-minütige Fahrt für einen kurzen Spaziergang zum Wasserfall."
             },
-            "return-via-the-schwarzwaldhochstrae": {
+            "04-return-via-the-schwarzwaldhochstrae": {
               "title": "Rückkehr über die Schwarzwaldhochstraße",
               "info": "Pause am Aussichtspunkt Ruhestein zum Sonnenuntergang."
             }
@@ -1070,19 +1070,19 @@
           "name": "Excursión de un día: \"Circuito Titisee–Feldberg\"",
           "description": "Esta es una excursión de un día que es mejor hacer en coche.",
           "waypoints": {
-            "start-at-lake-titisee": {
+            "01-start-at-lake-titisee": {
               "title": "Comienzo en el lago Titisee",
               "info": "alquile un bote de remos o pasee por la orilla del lago."
             },
-            "drive-to-the-feldberg": {
+            "02-drive-to-the-feldberg": {
               "title": "Conduzca hasta el Feldberg",
               "info": "Conduzca hasta el aparcamiento de la cumbre del Feldberg y luego camine hasta la cima."
             },
-            "sidetrip-to-todtnau-wasserfall": {
+            "03-sidetrip-to-todtnau-wasserfall": {
               "title": "Desvío a la cascada de Todtnau",
               "info": "Un trayecto de 15 minutos en coche para un paseo rápido por la cascada."
             },
-            "return-via-the-schwarzwaldhochstrae": {
+            "04-return-via-the-schwarzwaldhochstrae": {
               "title": "Regreso por la Schwarzwaldhochstraße",
               "info": "Haciendo una pausa en el mirador de Ruhestein para ver el atardecer."
             }
@@ -1271,19 +1271,19 @@
           "name": "Passeio de um dia: “Circuito Titisee–Feldberg”",
           "description": "Este é um passeio de um dia que é melhor fazer de carro.",
           "waypoints": {
-            "start-at-lake-titisee": {
+            "01-start-at-lake-titisee": {
               "title": "Comece no Lago Titisee",
               "info": "alugue um pedalinho ou passeie à beira do lago."
             },
-            "drive-to-the-feldberg": {
+            "02-drive-to-the-feldberg": {
               "title": "Dirija até o Feldberg",
               "info": "Dirija até o estacionamento do cume do Feldberg e, em seguida, caminhe até o pico."
             },
-            "sidetrip-to-todtnau-wasserfall": {
+            "03-sidetrip-to-todtnau-wasserfall": {
               "title": "Desvio para a Cascata de Todtnau",
               "info": "Uma viagem de 15 minutos de carro para uma caminhada rápida até a cachoeira."
             },
-            "return-via-the-schwarzwaldhochstrae": {
+            "04-return-via-the-schwarzwaldhochstrae": {
               "title": "Retorno pela Schwarzwaldhochstraße",
               "info": "Pausando no mirante de Ruhestein para o pôr do sol."
             }
@@ -1472,19 +1472,19 @@
           "name": "日帰りツアー：「ティティゼー-フェルトベルク周遊」",
           "description": "この日帰りツアーは車での移動が最適です。",
           "waypoints": {
-            "start-at-lake-titisee": {
+            "01-start-at-lake-titisee": {
               "title": "ティティ湖からスタート",
               "info": "パドルボートをレンタルしたり、湖畔を散策したりできます。"
             },
-            "drive-to-the-feldberg": {
+            "02-drive-to-the-feldberg": {
               "title": "フェルトベルクへドライブ",
               "info": "フェルトベルク山頂の駐車場まで行き、そこから山頂までハイキング。"
             },
-            "sidetrip-to-todtnau-wasserfall": {
+            "03-sidetrip-to-todtnau-wasserfall": {
               "title": "トトナウの滝へ寄り道",
               "info": "車で15分ほどで、滝を散策できます。"
             },
-            "return-via-the-schwarzwaldhochstrae": {
+            "04-return-via-the-schwarzwaldhochstrae": {
               "title": "シュヴァルツヴァルト高地道路経由で帰路へ",
               "info": "ルーエシュタインの展望台で夕日を眺めながら休憩。"
             }
@@ -1673,19 +1673,19 @@
           "name": "Excursion d'une journée : \"Circuit Titisee-Feldberg\"",
           "description": "Il s'agit d'une excursion d'une journée à faire de préférence en voiture.",
           "waypoints": {
-            "start-at-lake-titisee": {
+            "01-start-at-lake-titisee": {
               "title": "Départ au lac Titisee",
               "info": "louez un pédalo ou promenez-vous au bord du lac."
             },
-            "drive-to-the-feldberg": {
+            "02-drive-to-the-feldberg": {
               "title": "Conduire jusqu'au Feldberg",
               "info": "Conduisez jusqu'au parking du sommet du Feldberg, puis faites une randonnée jusqu'au sommet."
             },
-            "sidetrip-to-todtnau-wasserfall": {
+            "03-sidetrip-to-todtnau-wasserfall": {
               "title": "Détour par la cascade de Todtnau",
               "info": "Un trajet de 15 minutes en voiture pour une petite promenade jusqu'à la cascade."
             },
-            "return-via-the-schwarzwaldhochstrae": {
+            "04-return-via-the-schwarzwaldhochstrae": {
               "title": "Retour par la Schwarzwaldhochstraße",
               "info": "Pause au point de vue de Ruhestein pour le coucher du soleil."
             }
