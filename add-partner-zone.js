@@ -523,7 +523,7 @@ async function processImages(obj, imagesDir, uploadedFiles = new Set()) {
 }
 
 /**
- * Generates geohashes for efficient geographic querying
+ * Generates geohashes for efficient geographic querying (OPTIMIZED)
  * @param {number} latitude 
  * @param {number} longitude 
  * @param {number} radiusKm Search radius in kilometers (default 50km)
@@ -532,68 +532,51 @@ async function processImages(obj, imagesDir, uploadedFiles = new Set()) {
 function generateGeohashes(latitude, longitude, radiusKm = 50) {
   const geohashes = [];
   
-  // Generate multiple precision levels for efficient querying
-  // Precision 4: ~20km x 20km boxes
-  // Precision 5: ~4.9km x 4.9km boxes  
-  // Precision 6: ~1.2km x 0.6km boxes
-  // Precision 7: ~152.9m x 152.4m boxes
+  // Determine optimal precision based on radius
+  // Precision 4: ~20km boxes (for very large areas)
+  // Precision 5: ~5km boxes (for large areas) 
+  // Precision 6: ~1.2km boxes (for medium areas)
+  // Precision 7: ~150m boxes (for small areas)
   
-  // For large radii, we need to cover the entire search area, not just center + neighbors
-  const precision = radiusKm > 100 ? 4 : radiusKm > 50 ? 5 : 6;
+  let primaryPrecision;
+  if (radiusKm > 100) primaryPrecision = 4;
+  else if (radiusKm > 25) primaryPrecision = 5;
+  else if (radiusKm > 5) primaryPrecision = 6;
+  else primaryPrecision = 7;
   
-  // Calculate approximate grid size needed to cover the radius
-  // At precision 4: ~20km boxes, precision 5: ~5km boxes, precision 6: ~1.2km boxes
-  const boxSizeKm = precision === 4 ? 20 : precision === 5 ? 5 : 1.2;
-  const gridSize = Math.ceil(radiusKm / boxSizeKm) * 2 + 1; // +1 for center, *2 for both directions
+  console.log(`🔗 Generating geohashes for ${radiusKm}km radius using primary precision ${primaryPrecision}`);
   
-  console.log(`🔗 Generating geohashes for ${radiusKm}km radius using precision ${precision} (${boxSizeKm}km boxes, ${gridSize}x${gridSize} grid)`);
+  // 1. Add center geohash at primary precision
+  const centerHash = geohash.encode(latitude, longitude, primaryPrecision);
+  geohashes.push(centerHash);
   
-  // Convert radius to approximate lat/lng degrees
-  const latDegreeKm = 111; // Approximate km per degree latitude
-  const lngDegreeKm = 111 * Math.cos(latitude * Math.PI / 180); // Adjusted for longitude
+  // 2. Add immediate neighbors of center (8 neighbors)
+  const neighbors = geohash.neighbors(centerHash);
+  geohashes.push(...Object.values(neighbors));
   
-  const latStep = (boxSizeKm / latDegreeKm);
-  const lngStep = (boxSizeKm / lngDegreeKm);
-  
-  const halfGrid = Math.floor(gridSize / 2);
-  
-  // Generate grid of geohashes to cover the entire radius
-  for (let latOffset = -halfGrid; latOffset <= halfGrid; latOffset++) {
-    for (let lngOffset = -halfGrid; lngOffset <= halfGrid; lngOffset++) {
-      const gridLat = latitude + (latOffset * latStep);
-      const gridLng = longitude + (lngOffset * lngStep);
-      
-      // Check if this grid point is within the radius
-      const distance = Math.sqrt(
-        Math.pow((gridLat - latitude) * latDegreeKm, 2) + 
-        Math.pow((gridLng - longitude) * lngDegreeKm, 2)
-      );
-      
-      if (distance <= radiusKm) {
-        const hash = geohash.encode(gridLat, gridLng, precision);
-        geohashes.push(hash);
-        
-        // Also add neighbors for edge cases at zone boundaries
-        if (latOffset === 0 && lngOffset === 0) { // Only for center point to avoid too many
-          const neighbors = geohash.neighbors(hash);
-          geohashes.push(...Object.values(neighbors));
-        }
-      }
-    }
+  // 3. For larger radii, add one ring of neighbor's neighbors
+  if (radiusKm > 25) {
+    const secondRingHashes = new Set();
+    Object.values(neighbors).forEach(neighborHash => {
+      const neighborNeighbors = geohash.neighbors(neighborHash);
+      Object.values(neighborNeighbors).forEach(hash => secondRingHashes.add(hash));
+    });
+    geohashes.push(...secondRingHashes);
   }
   
-  // Also generate some higher precision hashes around center for nearby queries
-  const centerPrecisions = [precision + 1, precision + 2].filter(p => p <= 7);
-  for (const p of centerPrecisions) {
-    const centerHash = geohash.encode(latitude, longitude, p);
-    geohashes.push(centerHash);
-    const neighbors = geohash.neighbors(centerHash);
-    geohashes.push(...Object.values(neighbors));
+  // 4. Add higher precision center hash for nearby queries
+  if (primaryPrecision < 7) {
+    const higherPrecisionHash = geohash.encode(latitude, longitude, primaryPrecision + 1);
+    geohashes.push(higherPrecisionHash);
+    
+    // Add neighbors of higher precision hash
+    const higherNeighbors = geohash.neighbors(higherPrecisionHash);
+    geohashes.push(...Object.values(higherNeighbors));
   }
   
   // Remove duplicates and return
   const uniqueHashes = [...new Set(geohashes)];
-  console.log(`🔗 Generated ${uniqueHashes.length} unique geohashes (from ${geohashes.length} total)`);
+  console.log(`🔗 Generated ${uniqueHashes.length} unique geohashes (optimized approach)`);
   return uniqueHashes;
 }
 
