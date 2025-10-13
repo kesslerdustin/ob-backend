@@ -1,0 +1,1424 @@
+{
+  "likes": [],
+  "id": "pz-20251013-7vsWS5",
+  "author": "Wildscope",
+  "priority": 1,
+  "official": true,
+  "active": true,
+  "searchRadius": 50,
+  "center": [
+    -4.176944,
+    -69.970136
+  ],
+  "areaPolygon": [],
+  "customStyle": {
+    "color": "#2e8316",
+    "icon": "tree-outline"
+  },
+  "heroImage": {
+    "storageRef": "partner-zones/pz-20251013-7vsWS5/hero/amazon-ciat-4.jpg",
+    "priority": "high",
+    "imageSource": "NEIL PALMER PHOTOGRAPHY"
+  },
+  "contact": {
+    "website": "",
+    "phone": "",
+    "email": "",
+    "emergencyPhone": ""
+  },
+  "historicalInfo": {
+    "icon": "history_edu",
+    "images": {
+      "the-port-of-leticia": {
+        "storageRef": "partner-zones/pz-20251013-7vsWS5/history/puerto-de-leticia.jpg",
+        "imageSource": "Wikimedia Commons"
+      }
+    }
+  },
+  "quiz": {
+    "settings": {
+      "timePerQuestion": 30,
+      "passingScore": 70,
+      "randomizeQuestions": true,
+      "showExplanations": true
+    },
+    "rewards": {
+      "bronzeScore": 60,
+      "silverScore": 80,
+      "goldScore": 90,
+      "completionAchievement": ""
+    },
+    "questions": {
+      "where-is-leticia-located": {
+        "type": "multiple_choice",
+        "options": [
+          "Only in Brazil",
+          "At the Colombia–Peru–Brazil border",
+          "On the Pacific coast",
+          "In the high Andes"
+        ],
+        "correctOption": 1
+      },
+      "what-is-leticias-predominant-climate": {
+        "type": "multiple_choice",
+        "options": [
+          "Desert",
+          "Temperate oceanic",
+          "Tropical rainforest",
+          "Subarctic"
+        ],
+        "correctOption": 2
+      },
+      "which-statement-about-the-amazon-is-correct": {
+        "type": "multiple_choice",
+        "options": [
+          "It’s <1 million km²",
+          "~6.7 million km² biome",
+          "Entirely in Brazil",
+          "Located in Europe and Africa"
+        ],
+        "correctOption": 1
+      },
+      "lake-tarapoto-is-especially-associated-with": {
+        "type": "multiple_choice",
+        "options": [
+          "Emperor penguins",
+          "Pink river dolphins",
+          "Captive anacondas",
+          "Prianhas"
+        ],
+        "correctOption": 1
+      },
+      "what-resolved-the-193233-leticia-border-crisis": {
+        "type": "multiple_choice",
+        "options": [
+          "A volcano",
+          "A gold rush",
+          "League of Nations arbitration upholding treaties",
+          "A major earthquake"
+        ],
+        "correctOption": 2
+      },
+      "how-do-most-visitors-reach-leticia-from-the-rest-o": {
+        "type": "multiple_choice",
+        "options": [
+          "By highway from Bogotá",
+          "By domestic flight to LET",
+          "By train from Iquitos",
+          "By car ferry from Cartagena"
+        ],
+        "correctOption": 1
+      }
+    }
+  },
+  "stats": {
+    "area": {
+      "icon": "resize",
+      "value": "6.7 (km²)",
+      "unit": "million",
+      "secondaryValue": "",
+      "secondaryUnit": ""
+    },
+    "department-size": {
+      "icon": "water",
+      "value": "109,665 km²",
+      "unit": "",
+      "secondaryValue": "",
+      "secondaryUnit": ""
+    },
+    "typical-annual-temps": {
+      "icon": "warning",
+      "value": "22–31",
+      "unit": "celsius",
+      "secondaryValue": "",
+      "secondaryUnit": ""
+    }
+  },
+  "interestingFacts": {
+    "the-amazon-river-carries-more-water-than-the-next-": {
+      "icon": "water",
+      "image": {
+        "storageRef": "partner-zones/pz-20251013-7vsWS5/facts/images.jpg",
+        "imageSource": "Wikimedia Commons"
+      }
+    },
+    "the-amazon-rainforest-produces-around-20-of-the-wo": {
+      "icon": "analytics",
+      "image": {
+        "storageRef": "",
+        "imageSource": ""
+      }
+    },
+    "scientists-estimate-there-are-over-16000-tree-spec": {
+      "icon": "tree-outline",
+      "image": {
+        "storageRef": "",
+        "imageSource": ""
+      }
+    },
+    "roughly-10-of-all-known-species-on-earth-live-in-t": {
+      "icon": "paw-outline",
+      "image": {
+        "storageRef": "partner-zones/pz-20251013-7vsWS5/facts/amazon-kingfisher-27012341489.jpg",
+        "imageSource": "Gerry Zambonini "
+      }
+    },
+    "about-400500-indigenous-groups-call-the-amazon-hom": {
+      "icon": "history",
+      "image": {
+        "storageRef": "partner-zones/pz-20251013-7vsWS5/facts/ti-vale-do-javari-kanamari-32876632758.jpg",
+        "imageSource": " Bruno Kelly"
+      }
+    },
+    "the-amazon-canopy-is-so-dense-that-only-1-of-sunli": {
+      "icon": "landscape",
+      "image": {
+        "storageRef": "",
+        "imageSource": ""
+      }
+    }
+  },
+  "news": {},
+  "pois": {
+    "amacayacu-national-natural-park-pnn-amacayacu": {
+      "type": "waterfall",
+      "coords": [
+        -3.463036,
+        -70.142132
+      ],
+      "amenities": [],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-20251013-7vsWS5/pois/poi-1/",
+        "images": {}
+      }
+    },
+    "puerto-nario": {
+      "type": "visitor_center",
+      "coords": [
+        -3.803041,
+        -70.351512
+      ],
+      "amenities": [],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-20251013-7vsWS5/pois/puerto-nario/",
+        "images": {
+          "puerto-narino": {
+            "filename": "puerto-narino.jpg",
+            "type": "secondary",
+            "imageSource": ""
+          }
+        }
+      }
+    },
+    "isla-de-los-micos": {
+      "type": "viewpoint",
+      "coords": [
+        -1.456082,
+        -70.44419
+      ],
+      "amenities": [],
+      "gallery": {
+        "storagePrefix": "partner-zones/pz-20251013-7vsWS5/pois/poi-3/",
+        "images": {}
+      }
+    },
+    "poi-4": {
+      "type": "",
+      "coords": [
+        0,
+        0
+      ],
+      "amenities": [],
+      "gallery": {
+        "storagePrefix": "",
+        "images": {}
+      }
+    }
+  },
+  "tours": {},
+  "tickets": {
+    "ticketLink": "https://hervepuravida.com/index.php/de/",
+    "offers": {}
+  },
+  "translations": {
+    "en": {
+      "name": "7 vs. Wild Season 5 - Amazon",
+      "region": "Leticia, Amazon, Colombia",
+      "description": "Leticia is Colombia’s southernmost city and the capital of the Amazonas Department. Sitting on the Amazon River at the triple-border with Peru and Brazil (“Tres Fronteras”), it’s the country’s main gateway to lowland Amazonia—no roads in or out, so travel is by river or air. Climate is tropical-rainforest (Köppen Af): consistently hot, humid, and rainy year-round.",
+      "heroImage": {
+        "caption": "The amazon rainforest as captured by NEIL PALMER PHOTOGRAPHY ",
+        "alt": ""
+      },
+      "stats": {
+        "area": {
+          "label": "Area",
+          "description": "That is the size of the area across eight countries plus French Guiana."
+        },
+        "department-size": {
+          "label": "Department size",
+          "description": "Colombia’s largest by area with its capital Leticia. 2018 census population: ~76,600."
+        },
+        "typical-annual-temps": {
+          "label": "Typical annual temps",
+          "description": "With an average humidity of above 80%. "
+        }
+      },
+      "interestingFacts": {
+        "the-amazon-river-carries-more-water-than-the-next-": {
+          "text": "The Amazon River carries more water than the next 7 largest rivers on Earth combined — discharging over 200,000 m³ per second into the Atlantic.",
+          "image": {
+            "caption": "The amazon river from space"
+          }
+        },
+        "the-amazon-rainforest-produces-around-20-of-the-wo": {
+          "text": "The Amazon rainforest produces around 20% of the world’s freshwater runoff.",
+          "image": {
+            "caption": ""
+          }
+        },
+        "scientists-estimate-there-are-over-16000-tree-spec": {
+          "text": "Scientists estimate there are over 16,000 tree species and 390 billion individual trees in the Amazon.",
+          "image": {
+            "caption": ""
+          }
+        },
+        "roughly-10-of-all-known-species-on-earth-live-in-t": {
+          "text": "Roughly 10% of all known species on Earth live in the Amazon Basin.",
+          "image": {
+            "caption": "The amazon kingfisher"
+          }
+        },
+        "about-400500-indigenous-groups-call-the-amazon-hom": {
+          "text": "About 400–500 Indigenous groups call the Amazon home, some still uncontacted.",
+          "image": {
+            "caption": "The Javari tribe of the amazon rainforest"
+          }
+        },
+        "the-amazon-canopy-is-so-dense-that-only-1-of-sunli": {
+          "text": "The Amazon canopy is so dense that only 1% of sunlight reaches the forest floor.",
+          "image": {
+            "caption": ""
+          }
+        }
+      },
+      "historicalInfo": {
+        "text": "Founding & borders. Leticia originated as a Peruvian outpost in the 19th century. A border crisis (1932–33) over the town led to international arbitration; the League of Nations confirmed Colombian sovereignty in 1934, upholding prior treaties. \n\nRubber era & river trade. Like much of Amazonia, the late-1800s/early-1900s rubber boom reshaped settlement and river transport, leaving a legacy of extractive economies and river-based logistics that persists today. \n\nToday’s context. River dynamics and sedimentation near the Nazareth narrows/Santa Rosa area are altering navigation channels; Colombian access to deepwater berths at Leticia is a strategic, environmental, and diplomatic issue.",
+        "images": {
+          "the-port-of-leticia": {
+            "caption": "The port of Leticia",
+            "alt": ""
+          }
+        }
+      },
+      "contact": {
+        "websiteLabel": "",
+        "phoneLabel": "",
+        "emailLabel": "",
+        "emergencyLabel": "",
+        "address": "",
+        "hours": ""
+      },
+      "news": {},
+      "pois": {
+        "amacayacu-national-natural-park-pnn-amacayacu": {
+          "title": "Amacayacu National Natural Park (PNN Amacayacu)",
+          "description": "Flooded forests (várzea/igapó), rich birdlife and primates. Commonly accessed by speedboat on the Amazon toward Mocagua/Puerto Nariño.",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "Outside of rain season",
+          "address": "",
+          "phone": ""
+        },
+        "puerto-nario": {
+          "title": "Puerto Nariño",
+          "description": "A model car-free river town with a viewing tower; jumping-off point for Lake Tarapoto—known for sightings of pink river dolphins (Inia geoffrensis)",
+          "openingHours": "",
+          "accessibility": "By boat ",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": "",
+          "gallery": {
+            "images": {
+              "puerto-narino": {
+                "caption": "puerto narino view"
+              }
+            }
+          }
+        },
+        "isla-de-los-micos": {
+          "title": "Isla de los Micos",
+          "description": "Popular half-day stop to see free-ranging squirrel monkeys (touristic but iconic for first-timers).",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": ""
+        },
+        "poi-4": {
+          "title": "",
+          "description": "",
+          "openingHours": "",
+          "accessibility": "",
+          "bestTimeToVisit": "",
+          "address": "",
+          "phone": ""
+        }
+      },
+      "tours": {},
+      "quiz": {
+        "title": "7 vs Wild Amazon Quiz",
+        "description": "A short quiz about general knowledge of the Amazon area,",
+        "questions": {
+          "where-is-leticia-located": {
+            "question": "Where is Leticia located?",
+            "explanation": {
+              "text": "It sits at the Amazon River tri-border known as “Tres Fronteras.”",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "Only in Brazil",
+              "At the Colombia–Peru–Brazil border",
+              "On the Pacific coast",
+              "In the high Andes"
+            ]
+          },
+          "what-is-leticias-predominant-climate": {
+            "question": "What is Leticia’s predominant climate?",
+            "explanation": {
+              "text": "Year-round heat, humidity, and frequent rain characterize tropical rainforest climates.",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "Desert",
+              "Temperate oceanic",
+              "Tropical rainforest",
+              "Subarctic"
+            ]
+          },
+          "which-statement-about-the-amazon-is-correct": {
+            "question": "Which statement about the Amazon is correct?",
+            "explanation": {
+              "text": "The Amazon biome spans about 6.7 million km² across multiple countries.",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "It’s <1 million km²",
+              "~6.7 million km² biome",
+              "Entirely in Brazil",
+              "Located in Europe and Africa"
+            ]
+          },
+          "lake-tarapoto-is-especially-associated-with": {
+            "question": "Lake Tarapoto is especially associated with…",
+            "explanation": {
+              "text": "It’s a well-known area to observe Inia geoffrensis in the wild.",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "Emperor penguins",
+              "Pink river dolphins",
+              "Captive anacondas",
+              "Prianhas"
+            ]
+          },
+          "what-resolved-the-193233-leticia-border-crisis": {
+            "question": "What resolved the 1932–33 Leticia border crisis?",
+            "explanation": {
+              "text": "International mediation confirmed Leticia under Colombia.",
+              "image": {
+                "caption": ""
+              }
+            },
+            "options": [
+              "A volcano",
+              "A gold rush",
+              "League of Nations arbitration upholding treaties",
+              "A major earthquake"
+            ]
+          },
+          "how-do-most-visitors-reach-leticia-from-the-rest-o": {
+            "question": "How do most visitors reach Leticia from the rest of Colombia?",
+            "explanation": {
+              "text": "",
+              "image": {
+                "caption": "Leticia is road-isolated; frequent Bogotá–LET flights provide access."
+              }
+            },
+            "options": [
+              "By highway from Bogotá",
+              "By domestic flight to LET",
+              "By train from Iquitos",
+              "By car ferry from Cartagena"
+            ]
+          }
+        }
+      },
+      "tickets": {
+        "infoText": "If you want to experience the Amazon for yourself, contact Hervé, the official guide of 7 vs Wild season 5. ",
+        "offers": {}
+      }
+    },
+    "it": {
+      "name": "7 vs. Wild Stagione 5 - Amazzonia",
+      "region": "Leticia, Amazzonia, Colombia",
+      "description": "Leticia è la città più meridionale della Colombia e la capitale del Dipartimento dell'Amazonas. Situata sul Rio delle Amazzoni al triplice confine con Perù e Brasile ('Tres Fronteras'), è la principale porta d'accesso del paese alla bassa Amazzonia: non ci sono strade in entrata o in uscita, quindi i viaggi avvengono via fiume o aereo. Il clima è tropicale-pluviale (Köppen Af): costantemente caldo, umido e piovoso tutto l'anno.",
+      "heroImage": {
+        "caption": "La foresta amazzonica catturata da NEIL PALMER PHOTOGRAPHY"
+      },
+      "stats": {
+        "area": {
+          "label": "Area",
+          "description": "Questa è la dimensione dell'area che si estende su otto paesi più la Guyana francese."
+        },
+        "department-size": {
+          "label": "Dimensione del dipartimento",
+          "description": "Il più grande della Colombia per area, con la sua capitale Leticia. Popolazione al censimento del 2018: ~76.600."
+        },
+        "typical-annual-temps": {
+          "label": "Temperature medie annuali",
+          "description": "Con un'umidità media superiore all'80%."
+        }
+      },
+      "interestingFacts": {
+        "the-amazon-river-carries-more-water-than-the-next-": {
+          "text": "Il Rio delle Amazzoni trasporta più acqua dei successivi 7 fiumi più grandi della Terra messi insieme, scaricando oltre 200.000 m³ al secondo nell'Atlantico.",
+          "image": {
+            "caption": "Il Rio delle Amazzoni dallo spazio"
+          }
+        },
+        "the-amazon-rainforest-produces-around-20-of-the-wo": {
+          "text": "La foresta amazzonica produce circa il 20% del deflusso di acqua dolce del mondo."
+        },
+        "scientists-estimate-there-are-over-16000-tree-spec": {
+          "text": "Gli scienziati stimano che ci siano oltre 16.000 specie di alberi e 390 miliardi di singoli alberi in Amazzonia."
+        },
+        "roughly-10-of-all-known-species-on-earth-live-in-t": {
+          "text": "Circa il 10% di tutte le specie conosciute sulla Terra vive nel bacino amazzonico.",
+          "image": {
+            "caption": "Il martin pescatore dell'Amazzonia"
+          }
+        },
+        "about-400500-indigenous-groups-call-the-amazon-hom": {
+          "text": "Circa 400-500 gruppi indigeni chiamano l'Amazzonia casa, alcuni ancora non contattati.",
+          "image": {
+            "caption": "La tribù Javari della foresta amazzonica"
+          }
+        },
+        "the-amazon-canopy-is-so-dense-that-only-1-of-sunli": {
+          "text": "La chioma della foresta amazzonica è così fitta che solo l'1% della luce solare raggiunge il suolo della foresta."
+        }
+      },
+      "historicalInfo": {
+        "text": "Fondazione e confini. Leticia nacque come avamposto peruviano nel XIX secolo. Una crisi di confine (1932-33) per la città portò a un arbitrato internazionale; la Società delle Nazioni confermò la sovranità colombiana nel 1934, confermando i trattati precedenti.\n\nEra della gomma e commercio fluviale. Come gran parte dell'Amazzonia, il boom della gomma di fine '800/inizio '900 rimodellò gli insediamenti e il trasporto fluviale, lasciando un'eredità di economie estrattive e logistica basata sul fiume che persiste oggi.\n\nContesto odierno. Le dinamiche fluviali e la sedimentazione vicino alle strettoie di Nazareth/area di Santa Rosa stanno alterando i canali di navigazione; l'accesso della Colombia agli ormeggi in acque profonde a Leticia è una questione strategica, ambientale e diplomatica.",
+        "images": {
+          "the-port-of-leticia": {
+            "caption": "Il porto di Leticia"
+          }
+        }
+      },
+      "pois": {
+        "amacayacu-national-natural-park-pnn-amacayacu": {
+          "title": "Parco Nazionale Naturale Amacayacu (PNN Amacayacu)",
+          "description": "Foreste allagate (várzea/igapó), ricca avifauna e primati. Comunemente accessibile in motoscafo sull'Amazzonia verso Mocagua/Puerto Nariño.",
+          "bestTimeToVisit": "Fuori dalla stagione delle piogge"
+        },
+        "puerto-nario": {
+          "title": "Puerto Nariño",
+          "description": "Una città fluviale modello senza auto con una torre panoramica; punto di partenza per il Lago Tarapoto, noto per gli avvistamenti di delfini rosa di fiume (Inia geoffrensis).",
+          "accessibility": "In barca"
+        },
+        "isla-de-los-micos": {
+          "title": "Isla de los Micos",
+          "description": "Popolare sosta di mezza giornata per vedere scimmie scoiattolo in libertà (turistico ma iconico per i neofiti)."
+        }
+      },
+      "quiz": {
+        "title": "Quiz su 7 vs Wild Amazzonia",
+        "description": "Un breve quiz sulla conoscenza generale dell'area amazzonica.",
+        "questions": {
+          "where-is-leticia-located": {
+            "question": "Dove si trova Leticia?",
+            "options": [
+              "Solo in Brasile",
+              "Al confine tra Colombia, Perù e Brasile",
+              "Sulla costa del Pacifico",
+              "Nelle alte Ande"
+            ],
+            "explanation": {
+              "text": "Si trova al triplice confine del Rio delle Amazzoni noto come 'Tres Fronteras'."
+            }
+          },
+          "what-is-leticias-predominant-climate": {
+            "question": "Qual è il clima predominante di Leticia?",
+            "options": [
+              "Deserto",
+              "Temperato oceanico",
+              "Foresta pluviale tropicale",
+              "Subartico"
+            ],
+            "explanation": {
+              "text": "Caldo tutto l'anno, umidità e piogge frequenti caratterizzano i climi delle foreste pluviali tropicali."
+            }
+          },
+          "which-statement-about-the-amazon-is-correct": {
+            "question": "Quale affermazione sull'Amazzonia è corretta?",
+            "options": [
+              "È <1 milione di km²",
+              "Un bioma di ~6,7 milioni di km²",
+              "Interamente in Brasile",
+              "Situato in Europa e Africa"
+            ],
+            "explanation": {
+              "text": "Il bioma amazzonico si estende per circa 6,7 milioni di km² su più paesi."
+            }
+          },
+          "lake-tarapoto-is-especially-associated-with": {
+            "question": "Il Lago Tarapoto è associato in particolare a...",
+            "options": [
+              "Pinguini imperatore",
+              "Delfini rosa di fiume",
+              "Anaconde in cattività",
+              "Piranha"
+            ],
+            "explanation": {
+              "text": "È un'area ben nota per osservare l'Inia geoffrensis in natura."
+            }
+          },
+          "what-resolved-the-193233-leticia-border-crisis": {
+            "question": "Cosa risolse la crisi di confine di Leticia del 1932-33?",
+            "options": [
+              "Un vulcano",
+              "Una corsa all'oro",
+              "L'arbitrato della Società delle Nazioni che confermava i trattati",
+              "Un forte terremoto"
+            ],
+            "explanation": {
+              "text": "La mediazione internazionale confermò Leticia sotto la Colombia."
+            }
+          },
+          "how-do-most-visitors-reach-leticia-from-the-rest-o": {
+            "question": "Come raggiungono la maggior parte dei visitatori Leticia dal resto della Colombia?",
+            "options": [
+              "In autostrada da Bogotá",
+              "Con un volo nazionale per LET",
+              "In treno da Iquitos",
+              "In traghetto da Cartagena"
+            ],
+            "explanation": {
+              "image": {
+                "caption": "Leticia è isolata via terra; i frequenti voli Bogotá-LET forniscono l'accesso."
+              }
+            }
+          }
+        }
+      },
+      "tickets": {
+        "infoText": "Se vuoi vivere l'Amazzonia di persona, contatta Hervé, la guida ufficiale della stagione 5 di 7 vs Wild.",
+        "offers": {}
+      }
+    },
+    "de": {
+      "name": "7 vs. Wild Staffel 5 - Amazonas",
+      "region": "Leticia, Amazonas, Kolumbien",
+      "description": "Leticia ist die südlichste Stadt Kolumbiens und die Hauptstadt des Departements Amazonas. Sie liegt am Amazonas im Dreiländereck mit Peru und Brasilien ('Tres Fronteras') und ist das Haupttor des Landes zum Tiefland-Amazonas – es gibt keine Straßen hinein oder hinaus, daher erfolgt die Anreise per Fluss oder Flugzeug. Das Klima ist tropischer Regenwald (Köppen Af): ganzjährig konstant heiß, feucht und regnerisch.",
+      "heroImage": {
+        "caption": "Der Amazonas-Regenwald, fotografiert von NEIL PALMER PHOTOGRAPHY"
+      },
+      "stats": {
+        "area": {
+          "label": "Fläche",
+          "description": "Das ist die Größe des Gebiets, das sich über acht Länder plus Französisch-Guayana erstreckt."
+        },
+        "department-size": {
+          "label": "Größe des Departements",
+          "description": "Das flächenmäßig größte Kolumbiens mit seiner Hauptstadt Leticia. Bevölkerungszählung 2018: ~76.600."
+        },
+        "typical-annual-temps": {
+          "label": "Typische Jahrestemperaturen",
+          "description": "Mit einer durchschnittlichen Luftfeuchtigkeit von über 80 %."
+        }
+      },
+      "interestingFacts": {
+        "the-amazon-river-carries-more-water-than-the-next-": {
+          "text": "Der Amazonas führt mehr Wasser als die nächsten 7 größten Flüsse der Erde zusammen – er leitet über 200.000 m³ pro Sekunde in den Atlantik.",
+          "image": {
+            "caption": "Der Amazonas aus dem Weltraum"
+          }
+        },
+        "the-amazon-rainforest-produces-around-20-of-the-wo": {
+          "text": "Der Amazonas-Regenwald produziert etwa 20 % des weltweiten Süßwasserabflusses."
+        },
+        "scientists-estimate-there-are-over-16000-tree-spec": {
+          "text": "Wissenschaftler schätzen, dass es im Amazonas über 16.000 Baumarten und 390 Milliarden einzelne Bäume gibt."
+        },
+        "roughly-10-of-all-known-species-on-earth-live-in-t": {
+          "text": "Etwa 10 % aller bekannten Arten auf der Erde leben im Amazonasbecken.",
+          "image": {
+            "caption": "Der Amazonas-Fischer"
+          }
+        },
+        "about-400500-indigenous-groups-call-the-amazon-hom": {
+          "text": "Etwa 400–500 indigene Gruppen nennen den Amazonas ihre Heimat, einige sind noch unkontaktiert.",
+          "image": {
+            "caption": "Der Javari-Stamm des Amazonas-Regenwaldes"
+          }
+        },
+        "the-amazon-canopy-is-so-dense-that-only-1-of-sunli": {
+          "text": "Das Kronendach des Amazonas ist so dicht, dass nur 1 % des Sonnenlichts den Waldboden erreicht."
+        }
+      },
+      "historicalInfo": {
+        "text": "Gründung & Grenzen. Leticia entstand im 19. Jahrhundert als peruanischer Außenposten. Eine Grenzkrise (1932–33) um die Stadt führte zu einem internationalen Schiedsverfahren; der Völkerbund bestätigte 1934 die kolumbianische Souveränität und hielt frühere Verträge aufrecht.\n\nKautschuk-Ära & Flusshandel. Wie ein Großteil des Amazonasgebiets formte der Kautschukboom des späten 19./frühen 20. Jahrhunderts die Besiedlung und den Flusstransport neu und hinterließ ein Erbe von Extraktionswirtschaften und flussbasierter Logistik, das bis heute besteht.\n\nHeutiger Kontext. Flussdynamiken und Sedimentation in der Nähe der Nazareth-Engstellen/Santa Rosa-Gebiet verändern die Schifffahrtskanäle; der Zugang Kolumbiens zu Tiefwasserliegeplätzen in Leticia ist eine strategische, ökologische und diplomatische Angelegenheit.",
+        "images": {
+          "the-port-of-leticia": {
+            "caption": "Der Hafen von Leticia"
+          }
+        }
+      },
+      "pois": {
+        "amacayacu-national-natural-park-pnn-amacayacu": {
+          "title": "Nationalpark Amacayacu (PNN Amacayacu)",
+          "description": "Überschwemmungswälder (Várzea/Igapó), reiche Vogelwelt und Primaten. Üblicherweise per Schnellboot auf dem Amazonas in Richtung Mocagua/Puerto Nariño erreichbar.",
+          "bestTimeToVisit": "Außerhalb der Regenzeit"
+        },
+        "puerto-nario": {
+          "title": "Puerto Nariño",
+          "description": "Eine autofreie Modell-Flussstadt mit einem Aussichtsturm; Ausgangspunkt zum Tarapoto-See – bekannt für Sichtungen von rosa Flussdelfinen (Inia geoffrensis).",
+          "accessibility": "Mit dem Boot"
+        },
+        "isla-de-los-micos": {
+          "title": "Isla de los Micos",
+          "description": "Beliebter Halbtagesstopp, um frei lebende Totenkopfäffchen zu sehen (touristisch, aber ikonisch für Erstbesucher)."
+        }
+      },
+      "quiz": {
+        "title": "7 vs. Wild Amazonas-Quiz",
+        "description": "Ein kurzes Quiz zum Allgemeinwissen über das Amazonasgebiet.",
+        "questions": {
+          "where-is-leticia-located": {
+            "question": "Wo liegt Leticia?",
+            "options": [
+              "Nur in Brasilien",
+              "An der Grenze zwischen Kolumbien, Peru und Brasilien",
+              "An der Pazifikküste",
+              "In den hohen Anden"
+            ],
+            "explanation": {
+              "text": "Es liegt am Dreiländereck des Amazonas, bekannt als 'Tres Fronteras'."
+            }
+          },
+          "what-is-leticias-predominant-climate": {
+            "question": "Was ist das vorherrschende Klima in Leticia?",
+            "options": [
+              "Wüste",
+              "Gemäßigtes ozeanisches Klima",
+              "Tropischer Regenwald",
+              "Subarktisch"
+            ],
+            "explanation": {
+              "text": "Ganzjährige Hitze, Feuchtigkeit und häufiger Regen kennzeichnen tropische Regenwaldklimate."
+            }
+          },
+          "which-statement-about-the-amazon-is-correct": {
+            "question": "Welche Aussage über den Amazonas ist richtig?",
+            "options": [
+              "Es ist <1 Million km²",
+              "~6,7 Millionen km² großes Biom",
+              "Vollständig in Brasilien",
+              "In Europa und Afrika gelegen"
+            ],
+            "explanation": {
+              "text": "Das Amazonas-Biom erstreckt sich über etwa 6,7 Millionen km² über mehrere Länder."
+            }
+          },
+          "lake-tarapoto-is-especially-associated-with": {
+            "question": "Der Tarapoto-See ist besonders verbunden mit...",
+            "options": [
+              "Kaiserpinguinen",
+              "Rosa Flussdelfinen",
+              "Anakondas in Gefangenschaft",
+              "Piranhas"
+            ],
+            "explanation": {
+              "text": "Es ist ein bekanntes Gebiet, um Inia geoffrensis in freier Wildbahn zu beobachten."
+            }
+          },
+          "what-resolved-the-193233-leticia-border-crisis": {
+            "question": "Was löste die Leticia-Grenzkrise von 1932–33?",
+            "options": [
+              "Ein Vulkan",
+              "Ein Goldrausch",
+              "Schiedsverfahren des Völkerbundes, das Verträge bestätigte",
+              "Ein schweres Erdbeben"
+            ],
+            "explanation": {
+              "text": "Internationale Vermittlung bestätigte Leticia unter kolumbianischer Hoheit."
+            }
+          },
+          "how-do-most-visitors-reach-leticia-from-the-rest-o": {
+            "question": "Wie erreichen die meisten Besucher Leticia vom Rest Kolumbiens aus?",
+            "options": [
+              "Über die Autobahn von Bogotá",
+              "Mit einem Inlandsflug nach LET",
+              "Mit dem Zug von Iquitos",
+              "Mit der Autofähre von Cartagena"
+            ],
+            "explanation": {
+              "image": {
+                "caption": "Leticia ist straßenisoliert; häufige Flüge von Bogotá nach LET ermöglichen den Zugang."
+              }
+            }
+          }
+        }
+      },
+      "tickets": {
+        "infoText": "Wenn Sie den Amazonas selbst erleben möchten, kontaktieren Sie Hervé, den offiziellen Guide der 5. Staffel von 7 vs. Wild.",
+        "offers": {}
+      }
+    },
+    "es": {
+      "name": "7 vs. Wild Temporada 5 - Amazonas",
+      "region": "Leticia, Amazonas, Colombia",
+      "description": "Leticia es la ciudad más meridional de Colombia y la capital del Departamento de Amazonas. Situada en el río Amazonas en la triple frontera con Perú y Brasil ('Tres Fronteras'), es la principal puerta de entrada del país a la Amazonía de tierras bajas: no hay carreteras de entrada o salida, por lo que el viaje es por río o aire. El clima es de selva tropical (Köppen Af): consistentemente cálido, húmedo y lluvioso durante todo el año.",
+      "heroImage": {
+        "caption": "La selva amazónica capturada por NEIL PALMER PHOTOGRAPHY"
+      },
+      "stats": {
+        "area": {
+          "label": "Área",
+          "description": "Ese es el tamaño del área que abarca ocho países más la Guayana Francesa."
+        },
+        "department-size": {
+          "label": "Tamaño del departamento",
+          "description": "El más grande de Colombia por área con su capital Leticia. Población del censo de 2018: ~76,600."
+        },
+        "typical-annual-temps": {
+          "label": "Temperaturas anuales típicas",
+          "description": "Con una humedad promedio superior al 80%."
+        }
+      },
+      "interestingFacts": {
+        "the-amazon-river-carries-more-water-than-the-next-": {
+          "text": "El río Amazonas transporta más agua que los siguientes 7 ríos más grandes de la Tierra combinados, descargando más de 200,000 m³ por segundo en el Atlántico.",
+          "image": {
+            "caption": "El río Amazonas desde el espacio"
+          }
+        },
+        "the-amazon-rainforest-produces-around-20-of-the-wo": {
+          "text": "La selva amazónica produce alrededor del 20% de la escorrentía de agua dulce del mundo."
+        },
+        "scientists-estimate-there-are-over-16000-tree-spec": {
+          "text": "Los científicos estiman que hay más de 16,000 especies de árboles y 390 mil millones de árboles individuales en el Amazonas."
+        },
+        "roughly-10-of-all-known-species-on-earth-live-in-t": {
+          "text": "Aproximadamente el 10% de todas las especies conocidas en la Tierra viven en la cuenca del Amazonas.",
+          "image": {
+            "caption": "El martín pescador del Amazonas"
+          }
+        },
+        "about-400500-indigenous-groups-call-the-amazon-hom": {
+          "text": "Alrededor de 400-500 grupos indígenas llaman hogar al Amazonas, algunos aún sin contactar.",
+          "image": {
+            "caption": "La tribu Javari de la selva amazónica"
+          }
+        },
+        "the-amazon-canopy-is-so-dense-that-only-1-of-sunli": {
+          "text": "El dosel del Amazonas es tan denso que solo el 1% de la luz solar llega al suelo del bosque."
+        }
+      },
+      "historicalInfo": {
+        "text": "Fundación y fronteras. Leticia se originó como un puesto de avanzada peruano en el siglo XIX. Una crisis fronteriza (1932-33) por la ciudad llevó a un arbitraje internacional; la Sociedad de Naciones confirmó la soberanía colombiana en 1934, ratificando tratados anteriores.\n\nEra del caucho y comercio fluvial. Como gran parte de la Amazonía, el auge del caucho de finales del siglo XIX y principios del XX reconfiguró los asentamientos y el transporte fluvial, dejando un legado de economías extractivas y logística basada en el río que persiste en la actualidad.\n\nContexto actual. La dinámica fluvial y la sedimentación cerca de los estrechos de Nazaret/área de Santa Rosa están alterando los canales de navegación; el acceso de Colombia a los atracaderos de aguas profundas en Leticia es un asunto estratégico, ambiental y diplomático.",
+        "images": {
+          "the-port-of-leticia": {
+            "caption": "El puerto de Leticia"
+          }
+        }
+      },
+      "pois": {
+        "amacayacu-national-natural-park-pnn-amacayacu": {
+          "title": "Parque Nacional Natural Amacayacu (PNN Amacayacu)",
+          "description": "Bosques inundados (várzea/igapó), rica avifauna y primates. Se accede comúnmente en lancha rápida por el Amazonas hacia Mocagua/Puerto Nariño.",
+          "bestTimeToVisit": "Fuera de la temporada de lluvias"
+        },
+        "puerto-nario": {
+          "title": "Puerto Nariño",
+          "description": "Un pueblo fluvial modelo sin coches con una torre de observación; punto de partida para el Lago Tarapoto, conocido por los avistamientos de delfines rosados de río (Inia geoffrensis).",
+          "accessibility": "En barco"
+        },
+        "isla-de-los-micos": {
+          "title": "Isla de los Micos",
+          "description": "Popular parada de medio día para ver monos ardilla en libertad (turístico pero icónico para los primerizos)."
+        }
+      },
+      "quiz": {
+        "title": "Quiz de 7 vs Wild Amazonas",
+        "description": "Un breve cuestionario sobre conocimientos generales del área del Amazonas.",
+        "questions": {
+          "where-is-leticia-located": {
+            "question": "¿Dónde se encuentra Leticia?",
+            "options": [
+              "Solo en Brasil",
+              "En la frontera de Colombia, Perú y Brasil",
+              "En la costa del Pacífico",
+              "En los altos Andes"
+            ],
+            "explanation": {
+              "text": "Se encuentra en la triple frontera del río Amazonas conocida como 'Tres Fronteras'."
+            }
+          },
+          "what-is-leticias-predominant-climate": {
+            "question": "¿Cuál es el clima predominante de Leticia?",
+            "options": [
+              "Desierto",
+              "Oceánico templado",
+              "Selva tropical",
+              "Subártico"
+            ],
+            "explanation": {
+              "text": "El calor, la humedad y las lluvias frecuentes durante todo el año caracterizan los climas de la selva tropical."
+            }
+          },
+          "which-statement-about-the-amazon-is-correct": {
+            "question": "¿Qué afirmación sobre el Amazonas es correcta?",
+            "options": [
+              "Es <1 millón de km²",
+              "Un bioma de ~6,7 millones de km²",
+              "Enteramente en Brasil",
+              "Ubicado en Europa y África"
+            ],
+            "explanation": {
+              "text": "El bioma amazónico abarca aproximadamente 6,7 millones de km² en varios países."
+            }
+          },
+          "lake-tarapoto-is-especially-associated-with": {
+            "question": "El Lago Tarapoto está especialmente asociado con...",
+            "options": [
+              "Pingüinos emperador",
+              "Delfines rosados de río",
+              "Anacondas en cautiverio",
+              "Pirañas"
+            ],
+            "explanation": {
+              "text": "Es un área bien conocida para observar a Inia geoffrensis en estado salvaje."
+            }
+          },
+          "what-resolved-the-193233-leticia-border-crisis": {
+            "question": "¿Qué resolvió la crisis fronteriza de Leticia de 1932-33?",
+            "options": [
+              "Un volcán",
+              "Una fiebre del oro",
+              "Arbitraje de la Sociedad de Naciones que ratificó los tratados",
+              "Un gran terremoto"
+            ],
+            "explanation": {
+              "text": "La mediación internacional confirmó a Leticia bajo soberanía de Colombia."
+            }
+          },
+          "how-do-most-visitors-reach-leticia-from-the-rest-o": {
+            "question": "¿Cómo llegan la mayoría de los visitantes a Leticia desde el resto de Colombia?",
+            "options": [
+              "Por carretera desde Bogotá",
+              "En un vuelo doméstico a LET",
+              "En tren desde Iquitos",
+              "En ferry desde Cartagena"
+            ],
+            "explanation": {
+              "image": {
+                "caption": "Leticia está aislada por carretera; los frecuentes vuelos Bogotá-LET proporcionan acceso."
+              }
+            }
+          }
+        }
+      },
+      "tickets": {
+        "infoText": "Si quieres experimentar el Amazonas por ti mismo, contacta a Hervé, el guía oficial de la temporada 5 de 7 vs Wild.",
+        "offers": {}
+      }
+    },
+    "pt": {
+      "name": "7 vs. Wild 5ª Temporada - Amazônia",
+      "region": "Leticia, Amazonas, Colômbia",
+      "description": "Leticia é a cidade mais ao sul da Colômbia e a capital do Departamento do Amazonas. Situada no Rio Amazonas, na tríplice fronteira com o Peru e o Brasil ('Tres Fronteras'), é a principal porta de entrada do país para a Amazônia de planície — não há estradas de entrada ou saída, então a viagem é por rio ou ar. O clima é de floresta tropical (Köppen Af): consistentemente quente, úmido e chuvoso durante todo o ano.",
+      "heroImage": {
+        "caption": "A floresta amazônica capturada por NEIL PALMER PHOTOGRAPHY"
+      },
+      "stats": {
+        "area": {
+          "label": "Área",
+          "description": "Esse é o tamanho da área que abrange oito países mais a Guiana Francesa."
+        },
+        "department-size": {
+          "label": "Tamanho do departamento",
+          "description": "O maior da Colômbia em área, com sua capital Leticia. População do censo de 2018: ~76.600."
+        },
+        "typical-annual-temps": {
+          "label": "Temperaturas anuais típicas",
+          "description": "Com uma umidade média acima de 80%."
+        }
+      },
+      "interestingFacts": {
+        "the-amazon-river-carries-more-water-than-the-next-": {
+          "text": "O Rio Amazonas carrega mais água do que os próximos 7 maiores rios da Terra combinados — descarregando mais de 200.000 m³ por segundo no Atlântico.",
+          "image": {
+            "caption": "O Rio Amazonas visto do espaço"
+          }
+        },
+        "the-amazon-rainforest-produces-around-20-of-the-wo": {
+          "text": "A floresta amazônica produz cerca de 20% do escoamento de água doce do mundo."
+        },
+        "scientists-estimate-there-are-over-16000-tree-spec": {
+          "text": "Cientistas estimam que existam mais de 16.000 espécies de árvores e 390 bilhões de árvores individuais na Amazônia."
+        },
+        "roughly-10-of-all-known-species-on-earth-live-in-t": {
+          "text": "Aproximadamente 10% de todas as espécies conhecidas na Terra vivem na Bacia Amazônica.",
+          "image": {
+            "caption": "O martim-pescador-grande"
+          }
+        },
+        "about-400500-indigenous-groups-call-the-amazon-hom": {
+          "text": "Cerca de 400 a 500 grupos indígenas chamam a Amazônia de lar, alguns ainda não contatados.",
+          "image": {
+            "caption": "A tribo Javari da floresta amazônica"
+          }
+        },
+        "the-amazon-canopy-is-so-dense-that-only-1-of-sunli": {
+          "text": "O dossel da Amazônia é tão denso que apenas 1% da luz solar atinge o chão da floresta."
+        }
+      },
+      "historicalInfo": {
+        "text": "Fundação e fronteiras. Leticia originou-se como um posto avançado peruano no século XIX. Uma crise de fronteira (1932-33) pela cidade levou a uma arbitragem internacional; a Liga das Nações confirmou a soberania colombiana em 1934, mantendo tratados anteriores.\n\nEra da borracha e comércio fluvial. Como grande parte da Amazônia, o boom da borracha do final do século XIX/início do século XX remodelou o assentamento e o transporte fluvial, deixando um legado de economias extrativistas e logística baseada no rio que persiste até hoje.\n\nContexto atual. A dinâmica fluvial e a sedimentação perto dos estreitos de Nazaré/área de Santa Rosa estão alterando os canais de navegação; o acesso da Colômbia a ancoradouros de águas profundas em Leticia é uma questão estratégica, ambiental e diplomática.",
+        "images": {
+          "the-port-of-leticia": {
+            "caption": "O porto de Leticia"
+          }
+        }
+      },
+      "pois": {
+        "amacayacu-national-natural-park-pnn-amacayacu": {
+          "title": "Parque Nacional Natural Amacayacu (PNN Amacayacu)",
+          "description": "Florestas inundadas (várzea/igapó), rica avifauna e primatas. Comumente acessado por lancha rápida no Amazonas em direção a Mocagua/Puerto Nariño.",
+          "bestTimeToVisit": "Fora da estação chuvosa"
+        },
+        "puerto-nario": {
+          "title": "Puerto Nariño",
+          "description": "Uma cidade fluvial modelo sem carros com uma torre de observação; ponto de partida para o Lago Tarapoto — conhecido por avistamentos de botos-cor-de-rosa (Inia geoffrensis).",
+          "accessibility": "De barco"
+        },
+        "isla-de-los-micos": {
+          "title": "Isla de los Micos",
+          "description": "Parada popular de meio dia para ver macacos-de-cheiro em liberdade (turístico, mas icônico para iniciantes)."
+        }
+      },
+      "quiz": {
+        "title": "Quiz 7 vs Wild Amazônia",
+        "description": "Um pequeno quiz sobre conhecimentos gerais da área amazônica.",
+        "questions": {
+          "where-is-leticia-located": {
+            "question": "Onde fica Leticia?",
+            "options": [
+              "Apenas no Brasil",
+              "Na fronteira entre Colômbia, Peru e Brasil",
+              "Na costa do Pacífico",
+              "Nos altos Andes"
+            ],
+            "explanation": {
+              "text": "Fica na tríplice fronteira do Rio Amazonas, conhecida como 'Tres Fronteras'."
+            }
+          },
+          "what-is-leticias-predominant-climate": {
+            "question": "Qual é o clima predominante de Leticia?",
+            "options": [
+              "Deserto",
+              "Oceânico temperado",
+              "Floresta tropical",
+              "Subártico"
+            ],
+            "explanation": {
+              "text": "Calor o ano todo, umidade e chuvas frequentes caracterizam os climas de floresta tropical."
+            }
+          },
+          "which-statement-about-the-amazon-is-correct": {
+            "question": "Qual afirmação sobre a Amazônia está correta?",
+            "options": [
+              "É <1 milhão de km²",
+              "Bioma de ~6,7 milhões de km²",
+              "Inteiramente no Brasil",
+              "Localizado na Europa e África"
+            ],
+            "explanation": {
+              "text": "O bioma amazônico abrange cerca de 6,7 milhões de km² em vários países."
+            }
+          },
+          "lake-tarapoto-is-especially-associated-with": {
+            "question": "O Lago Tarapoto está especialmente associado a...",
+            "options": [
+              "Pinguins-imperadores",
+              "Botos-cor-de-rosa",
+              "Anacondas em cativeiro",
+              "Piranhas"
+            ],
+            "explanation": {
+              "text": "É uma área bem conhecida para observar o Inia geoffrensis na natureza."
+            }
+          },
+          "what-resolved-the-193233-leticia-border-crisis": {
+            "question": "O que resolveu a crise de fronteira de Leticia de 1932-33?",
+            "options": [
+              "Um vulcão",
+              "Uma corrida do ouro",
+              "Arbitragem da Liga das Nações mantendo os tratados",
+              "Um grande terremoto"
+            ],
+            "explanation": {
+              "text": "A mediação internacional confirmou Leticia sob o domínio da Colômbia."
+            }
+          },
+          "how-do-most-visitors-reach-leticia-from-the-rest-o": {
+            "question": "Como a maioria dos visitantes chega a Leticia do resto da Colômbia?",
+            "options": [
+              "De rodovia a partir de Bogotá",
+              "De voo doméstico para LET",
+              "De trem a partir de Iquitos",
+              "De balsa a partir de Cartagena"
+            ],
+            "explanation": {
+              "image": {
+                "caption": "Leticia é isolada por estrada; voos frequentes de Bogotá para LET fornecem acesso."
+              }
+            }
+          }
+        }
+      },
+      "tickets": {
+        "infoText": "Se você quiser experimentar a Amazônia por si mesmo, entre em contato com Hervé, o guia oficial da 5ª temporada de 7 vs Wild.",
+        "offers": {}
+      }
+    },
+    "ja": {
+      "name": "7 vs. Wild シーズン5 - アマゾン",
+      "region": "レティシア、アマゾン、コロンビア",
+      "description": "レティシアはコロンビア最南端の都市であり、アマソナス県の県都です。ペルーとブラジルとの三国国境（「トレス・フロンテラス」）のアマゾン川に位置し、国の低地アマゾニアへの主要な玄関口です。出入りする道路はないため、移動は川または空路になります。気候は熱帯雨林気候（ケッペンAf）で、一年中一貫して高温多湿で雨が多いです。",
+      "heroImage": {
+        "caption": "NEIL PALMER PHOTOGRAPHYによって撮影されたアマゾンの熱帯雨林"
+      },
+      "stats": {
+        "area": {
+          "label": "面積",
+          "description": "これは8カ国とフランス領ギアナにまたがる地域の広さです。"
+        },
+        "department-size": {
+          "label": "県の面積",
+          "description": "コロンビアで面積が最も大きい県で、県都はレティシア。2018年の国勢調査人口：約76,600人。"
+        },
+        "typical-annual-temps": {
+          "label": "典型的な年間気温",
+          "description": "平均湿度は80%以上です。"
+        }
+      },
+      "interestingFacts": {
+        "the-amazon-river-carries-more-water-than-the-next-": {
+          "text": "アマゾン川は、地球上で次に大きい7つの川を合わせたよりも多くの水を運び、毎秒20万立方メートル以上を大西洋に放出しています。",
+          "image": {
+            "caption": "宇宙から見たアマゾン川"
+          }
+        },
+        "the-amazon-rainforest-produces-around-20-of-the-wo": {
+          "text": "アマゾンの熱帯雨林は、世界の淡水流出量の約20%を生産しています。"
+        },
+        "scientists-estimate-there-are-over-16000-tree-spec": {
+          "text": "科学者たちは、アマゾンには16,000種以上の樹木種と3900億本の個々の木があると推定しています。"
+        },
+        "roughly-10-of-all-known-species-on-earth-live-in-t": {
+          "text": "地球上の既知の全種の約10%がアマゾン盆地に生息しています。",
+          "image": {
+            "caption": "アマゾンカワセミ"
+          }
+        },
+        "about-400500-indigenous-groups-call-the-amazon-hom": {
+          "text": "約400～500の先住民族グループがアマゾンを故郷としており、中にはまだ未接触のグループもいます。",
+          "image": {
+            "caption": "アマゾン熱帯雨林のジャヴァリ族"
+          }
+        },
+        "the-amazon-canopy-is-so-dense-that-only-1-of-sunli": {
+          "text": "アマゾンの林冠は非常に密なため、太陽光のわずか1%しか林床に届きません。"
+        }
+      },
+      "historicalInfo": {
+        "text": "創設と国境。レティシアは19世紀にペルーの前哨基地として始まりました。町をめぐる国境危機（1932年～33年）は国際仲裁につながり、国際連盟は1934年に以前の条約を支持し、コロンビアの主権を確認しました。\n\nゴム時代と河川貿易。アマゾニアの大部分と同様に、1800年代後半から1900年代初頭のゴムブームは、定住と河川輸送を再形成し、今日まで続く採掘経済と河川ベースの物流の遺産を残しました。\n\n今日の状況。ナザレの狭窄部/サンタ・ロサ地域近くの河川の動態と堆積は航行水路を変化させており、レティシアの深水停泊地へのコロンビアのアクセスは戦略的、環境的、外交的な問題となっています。",
+        "images": {
+          "the-port-of-leticia": {
+            "caption": "レティシアの港"
+          }
+        }
+      },
+      "pois": {
+        "amacayacu-national-natural-park-pnn-amacayacu": {
+          "title": "アマカヤク国立自然公園（PNN Amacayacu）",
+          "description": "浸水林（バルゼア/イガポー）、豊富な鳥類と霊長類。モカグア/プエルト・ナリーニョ方面のアマゾン川をスピードボートでアクセスするのが一般的です。",
+          "bestTimeToVisit": "雨季以外"
+        },
+        "puerto-nario": {
+          "title": "プエルト・ナリーニョ",
+          "description": "展望塔があるモデル的な車のない川沿いの町。タラポト湖への出発点であり、アマゾンカワイルカ（Inia geoffrensis）の目撃で知られています。",
+          "accessibility": "ボートで"
+        },
+        "isla-de-los-micos": {
+          "title": "イスラ・デ・ロス・ミコス（サルの島）",
+          "description": "野生のリスザルを見るための人気の半日立ち寄りスポット（観光客向けだが、初めての人には象徴的）。"
+        }
+      },
+      "quiz": {
+        "title": "7 vs Wild アマゾンクイズ",
+        "description": "アマゾン地域の一般知識に関する短いクイズ。",
+        "questions": {
+          "where-is-leticia-located": {
+            "question": "レティシアはどこにありますか？",
+            "options": [
+              "ブラジルのみ",
+              "コロンビア、ペルー、ブラジルの国境",
+              "太平洋岸",
+              "高地アンデス"
+            ],
+            "explanation": {
+              "text": "「トレス・フロンテラス」として知られるアマゾン川の三国国境に位置しています。"
+            }
+          },
+          "what-is-leticias-predominant-climate": {
+            "question": "レティシアの主な気候は何ですか？",
+            "options": [
+              "砂漠",
+              "温帯海洋性",
+              "熱帯雨林",
+              "亜寒帯"
+            ],
+            "explanation": {
+              "text": "一年中の暑さ、湿度、頻繁な雨が熱帯雨林気候を特徴づけています。"
+            }
+          },
+          "which-statement-about-the-amazon-is-correct": {
+            "question": "アマゾンに関するどの記述が正しいですか？",
+            "options": [
+              "100万平方キロメートル未満",
+              "約670万平方キロメートルのバイオーム",
+              "完全にブラジル内",
+              "ヨーロッパとアフリカに位置"
+            ],
+            "explanation": {
+              "text": "アマゾンのバイオームは、複数の国にまたがり約670万平方キロメートルに及びます。"
+            }
+          },
+          "lake-tarapoto-is-especially-associated-with": {
+            "question": "タラポト湖は特に何と関連していますか？",
+            "options": [
+              "コウテイペンギン",
+              "アマゾンカワイルカ",
+              "飼育下のアナコンダ",
+              "ピラニア"
+            ],
+            "explanation": {
+              "text": "野生のアマゾンカワイルカ（Inia geoffrensis）を観察できる有名な地域です。"
+            }
+          },
+          "what-resolved-the-193233-leticia-border-crisis": {
+            "question": "1932年～33年のレティシア国境危機を解決したものは何ですか？",
+            "options": [
+              "火山",
+              "ゴールドラッシュ",
+              "条約を支持した国際連盟の仲裁",
+              "大地震"
+            ],
+            "explanation": {
+              "text": "国際調停により、レティシアがコロンビア領であることが確認されました。"
+            }
+          },
+          "how-do-most-visitors-reach-leticia-from-the-rest-o": {
+            "question": "ほとんどの訪問者はコロンビアの他の地域からどのようにレティシアに到着しますか？",
+            "options": [
+              "ボゴタから高速道路で",
+              "LETへの国内線で",
+              "イキトスから電車で",
+              "カルタヘナからカーフェリーで"
+            ],
+            "explanation": {
+              "image": {
+                "caption": "レティシアは道路で孤立しており、ボゴタからの頻繁なLET便がアクセスを提供しています。"
+              }
+            }
+          }
+        }
+      },
+      "tickets": {
+        "infoText": "アマゾンを自分で体験したい場合は、7 vs Wild シーズン5の公式ガイドであるエルヴェに連絡してください。",
+        "offers": {}
+      }
+    },
+    "fr": {
+      "name": "7 vs. Wild Saison 5 - Amazonie",
+      "region": "Leticia, Amazonie, Colombie",
+      "description": "Leticia est la ville la plus méridionale de Colombie et la capitale du département d'Amazonas. Située sur le fleuve Amazone à la triple frontière avec le Pérou et le Brésil ('Tres Fronteras'), c'est la principale porte d'entrée du pays vers l'Amazonie de plaine — aucune route n'y entre ou n'en sort, les déplacements se font donc par voie fluviale ou aérienne. Le climat est de type forêt tropicale humide (Köppen Af) : constamment chaud, humide et pluvieux toute l'année.",
+      "heroImage": {
+        "caption": "La forêt amazonienne capturée par NEIL PALMER PHOTOGRAPHY"
+      },
+      "stats": {
+        "area": {
+          "label": "Superficie",
+          "description": "C'est la taille de la zone qui s'étend sur huit pays plus la Guyane française."
+        },
+        "department-size": {
+          "label": "Taille du département",
+          "description": "Le plus grand de Colombie par sa superficie, avec sa capitale Leticia. Population du recensement de 2018 : ~76 600 habitants."
+        },
+        "typical-annual-temps": {
+          "label": "Températures annuelles typiques",
+          "description": "Avec une humidité moyenne supérieure à 80 %."
+        }
+      },
+      "interestingFacts": {
+        "the-amazon-river-carries-more-water-than-the-next-": {
+          "text": "Le fleuve Amazone transporte plus d'eau que les 7 plus grands fleuves suivants de la Terre réunis — déversant plus de 200 000 m³ par seconde dans l'Atlantique.",
+          "image": {
+            "caption": "Le fleuve Amazone depuis l'espace"
+          }
+        },
+        "the-amazon-rainforest-produces-around-20-of-the-wo": {
+          "text": "La forêt amazonienne produit environ 20 % de l'écoulement d'eau douce mondial."
+        },
+        "scientists-estimate-there-are-over-16000-tree-spec": {
+          "text": "Les scientifiques estiment qu'il y a plus de 16 000 espèces d'arbres et 390 milliards d'arbres individuels en Amazonie."
+        },
+        "roughly-10-of-all-known-species-on-earth-live-in-t": {
+          "text": "Environ 10 % de toutes les espèces connues sur Terre vivent dans le bassin amazonien.",
+          "image": {
+            "caption": "Le martin-pêcheur d'Amazonie"
+          }
+        },
+        "about-400500-indigenous-groups-call-the-amazon-hom": {
+          "text": "Environ 400 à 500 groupes autochtones considèrent l'Amazonie comme leur foyer, certains n'ayant toujours pas été contactés.",
+          "image": {
+            "caption": "La tribu Javari de la forêt amazonienne"
+          }
+        },
+        "the-amazon-canopy-is-so-dense-that-only-1-of-sunli": {
+          "text": "La canopée amazonienne est si dense que seulement 1 % de la lumière du soleil atteint le sol de la forêt."
+        }
+      },
+      "historicalInfo": {
+        "text": "Fondation et frontières. Leticia est à l'origine un avant-poste péruvien du XIXe siècle. Une crise frontalière (1932-1933) concernant la ville a conduit à un arbitrage international ; la Société des Nations a confirmé la souveraineté colombienne en 1934, confirmant les traités antérieurs.\n\nÈre du caoutchouc et commerce fluvial. Comme une grande partie de l'Amazonie, le boom du caoutchouc de la fin du XIXe et du début du XXe siècle a remodelé les colonies et le transport fluvial, laissant un héritage d'économies extractives et de logistique fluviale qui persiste aujourd'hui.\n\nContexte actuel. La dynamique fluviale et la sédimentation près des détroits de Nazareth/région de Santa Rosa modifient les chenaux de navigation ; l'accès de la Colombie aux postes d'amarrage en eau profonde à Leticia est une question stratégique, environnementale et diplomatique.",
+        "images": {
+          "the-port-of-leticia": {
+            "caption": "Le port de Leticia"
+          }
+        }
+      },
+      "pois": {
+        "amacayacu-national-natural-park-pnn-amacayacu": {
+          "title": "Parc national naturel d'Amacayacu (PNN Amacayacu)",
+          "description": "Forêts inondées (várzea/igapó), riche avifaune et primates. Généralement accessible en bateau rapide sur l'Amazone en direction de Mocagua/Puerto Nariño.",
+          "bestTimeToVisit": "En dehors de la saison des pluies"
+        },
+        "puerto-nario": {
+          "title": "Puerto Nariño",
+          "description": "Une ville fluviale modèle sans voitures avec une tour d'observation ; point de départ pour le lac Tarapoto, connu pour l'observation des dauphins roses de l'Amazone (Inia geoffrensis).",
+          "accessibility": "En bateau"
+        },
+        "isla-de-los-micos": {
+          "title": "Isla de los Micos",
+          "description": "Arrêt populaire d'une demi-journée pour voir des singes-écureuils en liberté (touristique mais emblématique pour les nouveaux venus)."
+        }
+      },
+      "quiz": {
+        "title": "Quiz 7 vs Wild Amazonie",
+        "description": "Un court quiz sur les connaissances générales de la région amazonienne.",
+        "questions": {
+          "where-is-leticia-located": {
+            "question": "Où se trouve Leticia ?",
+            "options": [
+              "Uniquement au Brésil",
+              "À la frontière entre la Colombie, le Pérou et le Brésil",
+              "Sur la côte Pacifique",
+              "Dans les hautes Andes"
+            ],
+            "explanation": {
+              "text": "Elle se situe à la triple frontière du fleuve Amazone, connue sous le nom de 'Tres Fronteras'."
+            }
+          },
+          "what-is-leticias-predominant-climate": {
+            "question": "Quel est le climat prédominant de Leticia ?",
+            "options": [
+              "Désert",
+              "Océanique tempéré",
+              "Forêt tropicale humide",
+              "Subarctique"
+            ],
+            "explanation": {
+              "text": "La chaleur, l'humidité et les pluies fréquentes tout au long de l'année caractérisent les climats de forêt tropicale humide."
+            }
+          },
+          "which-statement-about-the-amazon-is-correct": {
+            "question": "Quelle affirmation sur l'Amazonie est correcte ?",
+            "options": [
+              "Il fait moins de 1 million de km²",
+              "Un biome d'environ 6,7 millions de km²",
+              "Entièrement au Brésil",
+              "Situé en Europe et en Afrique"
+            ],
+            "explanation": {
+              "text": "Le biome amazonien s'étend sur environ 6,7 millions de km² à travers plusieurs pays."
+            }
+          },
+          "lake-tarapoto-is-especially-associated-with": {
+            "question": "Le lac Tarapoto est particulièrement associé à...",
+            "options": [
+              "Manchots empereurs",
+              "Dauphins roses de l'Amazone",
+              "Anacondas en captivité",
+              "Piranhas"
+            ],
+            "explanation": {
+              "text": "C'est une zone bien connue pour observer l'Inia geoffrensis à l'état sauvage."
+            }
+          },
+          "what-resolved-the-193233-leticia-border-crisis": {
+            "question": "Qu'est-ce qui a résolu la crise frontalière de Leticia de 1932-1933 ?",
+            "options": [
+              "Un volcan",
+              "Une ruée vers l'or",
+              "L'arbitrage de la Société des Nations confirmant les traités",
+              "Un tremblement de terre majeur"
+            ],
+            "explanation": {
+              "text": "La médiation internationale a confirmé que Leticia était sous souveraineté colombienne."
+            }
+          },
+          "how-do-most-visitors-reach-leticia-from-the-rest-o": {
+            "question": "Comment la plupart des visiteurs atteignent-ils Leticia depuis le reste de la Colombie ?",
+            "options": [
+              "Par l'autoroute depuis Bogotá",
+              "Par un vol intérieur vers LET",
+              "Par le train depuis Iquitos",
+              "Par ferry depuis Carthagène"
+            ],
+            "explanation": {
+              "image": {
+                "caption": "Leticia est isolée par la route ; des vols fréquents Bogotá-LET permettent d'y accéder."
+              }
+            }
+          }
+        }
+      },
+      "tickets": {
+        "infoText": "Si vous voulez découvrir l'Amazonie par vous-même, contactez Hervé, le guide officiel de la saison 5 de 7 vs Wild.",
+        "offers": {}
+      }
+    }
+  }
+}
