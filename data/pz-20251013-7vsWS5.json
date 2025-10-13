@@ -224,9 +224,6 @@
     }
   },
   "tours": {},
-  "tickets": {
-    "ticketLink": "https://hervepuravida.com/index.php/de/"
-  },
   "translations": {
     "en": {
       "name": "7 vs. Wild Season 5 - Amazon",
@@ -438,10 +435,6 @@
             ]
           }
         }
-      },
-      "tickets": {
-        "infoText": "If you want to experience the Amazon for yourself, contact Hervé, the official guide of 7 vs Wild season 5. ",
-        "offers": {}
       }
     },
     "it": {
@@ -597,10 +590,6 @@
             }
           }
         }
-      },
-      "tickets": {
-        "infoText": "Se vuoi vivere l'Amazzonia di persona, contatta Hervé, la guida ufficiale della stagione 5 di 7 vs Wild.",
-        "offers": {}
       }
     },
     "de": {
@@ -756,10 +745,6 @@
             }
           }
         }
-      },
-      "tickets": {
-        "infoText": "Wenn Sie den Amazonas selbst erleben möchten, kontaktieren Sie Hervé, den offiziellen Guide der 5. Staffel von 7 vs. Wild.",
-        "offers": {}
       }
     },
     "es": {
@@ -915,10 +900,6 @@
             }
           }
         }
-      },
-      "tickets": {
-        "infoText": "Si quieres experimentar el Amazonas por ti mismo, contacta a Hervé, el guía oficial de la temporada 5 de 7 vs Wild.",
-        "offers": {}
       }
     },
     "pt": {
@@ -1074,10 +1055,6 @@
             }
           }
         }
-      },
-      "tickets": {
-        "infoText": "Se você quiser experimentar a Amazônia por si mesmo, entre em contato com Hervé, o guia oficial da 5ª temporada de 7 vs Wild.",
-        "offers": {}
       }
     },
     "ja": {
@@ -1233,10 +1210,6 @@
             }
           }
         }
-      },
-      "tickets": {
-        "infoText": "アマゾンを自分で体験したい場合は、7 vs Wild シーズン5の公式ガイドであるエルヴェに連絡してください。",
-        "offers": {}
       }
     },
     "fr": {
@@ -1392,10 +1365,6 @@
             }
           }
         }
-      },
-      "tickets": {
-        "infoText": "Si vous voulez découvrir l'Amazonie par vous-même, contactez Hervé, le guide officiel de la saison 5 de 7 vs Wild.",
-        "offers": {}
       }
     }
   }
