@@ -221,18 +221,6 @@
         "storagePrefix": "partner-zones/pz-20251013-7vsWS5/pois/poi-3/",
         "images": {}
       }
-    },
-    "poi-4": {
-      "type": "",
-      "coords": [
-        0,
-        0
-      ],
-      "amenities": [],
-      "gallery": {
-        "storagePrefix": "",
-        "images": {}
-      }
     }
   },
   "tours": {},
@@ -348,15 +336,6 @@
         "isla-de-los-micos": {
           "title": "Isla de los Micos",
           "description": "Popular half-day stop to see free-ranging squirrel monkeys (touristic but iconic for first-timers).",
-          "openingHours": "",
-          "accessibility": "",
-          "bestTimeToVisit": "",
-          "address": "",
-          "phone": ""
-        },
-        "poi-4": {
-          "title": "",
-          "description": "",
           "openingHours": "",
           "accessibility": "",
           "bestTimeToVisit": "",
