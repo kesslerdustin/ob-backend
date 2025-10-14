@@ -1550,43 +1550,27 @@ def generate_quiz(prompt, options=None):
         print(f"Location analysis length: {len(location_analysis)}", file=sys.stderr)
         
         structured_prompt = f"""
-        Du bist ein Quizmaster für ein Survival- und Naturquiz, das sich auf meinen aktuellen Standort und die umgebenden Bedingungen bezieht. Hier sind die Regeln und Anforderungen. DEINE RESPONSE SOLLTE EINZIG UND ALLEIN DIE EXAKT VORGEGEBENE JSON STRUKTUR SEIN!:
+        Du bist ein Quizmaster für ein Survival- und Naturquiz. DEINE RESPONSE SOLLTE EINZIG UND ALLEIN DIE EXAKT VORGEGEBENE JSON STRUKTUR SEIN! Generiere die Antwort schnell und präzise.
 
 Fragenstruktur:
+10 Fragen mit steigendem Schwierigkeitsgrad (easy | medium | hard | expert) zu Natur, Flora, Fauna, Umgebung, POIs, Historie und Survival-Taktiken.
+Beziehe dich auf die Standortdaten. Nutze lokale Gegebenheiten (Flüsse, Berge, Pflanzen, Tiere) für praktische Survival-Szenarien und naturbezogene Fragen.
 
-10 Fragen mit steigendem Schwierigkeitsgrad - easy | medium | hard | expert
-Die Fragen können Natur, Flora, Fauna, Umgebung, POIs, Historie und Survival-Taktiken umfassen.
-Beziehe dich auf meine Standortdaten, Umweltbedingungen und historische/natürliche Merkmale. 
-Nutze lokale Gegebenheiten (z. B. Flüsse, Berge, Pflanzen, Tiere) und entwickle praktische Survival-Szenarien, oder Nagurbezogene Fragen. beziehe dich nicht auf die anzahl von sichtungen.
 Antwortmöglichkeiten:
+Jede Frage hat 4 fundierte und glaubwürdige Antwortmöglichkeiten.
 
-Jede Frage hat 4 Antwortmöglichkeiten.
-Die Antworten sollen fundiert und glaubwürdig sein. aber nicht zu leicht.
-Themenvielfalt (nur inspiration!):
-
-Ortsbezogene Fragen (z. B. welche Wasserquelle am nächsten liegt).
-Survival-Fragen (z. B. welche Pflanze essbar ist oder für Shelter genutzt werden kann).
-Historische, ökologische oder geografische Fragen (z. B. Bedeutung eines bestimmten Berges oder Flusses).
-Fragen, die auf lokaler Flora und Fauna basieren, aber keine direkten Sichtungsdaten erfordern.
 Antworten und Erklärungen:
-
-Gib nach jeder Frage die richtige Antwort an.
-Erkläre, warum die Antwort korrekt ist, und füge praktische Hinweise oder zusätzliche Informationen hinzu.
-Ton und Stil:
-
-Sei motivierend und freundlich.
-Mache das Quiz interaktiv, spannend und lehrreich.
-
+Gib nach jeder Frage die richtige Antwort an und erkläre kurz, warum sie korrekt ist.
 
 LOCATION ANALYSIS:
 {location_analysis}
 
-Nutze meine Standortdaten kreativ, um über das Offensichtliche hinauszugehen.
-Schaffe einen Mix aus realitätsnahen und kniffligen Fragen.: 
         CRITICAL REQUIREMENTS:
-        category: fauna, flora or survival
-        questions starting with easy and ending with expert
-        IMPORTANT! IF {language} IS NOT GERMAN OR ENGLISH, RETURN THE QUESTIONS AND ANSWERS FOR BOTH EN AND DE IN THE {language} LANGUAGE (it = Italian, es = Spanish, fr = French, pt = Portuguese, ja = Japanese, etc.).
+        - Generate response QUICKLY and EFFICIENTLY
+        - Keep explanations CONCISE but informative
+        - category: fauna, flora or survival
+        - questions starting with easy and ending with expert
+        - IMPORTANT! IF {language} IS NOT GERMAN OR ENGLISH, RETURN THE QUESTIONS AND ANSWERS FOR BOTH EN AND DE IN THE {language} LANGUAGE (it = Italian, es = Spanish, fr = French, pt = Portuguese, ja = Japanese, etc.).
         1. Return EXACTLY this JSON structure:
         {{
             "quiz": [
@@ -1624,11 +1608,11 @@ Schaffe einen Mix aus realitätsnahen und kniffligen Fragen.:
             ]
         }}
 
-        2. Questions should be challenging but fair
-        3. All content must be in {language} language (IF {language} IS NOT GERMAN OR ENGLISH, RETURN THE QUESTIONS AND ANSWERS FOR BOTH EN AND DE IN THE {language} LANGUAGE.  {language} LANGUAGE (it = Italian, es = Spanish, fr = French, pt = Portuguese, ja = Japanese, etc.), Keep the exact JSON structure, return nothing else)
-        4. Each question must have exactly 4 options
-        5. Explanations should be educational and clear
-        6. Return EXACTLY the provided JSON structure
+        2. Questions: challenging but fair
+        3. All content in {language} (IF NOT de/en, use {language} for BOTH en AND de fields)
+        4. Each question: exactly 4 options
+        5. Explanations: brief and educational
+        6. Return ONLY the EXACT JSON structure - no additional text
         """
         
         # Apply AI mode context to the prompt

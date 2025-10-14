@@ -27,9 +27,9 @@ class ServiceRateLimiter {
                 requestsPerMin: 60
             }),
             quiz: new Queue({
-                interval: 3000,
+                interval: 2000,
                 maxSize: 1000,
-                maxConcurrent: 2,
+                maxConcurrent: 4,
                 requestsPerMin: 30
             })
         };
