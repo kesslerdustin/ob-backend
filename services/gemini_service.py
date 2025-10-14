@@ -1560,7 +1560,7 @@ Antwortmöglichkeiten:
 Jede Frage hat 4 fundierte und glaubwürdige Antwortmöglichkeiten.
 
 Antworten und Erklärungen:
-Gib nach jeder Frage die richtige Antwort an und erkläre kurz, warum sie korrekt ist.
+Gib nach jeder Frage die richtige Antwort an und erkläre kurz, warum sie korrekt ist. Die Antworten sollten nicht zu lang sein, dennoch alle wichtigen Informationen enthalten.
 
 LOCATION ANALYSIS:
 {location_analysis}
