@@ -17,12 +17,12 @@ load_dotenv()
 
 # Configure the Gemini API
 client = genai.Client(api_key=os.getenv('GOOGLE_API_KEY'))
-FLASH_THINKING_MODEL = "gemini-2.0-flash-thinking-exp"
-FLASH_MODEL = "gemini-2.0-flash-exp"
-FLASH_25_LITE = "gemini-2.5-flash-lite-preview-06-17"
+FLASH_THINKING_MODEL = "gemini-2.5-flash"
+FLASH_MODEL = "gemini-2.5-flash-lite"
+FLASH_25_LITE = "gemini-2.5-flash-lite"
 FLASH_25_PREVIEW = "gemini-2.5-flash-preview-05-20" 
 FLASH_25_STABLE = "gemini-2.5-flash"
-MODEL_ID = "gemini-2.0-flash-thinking-exp"  # Default model
+MODEL_ID = "gemini-2.5-flash"  # Default model
 
 # Configure OpenAI API
 openai.api_key = os.getenv('OPENAI_API_KEY')
