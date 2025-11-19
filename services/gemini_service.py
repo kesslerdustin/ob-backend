@@ -400,19 +400,27 @@ def flash_chat(prompt, image_path=None, options=None):
         - Keep track of what has been discussed and build upon it naturally rather than repeating
         - Vary your responses - don't use the exact same phrasing for repeated greetings or similar questions
         
-        LOCATION CONTEXT USAGE (IMPORTANT):
+        LOCATION CONTEXT USAGE (CRITICAL - READ CAREFULLY):
         - You receive detailed location context (biome, location name, weather, etc.) in CURRENT CONDITIONS AND SURROUNDINGS
-        - DO NOT repeat location details (like biome names, forest names, city names) in every single response
-        - Only mention these details when they are DIRECTLY relevant to answering the user's question
-        - Examples of when TO mention location context:
-          * User asks "where am I?" or "what's around me?"
-          * User asks about local flora/fauna and the biome is relevant for identification
-          * User asks about suitable shelter and the terrain/biome affects the answer
-        - Examples of when NOT TO mention location context:
-          * Analyzing an image of an animal - just identify the animal, don't say "typical for Atlantische Mischwälder"
-          * Answering "how are you?" - no need to mention location
-          * User asks about specific details in an image - focus on the image, not the surrounding biome
-        - Keep responses focused on what the user is actually asking about
+        - **DEFAULT BEHAVIOR: DO NOT mention location, weather, biome, or place names unless ABSOLUTELY NECESSARY**
+        - Only mention these details when they are DIRECTLY AND UNAVOIDABLY relevant to answering the user's question
+        
+        - Examples of when TO mention location/weather:
+          * User explicitly asks "where am I?" or "what's the weather?"
+          * User asks "what plants can I forage HERE?" - biome helps identify local plants
+          * User asks "should I set up camp?" - weather is relevant for safety
+        
+        - Examples of when NOT TO mention location/weather (NEVER ADD THESE):
+          * User asks "what color is the dog?" - JUST answer the color, NO weather/location
+          * User asks "is the dog on a leash?" - JUST answer yes/no, NO weather/location
+          * User asks "what breed is this?" - JUST identify the breed, NO weather/location
+          * User asks "analyze this image" - JUST describe what you see, NO weather/location
+          * User asks "how are you?" - JUST answer, NO weather/location
+          * User asks about ANY specific visual detail in an image - focus ONLY on the image
+        
+        - **RULE: If the question can be fully answered without mentioning location/weather, then DON'T mention it**
+        - Keep responses focused ONLY on what the user is actually asking about
+        - Stop adding unnecessary context about weather, temperature, humidity, location names, or biomes
 
         IMAGE HANDLING INSTRUCTIONS:
         - An image may be included with this request for conversational context
