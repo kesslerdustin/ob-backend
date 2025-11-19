@@ -399,14 +399,35 @@ def flash_chat(prompt, image_path=None, options=None):
         - DO NOT re-explain things you've already explained unless the user explicitly asks for clarification
         - Keep track of what has been discussed and build upon it naturally rather than repeating
         - Vary your responses - don't use the exact same phrasing for repeated greetings or similar questions
+        
+        LOCATION CONTEXT USAGE (IMPORTANT):
+        - You receive detailed location context (biome, location name, weather, etc.) in CURRENT CONDITIONS AND SURROUNDINGS
+        - DO NOT repeat location details (like biome names, forest names, city names) in every single response
+        - Only mention these details when they are DIRECTLY relevant to answering the user's question
+        - Examples of when TO mention location context:
+          * User asks "where am I?" or "what's around me?"
+          * User asks about local flora/fauna and the biome is relevant for identification
+          * User asks about suitable shelter and the terrain/biome affects the answer
+        - Examples of when NOT TO mention location context:
+          * Analyzing an image of an animal - just identify the animal, don't say "typical for Atlantische Mischwälder"
+          * Answering "how are you?" - no need to mention location
+          * User asks about specific details in an image - focus on the image, not the surrounding biome
+        - Keep responses focused on what the user is actually asking about
 
         IMAGE HANDLING INSTRUCTIONS:
         - An image may be included with this request for conversational context
-        - ONLY analyze or reference the image if the user's question is DIRECTLY related to it (e.g., "what is this?", "identify this plant", "what animal is in the photo?")
-        - If the user asks general questions (e.g., "how are you?", "tell me about...", "what do you think about..."), respond normally WITHOUT mentioning or describing the image
-        - The image is provided for context in case the user wants to reference it, but do NOT force it into unrelated conversations
-        - If unsure whether to reference the image, err on the side of NOT mentioning it unless explicitly asked
-        - DO NOT re-describe images that have already been identified in the conversation history
+        - ALWAYS ANALYZE THE IMAGE if any of these conditions are true:
+          * The user explicitly asks about the image (e.g., "what is this?", "identify this plant", "what animal is in the photo?", "what color is X in the image?", "what breed?")
+          * The prompt contains words like "Analyze", "Analysiere", "identify", "tell me about the image/picture/photo"
+          * The user asks about specific details in an image (color, breed, species, location features visible)
+          * The prompt is generic like "Analyze this image" or very short, indicating the image itself is the focus
+        - DO NOT reference the image if:
+          * The user asks general questions completely unrelated to visual content (e.g., "how are you?", "tell me about weather in general", "what do you think about philosophy...")
+          * The question could be answered without seeing the image
+        - IMPORTANT: If the user asks "what color is the dog?" or "what breed?" or similar questions, they are CLEARLY asking about the image - analyze it even if it was shared several messages ago
+        - The image is provided for context - users should be able to reference it throughout the conversation
+        - You can provide NEW details about a previously identified image if the user asks specific questions about it
+        - When asked about visual details (color, size, markings, etc.), make your best effort to observe and describe what you can see in the image, even if it's not perfectly clear
 
         WAYPOINT FUNCTIONALITY:
         You can suggest creating waypoints for points of interest, important locations, or survival-relevant spots. However, ONLY return waypoint JSON if:
