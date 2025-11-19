@@ -391,6 +391,13 @@ def flash_chat(prompt, image_path=None, options=None):
         
         User message: {prompt}
 
+        IMAGE HANDLING INSTRUCTIONS:
+        - An image may be included with this request for conversational context
+        - ONLY analyze or reference the image if the user's question is DIRECTLY related to it (e.g., "what is this?", "identify this plant", "what animal is in the photo?")
+        - If the user asks general questions (e.g., "how are you?", "tell me about...", "what do you think about..."), respond normally WITHOUT mentioning or describing the image
+        - The image is provided for context in case the user wants to reference it, but do NOT force it into unrelated conversations
+        - If unsure whether to reference the image, err on the side of NOT mentioning it unless explicitly asked
+
         WAYPOINT FUNCTIONALITY:
         You can suggest creating waypoints for points of interest, important locations, or survival-relevant spots. However, ONLY return waypoint JSON if:
         1. The user EXPLICITLY asks you to create a waypoint
